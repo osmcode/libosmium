@@ -37,6 +37,7 @@ DEALINGS IN THE SOFTWARE.
 #include <initializer_list>
 #include <map>
 #include <string>
+#include <string_view>
 #include <utility>
 
 namespace osmium {
@@ -79,6 +80,13 @@ namespace osmium {
              */
             Options(const std::initializer_list<value_type>& values) :
                 m_options(values) {
+            }
+
+            /**
+             * Set option 'key' to 'value'.
+             */
+            void set(const std::string& key, const std::string_view& value) {
+                m_options[key] = value;
             }
 
             /**

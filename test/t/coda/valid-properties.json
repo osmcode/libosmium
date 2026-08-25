@@ -1,0 +1,7 @@
+{
+  "base_lib": "leveldb",
+  "changed_at": "2026-10-16T09:40:42Z",
+  "created_at": "2026-10-16T09:40:42Z",
+  "format_version": "0",
+  "libosmium_version": "2.23.1"
+}

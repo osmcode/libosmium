@@ -33,6 +33,10 @@ DEALINGS IN THE SOFTWARE.
 
 */
 
+#ifdef OSMIUM_WITH_CODA
+# include <osmium/index/map/coda.hpp>              // IWYU pragma: keep
+#endif
+
 #include <osmium/index/map/dense_file_array.hpp>  // IWYU pragma: keep
 #include <osmium/index/map/dense_mem_array.hpp>   // IWYU pragma: keep
 #include <osmium/index/map/dense_mmap_array.hpp>  // IWYU pragma: keep

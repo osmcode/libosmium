@@ -1,0 +1,10370 @@
+[
+  {
+    "key": "building",
+    "count_all": 713773848
+  },
+  {
+    "key": "source",
+    "count_all": 314297528
+  },
+  {
+    "key": "highway",
+    "count_all": 304468118
+  },
+  {
+    "key": "addr:housenumber",
+    "count_all": 185348711
+  },
+  {
+    "key": "addr:street",
+    "count_all": 174413545
+  },
+  {
+    "key": "addr:city",
+    "count_all": 134818106
+  },
+  {
+    "key": "addr:postcode",
+    "count_all": 119558332
+  },
+  {
+    "key": "name",
+    "count_all": 116765381
+  },
+  {
+    "key": "natural",
+    "count_all": 96084885
+  },
+  {
+    "key": "surface",
+    "count_all": 82576871
+  },
+  {
+    "key": "landuse",
+    "count_all": 52968189
+  },
+  {
+    "key": "addr:country",
+    "count_all": 52755992
+  },
+  {
+    "key": "power",
+    "count_all": 52307988
+  },
+  {
+    "key": "building:levels",
+    "count_all": 44003670
+  },
+  {
+    "key": "waterway",
+    "count_all": 40550687
+  },
+  {
+    "key": "amenity",
+    "count_all": 35334186
+  },
+  {
+    "key": "barrier",
+    "count_all": 34755705
+  },
+  {
+    "key": "service",
+    "count_all": 31509490
+  },
+  {
+    "key": "source:date",
+    "count_all": 29376420
+  },
+  {
+    "key": "addr:state",
+    "count_all": 28599608
+  },
+  {
+    "key": "height",
+    "count_all": 28238681
+  },
+  {
+    "key": "access",
+    "count_all": 27396145
+  },
+  {
+    "key": "oneway",
+    "count_all": 26014269
+  },
+  {
+    "key": "ref",
+    "count_all": 23664014
+  },
+  {
+    "key": "maxspeed",
+    "count_all": 22746843
+  },
+  {
+    "key": "lanes",
+    "count_all": 20229724
+  },
+  {
+    "key": "start_date",
+    "count_all": 19532691
+  },
+  {
+    "key": "addr:district",
+    "count_all": 16784131
+  },
+  {
+    "key": "operator",
+    "count_all": 16636633
+  },
+  {
+    "key": "layer",
+    "count_all": 16382714
+  },
+  {
+    "key": "crossing",
+    "count_all": 15843399
+  },
+  {
+    "key": "lit",
+    "count_all": 15697770
+  },
+  {
+    "key": "footway",
+    "count_all": 15327261
+  },
+  {
+    "key": "type",
+    "count_all": 15242823
+  },
+  {
+    "key": "ele",
+    "count_all": 13699242
+  },
+  {
+    "key": "source:addr",
+    "count_all": 13280761
+  },
+  {
+    "key": "wall",
+    "count_all": 12800474
+  },
+  {
+    "key": "tiger:cfcc",
+    "count_all": 12338214
+  },
+  {
+    "key": "tiger:county",
+    "count_all": 12247698
+  },
+  {
+    "key": "leisure",
+    "count_all": 11992983
+  },
+  {
+    "key": "leaf_type",
+    "count_all": 11798931
+  },
+  {
+    "key": "addr:place",
+    "count_all": 11771627
+  },
+  {
+    "key": "crossing:markings",
+    "count_all": 11706688
+  },
+  {
+    "key": "ref:bag",
+    "count_all": 11477339
+  },
+  {
+    "key": "addr:suburb",
+    "count_all": 11348547
+  },
+  {
+    "key": "addr:full",
+    "count_all": 10827177
+  },
+  {
+    "key": "tracktype",
+    "count_all": 10796566
+  },
+  {
+    "key": "addr:neighbourhood",
+    "count_all": 10567298
+  },
+  {
+    "key": "tiger:reviewed",
+    "count_all": 10528419
+  },
+  {
+    "key": "addr:province",
+    "count_all": 10361348
+  },
+  {
+    "key": "man_made",
+    "count_all": 10309562
+  },
+  {
+    "key": "addr:hamlet",
+    "count_all": 10136054
+  },
+  {
+    "key": "roof:shape",
+    "count_all": 9876790
+  },
+  {
+    "key": "bicycle",
+    "count_all": 9596113
+  },
+  {
+    "key": "place",
+    "count_all": 9553426
+  },
+  {
+    "key": "addr:TW:dataset",
+    "count_all": 9228615
+  },
+  {
+    "key": "foot",
+    "count_all": 8800033
+  },
+  {
+    "key": "railway",
+    "count_all": 8528926
+  },
+  {
+    "key": "tiger:name_base",
+    "count_all": 8064851
+  },
+  {
+    "key": "source:geometry:date",
+    "count_all": 7791041
+  },
+  {
+    "key": "name:en",
+    "count_all": 7657769
+  },
+  {
+    "key": "intermittent",
+    "count_all": 7513132
+  },
+  {
+    "key": "bridge",
+    "count_all": 7397894
+  },
+  {
+    "key": "shop",
+    "count_all": 7295507
+  },
+  {
+    "key": "source:geometry",
+    "count_all": 7181880
+  },
+  {
+    "key": "smoothness",
+    "count_all": 7170524
+  },
+  {
+    "key": "tiger:name_type",
+    "count_all": 7015875
+  },
+  {
+    "key": "ref:GB:uprn",
+    "count_all": 6899675
+  },
+  {
+    "key": "generator:source",
+    "count_all": 6844798
+  },
+  {
+    "key": "generator:method",
+    "count_all": 6719759
+  },
+  {
+    "key": "public_transport",
+    "count_all": 6665557
+  },
+  {
+    "key": "generator:type",
+    "count_all": 6621741
+  },
+  {
+    "key": "tactile_paving",
+    "count_all": 6522065
+  },
+  {
+    "key": "leaf_cycle",
+    "count_all": 6517856
+  },
+  {
+    "key": "operator:wikidata",
+    "count_all": 6506886
+  },
+  {
+    "key": "generator:output:electricity",
+    "count_all": 6404623
+  },
+  {
+    "key": "material",
+    "count_all": 6377166
+  },
+  {
+    "key": "tunnel",
+    "count_all": 6043014
+  },
+  {
+    "key": "water",
+    "count_all": 5589332
+  },
+  {
+    "key": "entrance",
+    "count_all": 5517160
+  },
+  {
+    "key": "direction",
+    "count_all": 5502012
+  },
+  {
+    "key": "roof:levels",
+    "count_all": 5232088
+  },
+  {
+    "key": "bus",
+    "count_all": 5173699
+  },
+  {
+    "key": "opening_hours",
+    "count_all": 4925336
+  },
+  {
+    "key": "parking",
+    "count_all": 4903139
+  },
+  {
+    "key": "building:part",
+    "count_all": 4896091
+  },
+  {
+    "key": "website",
+    "count_all": 4874268
+  },
+  {
+    "key": "addr:city:simc",
+    "count_all": 4871894
+  },
+  {
+    "key": "sidewalk",
+    "count_all": 4785887
+  },
+  {
+    "key": "addr:floor",
+    "count_all": 4650319
+  },
+  {
+    "key": "wikidata",
+    "count_all": 4506377
+  },
+  {
+    "key": "note",
+    "count_all": 4488617
+  },
+  {
+    "key": "location",
+    "count_all": 4397624
+  },
+  {
+    "key": "attribution",
+    "count_all": 4384817
+  },
+  {
+    "key": "nysgissam:nysaddresspointid",
+    "count_all": 4346923
+  },
+  {
+    "key": "addr:conscriptionnumber",
+    "count_all": 4249178
+  },
+  {
+    "key": "addr:unit",
+    "count_all": 4240000
+  },
+  {
+    "key": "voltage",
+    "count_all": 4233614
+  },
+  {
+    "key": "created_by",
+    "count_all": 4169156
+  },
+  {
+    "key": "tourism",
+    "count_all": 4133310
+  },
+  {
+    "key": "tiger:zip_left",
+    "count_all": 4128155
+  },
+  {
+    "key": "wheelchair",
+    "count_all": 4054151
+  },
+  {
+    "key": "source:geometry:ref",
+    "count_all": 4021348
+  },
+  {
+    "key": "ref:bygningsnr",
+    "count_all": 3981745
+  },
+  {
+    "key": "width",
+    "count_all": 3938228
+  },
+  {
+    "key": "network",
+    "count_all": 3867743
+  },
+  {
+    "key": "house",
+    "count_all": 3837686
+  },
+  {
+    "key": "ref:ruian:building",
+    "count_all": 3831296
+  },
+  {
+    "key": "tiger:zip_right",
+    "count_all": 3781644
+  },
+  {
+    "key": "crossing:island",
+    "count_all": 3758122
+  },
+  {
+    "key": "phone",
+    "count_all": 3753931
+  },
+  {
+    "key": "capacity",
+    "count_all": 3746086
+  },
+  {
+    "key": "check_date",
+    "count_all": 3743066
+  },
+  {
+    "key": "building:ruian:type",
+    "count_all": 3717327
+  },
+  {
+    "key": "addr:subdistrict",
+    "count_all": 3680922
+  },
+  {
+    "key": "denotation",
+    "count_all": 3637976
+  },
+  {
+    "key": "emergency",
+    "count_all": 3434818
+  },
+  {
+    "key": "sport",
+    "count_all": 3345149
+  },
+  {
+    "key": "import",
+    "count_all": 3332698
+  },
+  {
+    "key": "brand",
+    "count_all": 3306707
+  },
+  {
+    "key": "description",
+    "count_all": 3296278
+  },
+  {
+    "key": "gauge",
+    "count_all": 3247312
+  },
+  {
+    "key": "kerb",
+    "count_all": 3199053
+  },
+  {
+    "key": "golf",
+    "count_all": 3028623
+  },
+  {
+    "key": "ref:ruian:addr",
+    "count_all": 3024742
+  },
+  {
+    "key": "wetland",
+    "count_all": 3006878
+  },
+  {
+    "key": "brand:wikidata",
+    "count_all": 2961447
+  },
+  {
+    "key": "lacounty:bld_id",
+    "count_all": 2943344
+  },
+  {
+    "key": "lacounty:ain",
+    "count_all": 2943024
+  },
+  {
+    "key": "electrified",
+    "count_all": 2900677
+  },
+  {
+    "key": "motor_vehicle",
+    "count_all": 2888680
+  },
+  {
+    "key": "alt_name",
+    "count_all": 2878586
+  },
+  {
+    "key": "source:maxspeed",
+    "count_all": 2802579
+  },
+  {
+    "key": "addr:municipality",
+    "count_all": 2799482
+  },
+  {
+    "key": "roof:colour",
+    "count_all": 2749557
+  },
+  {
+    "key": "lane_markings",
+    "count_all": 2744825
+  },
+  {
+    "key": "building:units",
+    "count_all": 2730843
+  },
+  {
+    "key": "addr:district:en",
+    "count_all": 2725881
+  },
+  {
+    "key": "source:building",
+    "count_all": 2692770
+  },
+  {
+    "key": "fee",
+    "count_all": 2683813
+  },
+  {
+    "key": "boundary",
+    "count_all": 2665421
+  },
+  {
+    "key": "addr:province:en",
+    "count_all": 2625217
+  },
+  {
+    "key": "osak:identifier",
+    "count_all": 2616158
+  },
+  {
+    "key": "frequency",
+    "count_all": 2613609
+  },
+  {
+    "key": "cycleway:both",
+    "count_all": 2612054
+  },
+  {
+    "key": "noexit",
+    "count_all": 2608343
+  },
+  {
+    "key": "building:material",
+    "count_all": 2588433
+  },
+  {
+    "key": "addr:interpolation",
+    "count_all": 2579230
+  },
+  {
+    "key": "survey:date",
+    "count_all": 2539819
+  },
+  {
+    "key": "source_ref",
+    "count_all": 2519103
+  },
+  {
+    "key": "level",
+    "count_all": 2502113
+  },
+  {
+    "key": "roof:material",
+    "count_all": 2493852
+  },
+  {
+    "key": "covered",
+    "count_all": 2486733
+  },
+  {
+    "key": "ref:RS:kucni_broj",
+    "count_all": 2481937
+  },
+  {
+    "key": "building:flats",
+    "count_all": 2476281
+  },
+  {
+    "key": "backrest",
+    "count_all": 2420582
+  },
+  {
+    "key": "addr:street:en",
+    "count_all": 2346235
+  },
+  {
+    "key": "historic",
+    "count_all": 2344766
+  },
+  {
+    "key": "wikipedia",
+    "count_all": 2342804
+  },
+  {
+    "key": "restriction",
+    "count_all": 2300389
+  },
+  {
+    "key": "ref:linz:address_id",
+    "count_all": 2300079
+  },
+  {
+    "key": "fire_hydrant:type",
+    "count_all": 2246352
+  },
+  {
+    "key": "shelter",
+    "count_all": 2242202
+  },
+  {
+    "key": "species",
+    "count_all": 2231058
+  },
+  {
+    "key": "admin_level",
+    "count_all": 2226071
+  },
+  {
+    "key": "addr:subdistrict:en",
+    "count_all": 2208622
+  },
+  {
+    "key": "name:zh",
+    "count_all": 2203500
+  },
+  {
+    "key": "NHD:FCode",
+    "count_all": 2151064
+  },
+  {
+    "key": "horse",
+    "count_all": 2096664
+  },
+  {
+    "key": "area",
+    "count_all": 2075232
+  },
+  {
+    "key": "religion",
+    "count_all": 2068853
+  },
+  {
+    "key": "NHD:ComID",
+    "count_all": 2042321
+  },
+  {
+    "key": "name:etymology:wikidata",
+    "count_all": 2039950
+  },
+  {
+    "key": "usage",
+    "count_all": 2006881
+  },
+  {
+    "key": "tiger:tlid",
+    "count_all": 1997290
+  },
+  {
+    "key": "tiger:source",
+    "count_all": 1994199
+  },
+  {
+    "key": "NHD:ReachCode",
+    "count_all": 1975765
+  },
+  {
+    "key": "name:ru",
+    "count_all": 1965124
+  },
+  {
+    "key": "bench",
+    "count_all": 1923448
+  },
+  {
+    "key": "segregated",
+    "count_all": 1912823
+  },
+  {
+    "key": "fixme",
+    "count_all": 1872729
+  },
+  {
+    "key": "genus",
+    "count_all": 1803690
+  },
+  {
+    "key": "incline",
+    "count_all": 1796554
+  },
+  {
+    "key": "source:addr:postcode",
+    "count_all": 1779129
+  },
+  {
+    "key": "traffic_sign",
+    "count_all": 1758394
+  },
+  {
+    "key": "crossing:signals",
+    "count_all": 1754852
+  },
+  {
+    "key": "lamp_type",
+    "count_all": 1745164
+  },
+  {
+    "key": "support",
+    "count_all": 1742109
+  },
+  {
+    "key": "tiger:upload_uuid",
+    "count_all": 1735756
+  },
+  {
+    "key": "colour",
+    "count_all": 1688720
+  },
+  {
+    "key": "hgv",
+    "count_all": 1687579
+  },
+  {
+    "key": "parking_space",
+    "count_all": 1670769
+  },
+  {
+    "key": "cables",
+    "count_all": 1649885
+  },
+  {
+    "key": "ford",
+    "count_all": 1638696
+  },
+  {
+    "key": "traffic_calming",
+    "count_all": 1636865
+  },
+  {
+    "key": "source:name",
+    "count_all": 1626343
+  },
+  {
+    "key": "yh:WIDTH",
+    "count_all": 1614611
+  },
+  {
+    "key": "design",
+    "count_all": 1613547
+  },
+  {
+    "key": "network:wikidata",
+    "count_all": 1573976
+  },
+  {
+    "key": "maxspeed:type",
+    "count_all": 1550553
+  },
+  {
+    "key": "cuisine",
+    "count_all": 1538111
+  },
+  {
+    "key": "lamp_mount",
+    "count_all": 1536414
+  },
+  {
+    "key": "operator:type",
+    "count_all": 1536023
+  },
+  {
+    "key": "addr:housename",
+    "count_all": 1531551
+  },
+  {
+    "key": "addr:street:sym_ul",
+    "count_all": 1527896
+  },
+  {
+    "key": "information",
+    "count_all": 1515549
+  },
+  {
+    "key": "building:colour",
+    "count_all": 1514364
+  },
+  {
+    "key": "gnis:feature_id",
+    "count_all": 1512485
+  },
+  {
+    "key": "NHD:FType",
+    "count_all": 1507025
+  },
+  {
+    "key": "NHD:way_id",
+    "count_all": 1504512
+  },
+  {
+    "key": "ref:minvskaddress",
+    "count_all": 1496929
+  },
+  {
+    "key": "lanes:backward",
+    "count_all": 1454822
+  },
+  {
+    "key": "office",
+    "count_all": 1450518
+  },
+  {
+    "key": "lanes:forward",
+    "count_all": 1436897
+  },
+  {
+    "key": "roof:orientation",
+    "count_all": 1428603
+  },
+  {
+    "key": "name:ja",
+    "count_all": 1410237
+  },
+  {
+    "key": "route",
+    "count_all": 1367772
+  },
+  {
+    "key": "crop",
+    "count_all": 1364398
+  },
+  {
+    "key": "residential",
+    "count_all": 1331254
+  },
+  {
+    "key": "fire_hydrant:position",
+    "count_all": 1325842
+  },
+  {
+    "key": "cycleway",
+    "count_all": 1320662
+  },
+  {
+    "key": "nhd:reach_code",
+    "count_all": 1306865
+  },
+  {
+    "key": "bin",
+    "count_all": 1282537
+  },
+  {
+    "key": "addr:streetnumber",
+    "count_all": 1277929
+  },
+  {
+    "key": "junction",
+    "count_all": 1274716
+  },
+  {
+    "key": "postal_code",
+    "count_all": 1267019
+  },
+  {
+    "key": "tiger:name_base_1",
+    "count_all": 1261740
+  },
+  {
+    "key": "name:uk",
+    "count_all": 1233814
+  },
+  {
+    "key": "nhd:com_id",
+    "count_all": 1216806
+  },
+  {
+    "key": "tiger:name_direction_prefix",
+    "count_all": 1214230
+  },
+  {
+    "key": "turn:lanes",
+    "count_all": 1211987
+  },
+  {
+    "key": "tiger:separated",
+    "count_all": 1211240
+  },
+  {
+    "key": "yh:TYPE",
+    "count_all": 1189510
+  },
+  {
+    "key": "yh:STRUCTURE",
+    "count_all": 1189508
+  },
+  {
+    "key": "source:position",
+    "count_all": 1188460
+  },
+  {
+    "key": "ref:linz:building_id",
+    "count_all": 1177611
+  },
+  {
+    "key": "name:ar",
+    "count_all": 1172411
+  },
+  {
+    "key": "at_bev:addr_date",
+    "count_all": 1162696
+  },
+  {
+    "key": "sidewalk:right",
+    "count_all": 1156510
+  },
+  {
+    "key": "mml:class",
+    "count_all": 1139970
+  },
+  {
+    "key": "fire_hydrant:diameter",
+    "count_all": 1136374
+  },
+  {
+    "key": "cycleway:right",
+    "count_all": 1134741
+  },
+  {
+    "key": "sidewalk:left",
+    "count_all": 1128756
+  },
+  {
+    "key": "aeroway",
+    "count_all": 1121441
+  },
+  {
+    "key": "yh:TOTYUMONO",
+    "count_all": 1113690
+  },
+  {
+    "key": "yh:WIDTH_RANK",
+    "count_all": 1113680
+  },
+  {
+    "key": "healthcare",
+    "count_all": 1112588
+  },
+  {
+    "key": "raba:id",
+    "count_all": 1097405
+  },
+  {
+    "key": "indoor",
+    "count_all": 1093063
+  },
+  {
+    "key": "addr:county",
+    "count_all": 1089478
+  },
+  {
+    "key": "nycdoitt:bin",
+    "count_all": 1069666
+  },
+  {
+    "key": "sidewalk:both",
+    "count_all": 1062502
+  },
+  {
+    "key": "nhd:fdate",
+    "count_all": 1061038
+  },
+  {
+    "key": "denomination",
+    "count_all": 1058711
+  },
+  {
+    "key": "traffic_signals",
+    "count_all": 1056648
+  },
+  {
+    "key": "old_ref",
+    "count_all": 1056189
+  },
+  {
+    "key": "contact:phone",
+    "count_all": 1038350
+  },
+  {
+    "key": "fence_type",
+    "count_all": 1019745
+  },
+  {
+    "key": "construction",
+    "count_all": 1016258
+  },
+  {
+    "key": "mtb:scale",
+    "count_all": 1009518
+  },
+  {
+    "key": "noname",
+    "count_all": 1008164
+  },
+  {
+    "key": "email",
+    "count_all": 1002088
+  },
+  {
+    "key": "old_name",
+    "count_all": 1000489
+  },
+  {
+    "key": "destination",
+    "count_all": 991154
+  },
+  {
+    "key": "circumference",
+    "count_all": 990357
+  },
+  {
+    "key": "official_name",
+    "count_all": 975887
+  },
+  {
+    "key": "ref:FR:FANTOIR",
+    "count_all": 953905
+  },
+  {
+    "key": "trail_visibility",
+    "count_all": 938819
+  },
+  {
+    "key": "addr:city:en",
+    "count_all": 938612
+  },
+  {
+    "key": "motorcycle",
+    "count_all": 932275
+  },
+  {
+    "key": "sac_scale",
+    "count_all": 931847
+  },
+  {
+    "key": "name:ko",
+    "count_all": 929507
+  },
+  {
+    "key": "name:fr",
+    "count_all": 919487
+  },
+  {
+    "key": "tower:type",
+    "count_all": 900245
+  },
+  {
+    "key": "addr:region",
+    "count_all": 898964
+  },
+  {
+    "key": "int_name",
+    "count_all": 894618
+  },
+  {
+    "key": "contact:website",
+    "count_all": 878766
+  },
+  {
+    "key": "source:url",
+    "count_all": 859922
+  },
+  {
+    "key": "population",
+    "count_all": 855099
+  },
+  {
+    "key": "building:levels:underground",
+    "count_all": 847182
+  },
+  {
+    "key": "circuits",
+    "count_all": 846492
+  },
+  {
+    "key": "motorcar",
+    "count_all": 835349
+  },
+  {
+    "key": "traffic_signals:direction",
+    "count_all": 834995
+  },
+  {
+    "key": "operator:short",
+    "count_all": 834310
+  },
+  {
+    "key": "brand:wikipedia",
+    "count_all": 821620
+  },
+  {
+    "key": "zone:traffic",
+    "count_all": 813038
+  },
+  {
+    "key": "pmfsefin:idedif",
+    "count_all": 806862
+  },
+  {
+    "key": "bicycle_parking",
+    "count_all": 795428
+  },
+  {
+    "key": "gnis:fcode",
+    "count_all": 793897
+  },
+  {
+    "key": "ref:GDF_CIU",
+    "count_all": 780649
+  },
+  {
+    "key": "passenger_lines",
+    "count_all": 775255
+  },
+  {
+    "key": "maaamet:ETAK",
+    "count_all": 763494
+  },
+  {
+    "key": "gnis:ftype",
+    "count_all": 763462
+  },
+  {
+    "key": "name:ca",
+    "count_all": 761619
+  },
+  {
+    "key": "name_1",
+    "count_all": 755625
+  },
+  {
+    "key": "orientation",
+    "count_all": 753597
+  },
+  {
+    "key": "handrail",
+    "count_all": 744614
+  },
+  {
+    "key": "diameter_crown",
+    "count_all": 737703
+  },
+  {
+    "key": "building:use",
+    "count_all": 724244
+  },
+  {
+    "key": "chicago:building_id",
+    "count_all": 722917
+  },
+  {
+    "key": "seamark:type",
+    "count_all": 721991
+  },
+  {
+    "key": "toll",
+    "count_all": 721606
+  },
+  {
+    "key": "structure",
+    "count_all": 710146
+  },
+  {
+    "key": "operator:wikipedia",
+    "count_all": 706797
+  },
+  {
+    "key": "line_attachment",
+    "count_all": 688316
+  },
+  {
+    "key": "button_operated",
+    "count_all": 688282
+  },
+  {
+    "key": "utility",
+    "count_all": 682881
+  },
+  {
+    "key": "generator:plant",
+    "count_all": 682420
+  },
+  {
+    "key": "water_source",
+    "count_all": 666144
+  },
+  {
+    "key": "seasonal",
+    "count_all": 654008
+  },
+  {
+    "key": "cycleway:left",
+    "count_all": 650539
+  },
+  {
+    "key": "addr:inclusion",
+    "count_all": 648257
+  },
+  {
+    "key": "addr:flats",
+    "count_all": 647289
+  },
+  {
+    "key": "addr:place:en",
+    "count_all": 647248
+  },
+  {
+    "key": "note:ja",
+    "count_all": 643544
+  },
+  {
+    "key": "substation",
+    "count_all": 640764
+  },
+  {
+    "key": "designation",
+    "count_all": 636954
+  },
+  {
+    "key": "name:zh-Hant",
+    "count_all": 635783
+  },
+  {
+    "key": "NHD:FDate",
+    "count_all": 623707
+  },
+  {
+    "key": "NHD:FTYPE",
+    "count_all": 619078
+  },
+  {
+    "key": "LINZ:source_version",
+    "count_all": 614108
+  },
+  {
+    "key": "int_ref",
+    "count_all": 601521
+  },
+  {
+    "key": "seats",
+    "count_all": 592157
+  },
+  {
+    "key": "parking:both",
+    "count_all": 585542
+  },
+  {
+    "key": "ref:LV:addr",
+    "count_all": 585535
+  },
+  {
+    "key": "roof:height",
+    "count_all": 584574
+  },
+  {
+    "key": "light:count",
+    "count_all": 581302
+  },
+  {
+    "key": "name:de",
+    "count_all": 568508
+  },
+  {
+    "key": "LINZ:layer",
+    "count_all": 568457
+  },
+  {
+    "key": "it:fvg:ctrn:code",
+    "count_all": 568136
+  },
+  {
+    "key": "recycling_type",
+    "count_all": 567809
+  },
+  {
+    "key": "it:fvg:ctrn:revision",
+    "count_all": 565790
+  },
+  {
+    "key": "LINZ:dataset",
+    "count_all": 561916
+  },
+  {
+    "key": "short_name",
+    "count_all": 558763
+  },
+  {
+    "key": "surveillance:type",
+    "count_all": 557158
+  },
+  {
+    "key": "species:wikidata",
+    "count_all": 553422
+  },
+  {
+    "key": "internet_access",
+    "count_all": 549571
+  },
+  {
+    "key": "step_count",
+    "count_all": 542044
+  },
+  {
+    "key": "ramp",
+    "count_all": 532462
+  },
+  {
+    "key": "shelter_type",
+    "count_all": 526124
+  },
+  {
+    "key": "contact:email",
+    "count_all": 516227
+  },
+  {
+    "key": "hgv:national_network",
+    "count_all": 515955
+  },
+  {
+    "key": "branch",
+    "count_all": 512731
+  },
+  {
+    "key": "maxheight",
+    "count_all": 511623
+  },
+  {
+    "key": "railway:signal:direction",
+    "count_all": 510790
+  },
+  {
+    "key": "meadow",
+    "count_all": 507810
+  },
+  {
+    "key": "takeaway",
+    "count_all": 507108
+  },
+  {
+    "key": "population:date",
+    "count_all": 506921
+  },
+  {
+    "key": "traffic_signals:sound",
+    "count_all": 500737
+  },
+  {
+    "key": "door",
+    "count_all": 495091
+  },
+  {
+    "key": "addr:street:name",
+    "count_all": 494827
+  },
+  {
+    "key": "destination:ref",
+    "count_all": 494059
+  },
+  {
+    "key": "ref:gurs:sta_sid",
+    "count_all": 493564
+  },
+  {
+    "key": "area:highway",
+    "count_all": 492966
+  },
+  {
+    "key": "turn:lanes:forward",
+    "count_all": 489606
+  },
+  {
+    "key": "addr:street:type",
+    "count_all": 489097
+  },
+  {
+    "key": "source:zoomlevel",
+    "count_all": 487831
+  },
+  {
+    "key": "source:tracer",
+    "count_all": 486966
+  },
+  {
+    "key": "nysgissam:review",
+    "count_all": 486229
+  },
+  {
+    "key": "landcover",
+    "count_all": 485976
+  },
+  {
+    "key": "outdoor_seating",
+    "count_all": 485547
+  },
+  {
+    "key": "vehicle",
+    "count_all": 484317
+  },
+  {
+    "key": "surveillance",
+    "count_all": 484020
+  },
+  {
+    "key": "from",
+    "count_all": 483984
+  },
+  {
+    "key": "name:fi",
+    "count_all": 481552
+  },
+  {
+    "key": "to",
+    "count_all": 480145
+  },
+  {
+    "key": "addr:street:prefix",
+    "count_all": 479053
+  },
+  {
+    "key": "informal",
+    "count_all": 477500
+  },
+  {
+    "key": "payment:cash",
+    "count_all": 476950
+  },
+  {
+    "key": "mapillary",
+    "count_all": 473572
+  },
+  {
+    "key": "name:be",
+    "count_all": 472208
+  },
+  {
+    "key": "contact:facebook",
+    "count_all": 471821
+  },
+  {
+    "key": "route_ref",
+    "count_all": 471655
+  },
+  {
+    "key": "tiger:name_direction_suffix",
+    "count_all": 470362
+  },
+  {
+    "key": "wires",
+    "count_all": 468673
+  },
+  {
+    "key": "ref:AGESIC",
+    "count_all": 468459
+  },
+  {
+    "key": "owner",
+    "count_all": 465817
+  },
+  {
+    "key": "distance",
+    "count_all": 465464
+  },
+  {
+    "key": "railway:traffic_mode",
+    "count_all": 463516
+  },
+  {
+    "key": "light_source",
+    "count_all": 461120
+  },
+  {
+    "key": "source:imagery",
+    "count_all": 459799
+  },
+  {
+    "key": "turn:lanes:backward",
+    "count_all": 457666
+  },
+  {
+    "key": "boat",
+    "count_all": 457484
+  },
+  {
+    "key": "railway:track_ref",
+    "count_all": 456744
+  },
+  {
+    "key": "name:es",
+    "count_all": 455501
+  },
+  {
+    "key": "transformer",
+    "count_all": 454780
+  },
+  {
+    "key": "source:hgv:national_network",
+    "count_all": 435599
+  },
+  {
+    "key": "image",
+    "count_all": 435259
+  },
+  {
+    "key": "hiking",
+    "count_all": 434910
+  },
+  {
+    "key": "garden:type",
+    "count_all": 434260
+  },
+  {
+    "key": "network:wikipedia",
+    "count_all": 432952
+  },
+  {
+    "key": "camera:type",
+    "count_all": 432313
+  },
+  {
+    "key": "brand:en",
+    "count_all": 430531
+  },
+  {
+    "key": "unsigned_ref",
+    "count_all": 429889
+  },
+  {
+    "key": "stop",
+    "count_all": 429742
+  },
+  {
+    "key": "url",
+    "count_all": 428214
+  },
+  {
+    "key": "departures_board",
+    "count_all": 424540
+  },
+  {
+    "key": "species:de",
+    "count_all": 424430
+  },
+  {
+    "key": "name:pl",
+    "count_all": 422472
+  },
+  {
+    "key": "wikimedia_commons",
+    "count_all": 418132
+  },
+  {
+    "key": "shoulder",
+    "count_all": 417909
+  },
+  {
+    "key": "zone:maxspeed",
+    "count_all": 417125
+  },
+  {
+    "key": "building:roof",
+    "count_all": 415868
+  },
+  {
+    "key": "traffic_signals:vibration",
+    "count_all": 414885
+  },
+  {
+    "key": "manhole",
+    "count_all": 413816
+  },
+  {
+    "key": "ref:codcat",
+    "count_all": 412561
+  },
+  {
+    "key": "public_transport:version",
+    "count_all": 412009
+  },
+  {
+    "key": "NHS",
+    "count_all": 411224
+  },
+  {
+    "key": "name:sr",
+    "count_all": 409912
+  },
+  {
+    "key": "substance",
+    "count_all": 408919
+  },
+  {
+    "key": "addr:provisionalnumber",
+    "count_all": 408293
+  },
+  {
+    "key": "crossing_ref",
+    "count_all": 406685
+  },
+  {
+    "key": "railway:track_class",
+    "count_all": 406426
+  },
+  {
+    "key": "ref:BRN",
+    "count_all": 406045
+  },
+  {
+    "key": "source:ref",
+    "count_all": 405733
+  },
+  {
+    "key": "railway:signal:position",
+    "count_all": 405684
+  },
+  {
+    "key": "lojic:bgnum",
+    "count_all": 403667
+  },
+  {
+    "key": "name:ja-Hira",
+    "count_all": 402717
+  },
+  {
+    "key": "manufacturer",
+    "count_all": 402542
+  },
+  {
+    "key": "diameter",
+    "count_all": 394960
+  },
+  {
+    "key": "name:zh-Hans",
+    "count_all": 394464
+  },
+  {
+    "key": "waste",
+    "count_all": 394231
+  },
+  {
+    "key": "check_date:opening_hours",
+    "count_all": 393621
+  },
+  {
+    "key": "maxweight",
+    "count_all": 393199
+  },
+  {
+    "key": "ssr:stedsnr",
+    "count_all": 392405
+  },
+  {
+    "key": "source:hgv",
+    "count_all": 392255
+  },
+  {
+    "key": "craft",
+    "count_all": 391807
+  },
+  {
+    "key": "placement",
+    "count_all": 390281
+  },
+  {
+    "key": "oneway:bicycle",
+    "count_all": 388660
+  },
+  {
+    "key": "memorial",
+    "count_all": 387777
+  },
+  {
+    "key": "isced:level",
+    "count_all": 387650
+  },
+  {
+    "key": "bollard",
+    "count_all": 387170
+  },
+  {
+    "key": "source:population",
+    "count_all": 382829
+  },
+  {
+    "key": "addr:village",
+    "count_all": 381517
+  },
+  {
+    "key": "vending",
+    "count_all": 379494
+  },
+  {
+    "key": "geobase:acquisitionTechnique",
+    "count_all": 377236
+  },
+  {
+    "key": "building:condition",
+    "count_all": 372872
+  },
+  {
+    "key": "operator:en",
+    "count_all": 372739
+  },
+  {
+    "key": "content",
+    "count_all": 372554
+  },
+  {
+    "key": "addr:ward",
+    "count_all": 371824
+  },
+  {
+    "key": "network:short",
+    "count_all": 371480
+  },
+  {
+    "key": "tiger:name_type_1",
+    "count_all": 371328
+  },
+  {
+    "key": "construction_date",
+    "count_all": 368626
+  },
+  {
+    "key": "payment:credit_cards",
+    "count_all": 366391
+  },
+  {
+    "key": "playground",
+    "count_all": 366157
+  },
+  {
+    "key": "HFCS",
+    "count_all": 362035
+  },
+  {
+    "key": "name:br",
+    "count_all": 360336
+  },
+  {
+    "key": "addr:block_number",
+    "count_all": 357880
+  },
+  {
+    "key": "industrial",
+    "count_all": 355151
+  },
+  {
+    "key": "supervised",
+    "count_all": 354159
+  },
+  {
+    "key": "ref:FR:SIRET",
+    "count_all": 353926
+  },
+  {
+    "key": "armrest",
+    "count_all": 351022
+  },
+  {
+    "key": "source:height",
+    "count_all": 349453
+  },
+  {
+    "key": "trees",
+    "count_all": 347979
+  },
+  {
+    "key": "piste:type",
+    "count_all": 343417
+  },
+  {
+    "key": "mofa",
+    "count_all": 342664
+  },
+  {
+    "key": "network:type",
+    "count_all": 339642
+  },
+  {
+    "key": "railway:etcs",
+    "count_all": 338905
+  },
+  {
+    "key": "moped",
+    "count_all": 337697
+  },
+  {
+    "key": "railway:preferred_direction",
+    "count_all": 336045
+  },
+  {
+    "key": "ref:vcgi:esiteid",
+    "count_all": 335715
+  },
+  {
+    "key": "heritage",
+    "count_all": 331746
+  },
+  {
+    "key": "ref:IFOPT",
+    "count_all": 331650
+  },
+  {
+    "key": "living_street",
+    "count_all": 330945
+  },
+  {
+    "key": "is_in",
+    "count_all": 330165
+  },
+  {
+    "key": "genus:de",
+    "count_all": 329194
+  },
+  {
+    "key": "embankment",
+    "count_all": 327338
+  },
+  {
+    "key": "board_type",
+    "count_all": 323999
+  },
+  {
+    "key": "artwork_type",
+    "count_all": 322899
+  },
+  {
+    "key": "light:shape",
+    "count_all": 319484
+  },
+  {
+    "key": "CLC:code",
+    "count_all": 319205
+  },
+  {
+    "key": "taxon",
+    "count_all": 318993
+  },
+  {
+    "key": "dibavod:id",
+    "count_all": 317792
+  },
+  {
+    "key": "light:method",
+    "count_all": 316165
+  },
+  {
+    "key": "CLC:year",
+    "count_all": 315200
+  },
+  {
+    "key": "name:sr-Latn",
+    "count_all": 314305
+  },
+  {
+    "key": "min_height",
+    "count_all": 312509
+  },
+  {
+    "key": "capacity:disabled",
+    "count_all": 312313
+  },
+  {
+    "key": "train",
+    "count_all": 311952
+  },
+  {
+    "key": "surveillance:zone",
+    "count_all": 311951
+  },
+  {
+    "key": "check_date:surface",
+    "count_all": 311127
+  },
+  {
+    "key": "contact:instagram",
+    "count_all": 309819
+  },
+  {
+    "key": "payment:debit_cards",
+    "count_all": 308144
+  },
+  {
+    "key": "swimming_pool",
+    "count_all": 307296
+  },
+  {
+    "key": "railway:pzb",
+    "count_all": 306156
+  },
+  {
+    "key": "light:colour",
+    "count_all": 304877
+  },
+  {
+    "key": "voltage:primary",
+    "count_all": 304026
+  },
+  {
+    "key": "fid",
+    "count_all": 303318
+  },
+  {
+    "key": "local_ref",
+    "count_all": 301687
+  },
+  {
+    "key": "camera:mount",
+    "count_all": 301180
+  },
+  {
+    "key": "genus:en",
+    "count_all": 300783
+  },
+  {
+    "key": "naptan:AtcoCode",
+    "count_all": 299717
+  },
+  {
+    "key": "inscription",
+    "count_all": 297769
+  },
+  {
+    "key": "railway:position",
+    "count_all": 296132
+  },
+  {
+    "key": "ref:UrbIS",
+    "count_all": 294719
+  },
+  {
+    "key": "addr:block",
+    "count_all": 292266
+  },
+  {
+    "key": "species:en",
+    "count_all": 291190
+  },
+  {
+    "key": "prow_ref",
+    "count_all": 290959
+  },
+  {
+    "key": "addr:subward",
+    "count_all": 289771
+  },
+  {
+    "key": "light:lit",
+    "count_all": 284630
+  },
+  {
+    "key": "drive_through",
+    "count_all": 284119
+  },
+  {
+    "key": "naptan:verified",
+    "count_all": 283011
+  },
+  {
+    "key": "alt_name:en",
+    "count_all": 281079
+  },
+  {
+    "key": "expressway",
+    "count_all": 280205
+  },
+  {
+    "key": "motorroad",
+    "count_all": 278169
+  },
+  {
+    "key": "smoking",
+    "count_all": 274249
+  },
+  {
+    "key": "heritage:operator",
+    "count_all": 274187
+  },
+  {
+    "key": "sidewalk:both:surface",
+    "count_all": 273863
+  },
+  {
+    "key": "nhd:fcode",
+    "count_all": 267971
+  },
+  {
+    "key": "communication:mobile_phone",
+    "count_all": 266935
+  },
+  {
+    "key": "naptan:CommonName",
+    "count_all": 264998
+  },
+  {
+    "key": "crossing:barrier",
+    "count_all": 263171
+  },
+  {
+    "key": "naptan:Bearing",
+    "count_all": 261436
+  },
+  {
+    "key": "ref:gurs:hs_mid",
+    "count_all": 260622
+  },
+  {
+    "key": "nhd:ftype",
+    "count_all": 259330
+  },
+  {
+    "key": "advertising",
+    "count_all": 257106
+  },
+  {
+    "key": "building:usage:pl",
+    "count_all": 256923
+  },
+  {
+    "key": "source:outline",
+    "count_all": 255429
+  },
+  {
+    "key": "light:tilt",
+    "count_all": 253665
+  },
+  {
+    "key": "naptan:Street",
+    "count_all": 253278
+  },
+  {
+    "key": "voltage:secondary",
+    "count_all": 251511
+  },
+  {
+    "key": "loc_name",
+    "count_all": 250422
+  },
+  {
+    "key": "mvdgis:cod_nombre",
+    "count_all": 247233
+  },
+  {
+    "key": "line",
+    "count_all": 246463
+  },
+  {
+    "key": "golf_cart",
+    "count_all": 245925
+  },
+  {
+    "key": "building:age",
+    "count_all": 244346
+  },
+  {
+    "key": "source:name:br",
+    "count_all": 244119
+  },
+  {
+    "key": "education",
+    "count_all": 243719
+  },
+  {
+    "key": "line_management",
+    "count_all": 243222
+  },
+  {
+    "key": "naptan:NaptanCode",
+    "count_all": 239558
+  },
+  {
+    "key": "naptan:Indicator",
+    "count_all": 239369
+  },
+  {
+    "key": "highway:category:pl",
+    "count_all": 239116
+  },
+  {
+    "key": "osmc:symbol",
+    "count_all": 238381
+  },
+  {
+    "key": "name:prefix",
+    "count_all": 235734
+  },
+  {
+    "key": "tower:construction",
+    "count_all": 234875
+  },
+  {
+    "key": "par",
+    "count_all": 234328
+  },
+  {
+    "key": "lcn",
+    "count_all": 232745
+  },
+  {
+    "key": "locked",
+    "count_all": 232709
+  },
+  {
+    "key": "ref:nve:vann",
+    "count_all": 231297
+  },
+  {
+    "key": "ref:bukea",
+    "count_all": 229987
+  },
+  {
+    "key": "indoor_seating",
+    "count_all": 229768
+  },
+  {
+    "key": "couplings",
+    "count_all": 229167
+  },
+  {
+    "key": "mvdgis:padron",
+    "count_all": 227768
+  },
+  {
+    "key": "navigationaid",
+    "count_all": 226967
+  },
+  {
+    "key": "generator:solar:modules",
+    "count_all": 226781
+  },
+  {
+    "key": "condition",
+    "count_all": 225382
+  },
+  {
+    "key": "piste:difficulty",
+    "count_all": 225378
+  },
+  {
+    "key": "CLC:id",
+    "count_all": 225052
+  },
+  {
+    "key": "source:data",
+    "count_all": 223056
+  },
+  {
+    "key": "aerialway",
+    "count_all": 219774
+  },
+  {
+    "key": "railway:radio",
+    "count_all": 219676
+  },
+  {
+    "key": "border_type",
+    "count_all": 219547
+  },
+  {
+    "key": "parking:left",
+    "count_all": 218765
+  },
+  {
+    "key": "recycling:glass_bottles",
+    "count_all": 217454
+  },
+  {
+    "key": "location:transition",
+    "count_all": 216811
+  },
+  {
+    "key": "collection_times",
+    "count_all": 216535
+  },
+  {
+    "key": "loading_gauge",
+    "count_all": 216372
+  },
+  {
+    "key": "parking:right",
+    "count_all": 215675
+  },
+  {
+    "key": "source:shape",
+    "count_all": 214928
+  },
+  {
+    "key": "LINZ2OSM:layer",
+    "count_all": 214534
+  },
+  {
+    "key": "LINZ2OSM:source_version",
+    "count_all": 214534
+  },
+  {
+    "key": "LINZ2OSM:dataset",
+    "count_all": 214534
+  },
+  {
+    "key": "cemetery",
+    "count_all": 212990
+  },
+  {
+    "key": "demolished:building",
+    "count_all": 210795
+  },
+  {
+    "key": "dual_carriageway",
+    "count_all": 210282
+  },
+  {
+    "key": "military",
+    "count_all": 209874
+  },
+  {
+    "key": "addr:block:en",
+    "count_all": 208796
+  },
+  {
+    "key": "linz2osm:objectid",
+    "count_all": 207739
+  },
+  {
+    "key": "GNS:id",
+    "count_all": 207338
+  },
+  {
+    "key": "massgis:way_id",
+    "count_all": 206767
+  },
+  {
+    "key": "name:he",
+    "count_all": 205090
+  },
+  {
+    "key": "ownership",
+    "count_all": 204425
+  },
+  {
+    "key": "piste:grooming",
+    "count_all": 204374
+  },
+  {
+    "key": "building:structure",
+    "count_all": 202686
+  },
+  {
+    "key": "drinking_water",
+    "count_all": 202568
+  },
+  {
+    "key": "operational_status",
+    "count_all": 202550
+  },
+  {
+    "key": "maxspeed:hgv",
+    "count_all": 201800
+  },
+  {
+    "key": "tiger:zip_left_1",
+    "count_all": 201524
+  },
+  {
+    "key": "railway:switch",
+    "count_all": 200860
+  },
+  {
+    "key": "highspeed",
+    "count_all": 200350
+  },
+  {
+    "key": "ref:RS:ulica",
+    "count_all": 200069
+  },
+  {
+    "key": "tidal",
+    "count_all": 199395
+  },
+  {
+    "key": "building:fireproof",
+    "count_all": 199374
+  },
+  {
+    "key": "atm",
+    "count_all": 199263
+  },
+  {
+    "key": "priority_road",
+    "count_all": 198820
+  },
+  {
+    "key": "GNS:dsg_code",
+    "count_all": 197968
+  },
+  {
+    "key": "fax",
+    "count_all": 196236
+  },
+  {
+    "key": "fhrs:id",
+    "count_all": 195473
+  },
+  {
+    "key": "colour:text",
+    "count_all": 194321
+  },
+  {
+    "key": "building:min_level",
+    "count_all": 193298
+  },
+  {
+    "key": "abandoned:railway",
+    "count_all": 192109
+  },
+  {
+    "key": "salt",
+    "count_all": 191613
+  },
+  {
+    "key": "name:sv",
+    "count_all": 190007
+  },
+  {
+    "key": "comment",
+    "count_all": 189542
+  },
+  {
+    "key": "colour:back",
+    "count_all": 189469
+  },
+  {
+    "key": "name:th",
+    "count_all": 188730
+  },
+  {
+    "key": "project:eurosha_2012",
+    "count_all": 188665
+  },
+  {
+    "key": "healthcare:speciality",
+    "count_all": 187954
+  },
+  {
+    "key": "name:el",
+    "count_all": 187660
+  },
+  {
+    "key": "addr:quarter",
+    "count_all": 187539
+  },
+  {
+    "key": "source:construction_date",
+    "count_all": 187274
+  },
+  {
+    "key": "addr:town",
+    "count_all": 186873
+  },
+  {
+    "key": "object:city",
+    "count_all": 186801
+  },
+  {
+    "key": "old_railway_operator",
+    "count_all": 186371
+  },
+  {
+    "key": "toilets",
+    "count_all": 186134
+  },
+  {
+    "key": "roof:direction",
+    "count_all": 184778
+  },
+  {
+    "key": "ruins",
+    "count_all": 183818
+  },
+  {
+    "key": "payment:visa",
+    "count_all": 181697
+  },
+  {
+    "key": "tiger:name_base_2",
+    "count_all": 181014
+  },
+  {
+    "key": "tracks",
+    "count_all": 180980
+  },
+  {
+    "key": "maxspeed:forward",
+    "count_all": 180372
+  },
+  {
+    "key": "internet_access:fee",
+    "count_all": 180188
+  },
+  {
+    "key": "dog",
+    "count_all": 178824
+  },
+  {
+    "key": "operator:ja",
+    "count_all": 177902
+  },
+  {
+    "key": "gtfs:stop_id",
+    "count_all": 177442
+  },
+  {
+    "key": "archaeological_site",
+    "count_all": 176628
+  },
+  {
+    "key": "name:ja-Latn",
+    "count_all": 176588
+  },
+  {
+    "key": "marker",
+    "count_all": 175691
+  },
+  {
+    "key": "payment:mastercard",
+    "count_all": 175434
+  },
+  {
+    "key": "maxspeed:backward",
+    "count_all": 175158
+  },
+  {
+    "key": "bridge:structure",
+    "count_all": 174801
+  },
+  {
+    "key": "mtb:scale:uphill",
+    "count_all": 174593
+  },
+  {
+    "key": "railway:lzb",
+    "count_all": 173231
+  },
+  {
+    "key": "brand:ja",
+    "count_all": 172977
+  },
+  {
+    "key": "abandoned",
+    "count_all": 172858
+  },
+  {
+    "key": "recycling:paper",
+    "count_all": 172750
+  },
+  {
+    "key": "site",
+    "count_all": 171682
+  },
+  {
+    "key": "hazmat",
+    "count_all": 171558
+  },
+  {
+    "key": "nat_ref",
+    "count_all": 170481
+  },
+  {
+    "key": "addr:city:de",
+    "count_all": 170391
+  },
+  {
+    "key": "switch",
+    "count_all": 170170
+  },
+  {
+    "key": "cycleway:surface",
+    "count_all": 169835
+  },
+  {
+    "key": "building:foundation_height",
+    "count_all": 169792
+  },
+  {
+    "key": "side",
+    "count_all": 169153
+  },
+  {
+    "key": "source:conscriptionnumber",
+    "count_all": 168302
+  },
+  {
+    "key": "object:street",
+    "count_all": 168294
+  },
+  {
+    "key": "toilets:wheelchair",
+    "count_all": 167886
+  },
+  {
+    "key": "generator:solar:tracking",
+    "count_all": 167689
+  },
+  {
+    "key": "footway:surface",
+    "count_all": 167213
+  },
+  {
+    "key": "length",
+    "count_all": 167089
+  },
+  {
+    "key": "toilets:disposal",
+    "count_all": 166148
+  },
+  {
+    "key": "air_conditioning",
+    "count_all": 165303
+  },
+  {
+    "key": "loc_ref",
+    "count_all": 164156
+  },
+  {
+    "key": "name:etymology:wikipedia",
+    "count_all": 163321
+  },
+  {
+    "key": "ref:MLIT_PLATEAU",
+    "count_all": 162738
+  },
+  {
+    "key": "plant:source",
+    "count_all": 161752
+  },
+  {
+    "key": "name:it",
+    "count_all": 161068
+  },
+  {
+    "key": "social_facility",
+    "count_all": 160072
+  },
+  {
+    "key": "noaddress",
+    "count_all": 159113
+  },
+  {
+    "key": "overtaking",
+    "count_all": 158963
+  },
+  {
+    "key": "source:id",
+    "count_all": 157934
+  },
+  {
+    "key": "manufacturer:wikidata",
+    "count_all": 156979
+  },
+  {
+    "key": "dispensing",
+    "count_all": 155881
+  },
+  {
+    "key": "source:ja",
+    "count_all": 155643
+  },
+  {
+    "key": "canvec:UUID",
+    "count_all": 155151
+  },
+  {
+    "key": "zone",
+    "count_all": 154571
+  },
+  {
+    "key": "railway:position:exact",
+    "count_all": 154137
+  },
+  {
+    "key": "tree:ref",
+    "count_all": 153991
+  },
+  {
+    "key": "maxaxleload",
+    "count_all": 153966
+  },
+  {
+    "key": "sidewalk:right:surface",
+    "count_all": 153514
+  },
+  {
+    "key": "source:en",
+    "count_all": 153123
+  },
+  {
+    "key": "NHD:Permanent_",
+    "count_all": 152404
+  },
+  {
+    "key": "name:id",
+    "count_all": 152228
+  },
+  {
+    "key": "colour:arrow",
+    "count_all": 151910
+  },
+  {
+    "key": "building:use:pl",
+    "count_all": 151642
+  },
+  {
+    "key": "name:zh-Latn-pinyin",
+    "count_all": 151607
+  },
+  {
+    "key": "camera:direction",
+    "count_all": 150902
+  },
+  {
+    "key": "floating",
+    "count_all": 148329
+  },
+  {
+    "key": "nat_name",
+    "count_all": 147996
+  },
+  {
+    "key": "workrules",
+    "count_all": 147927
+  },
+  {
+    "key": "abandoned:building",
+    "count_all": 147203
+  },
+  {
+    "key": "park_ride",
+    "count_all": 146418
+  },
+  {
+    "key": "naptan:Landmark",
+    "count_all": 146056
+  },
+  {
+    "key": "passenger_information_display",
+    "count_all": 145454
+  },
+  {
+    "key": "official_status",
+    "count_all": 144957
+  },
+  {
+    "key": "species:wikipedia",
+    "count_all": 144808
+  },
+  {
+    "key": "government",
+    "count_all": 144751
+  },
+  {
+    "key": "proposed",
+    "count_all": 144348
+  },
+  {
+    "key": "crossing:light",
+    "count_all": 142968
+  },
+  {
+    "key": "panoramax",
+    "count_all": 142831
+  },
+  {
+    "key": "uic_ref",
+    "count_all": 142789
+  },
+  {
+    "key": "maxstay",
+    "count_all": 141670
+  },
+  {
+    "key": "addr:neighbourhood:en",
+    "count_all": 141616
+  },
+  {
+    "key": "light:direction",
+    "count_all": 141284
+  },
+  {
+    "key": "name:ko-Latn",
+    "count_all": 140470
+  },
+  {
+    "key": "accuracy:meters",
+    "count_all": 139783
+  },
+  {
+    "key": "GNS:dsg_name",
+    "count_all": 138716
+  },
+  {
+    "key": "note:en",
+    "count_all": 138598
+  },
+  {
+    "key": "railway:ptc",
+    "count_all": 138060
+  },
+  {
+    "key": "railway:turnout_side",
+    "count_all": 137483
+  },
+  {
+    "key": "self_service",
+    "count_all": 137324
+  },
+  {
+    "key": "noref",
+    "count_all": 137155
+  },
+  {
+    "key": "source:height:date",
+    "count_all": 136645
+  },
+  {
+    "key": "age",
+    "count_all": 136562
+  },
+  {
+    "key": "is_in:country",
+    "count_all": 135953
+  },
+  {
+    "key": "railway:bidirectional",
+    "count_all": 135895
+  },
+  {
+    "key": "ref:FR:RNB",
+    "count_all": 134994
+  },
+  {
+    "key": "destination:forward",
+    "count_all": 134587
+  },
+  {
+    "key": "old_addr:housenumber",
+    "count_all": 134494
+  },
+  {
+    "key": "nohousenumber",
+    "count_all": 134431
+  },
+  {
+    "key": "canvec:CODE",
+    "count_all": 134072
+  },
+  {
+    "key": "addr:plot",
+    "count_all": 133765
+  },
+  {
+    "key": "model",
+    "count_all": 133757
+  },
+  {
+    "key": "source:width",
+    "count_all": 133604
+  },
+  {
+    "key": "dcgis:gis_id",
+    "count_all": 132453
+  },
+  {
+    "key": "payment:coins",
+    "count_all": 132171
+  },
+  {
+    "key": "maxweight:signed",
+    "count_all": 132038
+  },
+  {
+    "key": "parking:both:orientation",
+    "count_all": 131371
+  },
+  {
+    "key": "seamark:name",
+    "count_all": 131362
+  },
+  {
+    "key": "artist_name",
+    "count_all": 130632
+  },
+  {
+    "key": "psv",
+    "count_all": 129796
+  },
+  {
+    "key": "toll:hgv",
+    "count_all": 129486
+  },
+  {
+    "key": "plant:output:electricity",
+    "count_all": 129113
+  },
+  {
+    "key": "fuel:diesel",
+    "count_all": 128782
+  },
+  {
+    "key": "name:etymology",
+    "count_all": 128688
+  },
+  {
+    "key": "disused:amenity",
+    "count_all": 127603
+  },
+  {
+    "key": "symbol",
+    "count_all": 127483
+  },
+  {
+    "key": "name:ga",
+    "count_all": 127432
+  },
+  {
+    "key": "delivery",
+    "count_all": 127151
+  },
+  {
+    "key": "source:addr:housenumber",
+    "count_all": 126229
+  },
+  {
+    "key": "network:en",
+    "count_all": 125842
+  },
+  {
+    "key": "historic:civilization",
+    "count_all": 125423
+  },
+  {
+    "key": "male",
+    "count_all": 125220
+  },
+  {
+    "key": "fire_hydrant:pressure",
+    "count_all": 124957
+  },
+  {
+    "key": "addr:city:it",
+    "count_all": 124130
+  },
+  {
+    "key": "status",
+    "count_all": 123752
+  },
+  {
+    "key": "mtb:scale:imba",
+    "count_all": 123601
+  },
+  {
+    "key": "room",
+    "count_all": 123140
+  },
+  {
+    "key": "contact:street",
+    "count_all": 123082
+  },
+  {
+    "key": "plant:method",
+    "count_all": 122453
+  },
+  {
+    "key": "street:name",
+    "count_all": 122189
+  },
+  {
+    "key": "reg_ref",
+    "count_all": 121909
+  },
+  {
+    "key": "disused:shop",
+    "count_all": 121244
+  },
+  {
+    "key": "place:CN",
+    "count_all": 120471
+  },
+  {
+    "key": "diet:vegetarian",
+    "count_all": 119786
+  },
+  {
+    "key": "snowmobile",
+    "count_all": 119555
+  },
+  {
+    "key": "contact:housenumber",
+    "count_all": 119515
+  },
+  {
+    "key": "trailblazed",
+    "count_all": 119231
+  },
+  {
+    "key": "operator:website",
+    "count_all": 119098
+  },
+  {
+    "key": "trolley_wire",
+    "count_all": 118821
+  },
+  {
+    "key": "maxspeed:conditional",
+    "count_all": 118712
+  },
+  {
+    "key": "name:oc",
+    "count_all": 118409
+  },
+  {
+    "key": "destination:backward",
+    "count_all": 118292
+  },
+  {
+    "key": "name:ja_rm",
+    "count_all": 118078
+  },
+  {
+    "key": "naptan:PlusbusZoneRef",
+    "count_all": 117939
+  },
+  {
+    "key": "ref:old",
+    "count_all": 117654
+  },
+  {
+    "key": "parking:right:orientation",
+    "count_all": 117462
+  },
+  {
+    "key": "bridge:name",
+    "count_all": 117136
+  },
+  {
+    "key": "disused",
+    "count_all": 116773
+  },
+  {
+    "key": "traffic_sign:forward",
+    "count_all": 116314
+  },
+  {
+    "key": "post_box:type",
+    "count_all": 116239
+  },
+  {
+    "key": "railway:atc",
+    "count_all": 116126
+  },
+  {
+    "key": "route_master",
+    "count_all": 116014
+  },
+  {
+    "key": "maxspeed:advisory",
+    "count_all": 115709
+  },
+  {
+    "key": "railway:signal:main:form",
+    "count_all": 114952
+  },
+  {
+    "key": "minspeed",
+    "count_all": 114779
+  },
+  {
+    "key": "railway:signal:main",
+    "count_all": 114009
+  },
+  {
+    "key": "ward",
+    "count_all": 113824
+  },
+  {
+    "key": "produce",
+    "count_all": 113806
+  },
+  {
+    "key": "source:ele",
+    "count_all": 113703
+  },
+  {
+    "key": "crossing:bell",
+    "count_all": 113265
+  },
+  {
+    "key": "product",
+    "count_all": 113199
+  },
+  {
+    "key": "est_width",
+    "count_all": 112602
+  },
+  {
+    "key": "surface_survey",
+    "count_all": 111956
+  },
+  {
+    "key": "female",
+    "count_all": 111955
+  },
+  {
+    "key": "source:addr:date",
+    "count_all": 111904
+  },
+  {
+    "key": "ref:FR:SIREN",
+    "count_all": 111841
+  },
+  {
+    "key": "recycling:plastic",
+    "count_all": 111531
+  },
+  {
+    "key": "disused:railway",
+    "count_all": 111443
+  },
+  {
+    "key": "traffic_sign:direction",
+    "count_all": 110642
+  },
+  {
+    "key": "name:ms",
+    "count_all": 110619
+  },
+  {
+    "key": "defibrillator:location",
+    "count_all": 110541
+  },
+  {
+    "key": "hazard",
+    "count_all": 110249
+  },
+  {
+    "key": "name:ur",
+    "count_all": 109940
+  },
+  {
+    "key": "ref:sandre",
+    "count_all": 109495
+  },
+  {
+    "key": "source:maxaxleload",
+    "count_all": 109436
+  },
+  {
+    "key": "subject:wikidata",
+    "count_all": 109218
+  },
+  {
+    "key": "depth",
+    "count_all": 109169
+  },
+  {
+    "key": "contact:vk",
+    "count_all": 109146
+  },
+  {
+    "key": "is_in:city",
+    "count_all": 108925
+  },
+  {
+    "key": "addr:street:de",
+    "count_all": 108890
+  },
+  {
+    "key": "phases",
+    "count_all": 108589
+  },
+  {
+    "key": "network:guid",
+    "count_all": 108484
+  },
+  {
+    "key": "abandoned:highway",
+    "count_all": 107712
+  },
+  {
+    "key": "KSJ2:curve_id",
+    "count_all": 107443
+  },
+  {
+    "key": "social_facility:for",
+    "count_all": 107281
+  },
+  {
+    "key": "pipeline",
+    "count_all": 107021
+  },
+  {
+    "key": "payment:contactless",
+    "count_all": 106451
+  },
+  {
+    "key": "clothes",
+    "count_all": 105807
+  },
+  {
+    "key": "protect_class",
+    "count_all": 105782
+  },
+  {
+    "key": "addr:street:it",
+    "count_all": 105661
+  },
+  {
+    "key": "ref:linz:topo50_id",
+    "count_all": 105482
+  },
+  {
+    "key": "railway:switch:electric",
+    "count_all": 104852
+  },
+  {
+    "key": "tram",
+    "count_all": 104782
+  },
+  {
+    "key": "pump",
+    "count_all": 104765
+  },
+  {
+    "key": "roundtrip",
+    "count_all": 104433
+  },
+  {
+    "key": "poles",
+    "count_all": 104066
+  },
+  {
+    "key": "name:kn",
+    "count_all": 103934
+  },
+  {
+    "key": "handicap",
+    "count_all": 103582
+  },
+  {
+    "key": "opening_hours:signed",
+    "count_all": 103477
+  },
+  {
+    "key": "maxspeed:bus",
+    "count_all": 103411
+  },
+  {
+    "key": "name:my",
+    "count_all": 103353
+  },
+  {
+    "key": "design:ref",
+    "count_all": 103156
+  },
+  {
+    "key": "road_marking",
+    "count_all": 103001
+  },
+  {
+    "key": "railway:local_operated",
+    "count_all": 102867
+  },
+  {
+    "key": "check_date:shelter",
+    "count_all": 102157
+  },
+  {
+    "key": "destination:lanes",
+    "count_all": 101681
+  },
+  {
+    "key": "protection_title",
+    "count_all": 101616
+  },
+  {
+    "key": "attraction",
+    "count_all": 100796
+  },
+  {
+    "key": "teryt:simc",
+    "count_all": 100745
+  },
+  {
+    "key": "standing",
+    "count_all": 100491
+  },
+  {
+    "key": "farmland",
+    "count_all": 100351
+  },
+  {
+    "key": "sidewalk:left:surface",
+    "count_all": 100314
+  },
+  {
+    "key": "name:fa",
+    "count_all": 100183
+  },
+  {
+    "key": "canoe",
+    "count_all": 99939
+  },
+  {
+    "key": "tiger:name_direction_prefix_1",
+    "count_all": 99892
+  },
+  {
+    "key": "hgv:state_network",
+    "count_all": 99164
+  },
+  {
+    "key": "junction:ref",
+    "count_all": 99099
+  },
+  {
+    "key": "addr:source",
+    "count_all": 99059
+  },
+  {
+    "key": "lanes:both_ways",
+    "count_all": 98877
+  },
+  {
+    "key": "pillar:type",
+    "count_all": 98559
+  },
+  {
+    "key": "ref_name",
+    "count_all": 98411
+  },
+  {
+    "key": "name:ka",
+    "count_all": 98185
+  },
+  {
+    "key": "CLC:explanation",
+    "count_all": 97446
+  },
+  {
+    "key": "uic_name",
+    "count_all": 97331
+  },
+  {
+    "key": "is_in:state",
+    "count_all": 96980
+  },
+  {
+    "key": "traffic_sign:backward",
+    "count_all": 96232
+  },
+  {
+    "key": "source:ro",
+    "count_all": 96188
+  },
+  {
+    "key": "source:prow_ref",
+    "count_all": 96067
+  },
+  {
+    "key": "via",
+    "count_all": 96020
+  },
+  {
+    "key": "contact:twitter",
+    "count_all": 95734
+  },
+  {
+    "key": "hedge",
+    "count_all": 95471
+  },
+  {
+    "key": "recycling:cans",
+    "count_all": 95124
+  },
+  {
+    "key": "name:eu",
+    "count_all": 94905
+  },
+  {
+    "key": "logainm:ref",
+    "count_all": 94795
+  },
+  {
+    "key": "basin",
+    "count_all": 94649
+  },
+  {
+    "key": "source:postcode",
+    "count_all": 94649
+  },
+  {
+    "key": "recycling:clothes",
+    "count_all": 94612
+  },
+  {
+    "key": "species:it",
+    "count_all": 94533
+  },
+  {
+    "key": "recycling:glass",
+    "count_all": 94498
+  },
+  {
+    "key": "addr:postcode:source",
+    "count_all": 94416
+  },
+  {
+    "key": "mtb",
+    "count_all": 94141
+  },
+  {
+    "key": "contact:fax",
+    "count_all": 93918
+  },
+  {
+    "key": "fuel:octane_95",
+    "count_all": 93785
+  },
+  {
+    "key": "brand:zh",
+    "count_all": 93561
+  },
+  {
+    "key": "locality",
+    "count_all": 93539
+  },
+  {
+    "key": "unisex",
+    "count_all": 93402
+  },
+  {
+    "key": "name:nl",
+    "count_all": 93075
+  },
+  {
+    "key": "cutting",
+    "count_all": 93036
+  },
+  {
+    "key": "source:location",
+    "count_all": 92921
+  },
+  {
+    "key": "adr_les",
+    "count_all": 92649
+  },
+  {
+    "key": "agricultural",
+    "count_all": 92492
+  },
+  {
+    "key": "CLC:shapeId",
+    "count_all": 92113
+  },
+  {
+    "key": "old_name:en",
+    "count_all": 91966
+  },
+  {
+    "key": "de:strassenschluessel",
+    "count_all": 91635
+  },
+  {
+    "key": "landform",
+    "count_all": 91265
+  },
+  {
+    "key": "source:addr:housenumber:ref",
+    "count_all": 91002
+  },
+  {
+    "key": "dcgis:captureyear",
+    "count_all": 90477
+  },
+  {
+    "key": "parking:left:orientation",
+    "count_all": 90228
+  },
+  {
+    "key": "note:post_town",
+    "count_all": 90133
+  },
+  {
+    "key": "payment:cards",
+    "count_all": 89943
+  },
+  {
+    "key": "ref:nsrq",
+    "count_all": 89895
+  },
+  {
+    "key": "capital",
+    "count_all": 89455
+  },
+  {
+    "key": "path",
+    "count_all": 89110
+  },
+  {
+    "key": "railway:ctc",
+    "count_all": 88918
+  },
+  {
+    "key": "cycleway:right:lane",
+    "count_all": 88859
+  },
+  {
+    "key": "lamp_ref",
+    "count_all": 88646
+  },
+  {
+    "key": "FID",
+    "count_all": 88105
+  },
+  {
+    "key": "ref:FR:SNCF_Reseau",
+    "count_all": 87908
+  },
+  {
+    "key": "cycleway:both:lane",
+    "count_all": 87836
+  },
+  {
+    "key": "charge",
+    "count_all": 87658
+  },
+  {
+    "key": "parking:lane:both",
+    "count_all": 87507
+  },
+  {
+    "key": "highway_authority_ref",
+    "count_all": 86714
+  },
+  {
+    "key": "reservation",
+    "count_all": 86142
+  },
+  {
+    "key": "taxon:family",
+    "count_all": 85504
+  },
+  {
+    "key": "stroller",
+    "count_all": 85403
+  },
+  {
+    "key": "railway:kvb",
+    "count_all": 85002
+  },
+  {
+    "key": "railway:maximum_current",
+    "count_all": 84802
+  },
+  {
+    "key": "changing_table",
+    "count_all": 84529
+  },
+  {
+    "key": "gtfs_id",
+    "count_all": 84417
+  },
+  {
+    "key": "lamp_model",
+    "count_all": 84353
+  },
+  {
+    "key": "parking:both:restriction",
+    "count_all": 84139
+  },
+  {
+    "key": "source:addr:version",
+    "count_all": 83953
+  },
+  {
+    "key": "railway:milestone:catenary_mast",
+    "count_all": 83941
+  },
+  {
+    "key": "name:hi",
+    "count_all": 83940
+  },
+  {
+    "key": "source:name:oc",
+    "count_all": 83354
+  },
+  {
+    "key": "abutters",
+    "count_all": 83334
+  },
+  {
+    "key": "dataset",
+    "count_all": 83301
+  },
+  {
+    "key": "ref:ine",
+    "count_all": 83003
+  },
+  {
+    "key": "name:hu",
+    "count_all": 82882
+  },
+  {
+    "key": "visibility",
+    "count_all": 82881
+  },
+  {
+    "key": "turning_circle",
+    "count_all": 82744
+  },
+  {
+    "key": "change:lanes",
+    "count_all": 82691
+  },
+  {
+    "key": "building:walls",
+    "count_all": 82570
+  },
+  {
+    "key": "ref:miabldg",
+    "count_all": 82538
+  },
+  {
+    "key": "strazakosm:send_date",
+    "count_all": 82506
+  },
+  {
+    "key": "strazakosm:sender_id",
+    "count_all": 82480
+  },
+  {
+    "key": "brand:website",
+    "count_all": 82239
+  },
+  {
+    "key": "logainm:url",
+    "count_all": 82105
+  },
+  {
+    "key": "end_date",
+    "count_all": 81876
+  },
+  {
+    "key": "ref:caclr",
+    "count_all": 81575
+  },
+  {
+    "key": "genus:it",
+    "count_all": 81257
+  },
+  {
+    "key": "grades",
+    "count_all": 80804
+  },
+  {
+    "key": "club",
+    "count_all": 80766
+  },
+  {
+    "key": "contact:youtube",
+    "count_all": 80120
+  },
+  {
+    "key": "ref:colour",
+    "count_all": 80079
+  },
+  {
+    "key": "country",
+    "count_all": 80023
+  },
+  {
+    "key": "railway:signal:main:function",
+    "count_all": 79774
+  },
+  {
+    "key": "bmo:type",
+    "count_all": 79461
+  },
+  {
+    "key": "contact:postcode",
+    "count_all": 79162
+  },
+  {
+    "key": "height:range",
+    "count_all": 79131
+  },
+  {
+    "key": "addr:locality",
+    "count_all": 78814
+  },
+  {
+    "key": "source:hgv:state_network",
+    "count_all": 78626
+  },
+  {
+    "key": "operator:phone",
+    "count_all": 78388
+  },
+  {
+    "key": "4wd_only",
+    "count_all": 78319
+  },
+  {
+    "key": "surrey:addrid",
+    "count_all": 78259
+  },
+  {
+    "key": "contact:city",
+    "count_all": 78249
+  },
+  {
+    "key": "flag:type",
+    "count_all": 78127
+  },
+  {
+    "key": "socket:type2",
+    "count_all": 78041
+  },
+  {
+    "key": "maxspeed:trailer",
+    "count_all": 78038
+  },
+  {
+    "key": "mobile",
+    "count_all": 77950
+  },
+  {
+    "key": "surrey:date",
+    "count_all": 77900
+  },
+  {
+    "key": "level:ref",
+    "count_all": 77714
+  },
+  {
+    "key": "shape",
+    "count_all": 77464
+  },
+  {
+    "key": "species:pl",
+    "count_all": 77456
+  },
+  {
+    "key": "is_sidepath:of:name",
+    "count_all": 77266
+  },
+  {
+    "key": "railway:gnt",
+    "count_all": 77094
+  },
+  {
+    "key": "is_in:county",
+    "count_all": 77056
+  },
+  {
+    "key": "old_addr:place",
+    "count_all": 76887
+  },
+  {
+    "key": "railway:ref",
+    "count_all": 76760
+  },
+  {
+    "key": "destination:street",
+    "count_all": 76693
+  },
+  {
+    "key": "opening_date",
+    "count_all": 76598
+  },
+  {
+    "key": "operator:zh",
+    "count_all": 76524
+  },
+  {
+    "key": "cutline",
+    "count_all": 76321
+  },
+  {
+    "key": "zip_left",
+    "count_all": 76121
+  },
+  {
+    "key": "zip_right",
+    "count_all": 76089
+  },
+  {
+    "key": "rer_edi_id:ref",
+    "count_all": 75854
+  },
+  {
+    "key": "ref:FR:NAF",
+    "count_all": 75793
+  },
+  {
+    "key": "name:full",
+    "count_all": 75789
+  },
+  {
+    "key": "ref:findr",
+    "count_all": 75673
+  },
+  {
+    "key": "subway",
+    "count_all": 75544
+  },
+  {
+    "key": "carriageway_ref",
+    "count_all": 75515
+  },
+  {
+    "key": "official_name:en",
+    "count_all": 74833
+  },
+  {
+    "key": "telecom",
+    "count_all": 74782
+  },
+  {
+    "key": "climbing",
+    "count_all": 74706
+  },
+  {
+    "key": "map_type",
+    "count_all": 74549
+  },
+  {
+    "key": "wheelchair:description",
+    "count_all": 74484
+  },
+  {
+    "key": "tiger:zip_right_1",
+    "count_all": 74371
+  },
+  {
+    "key": "maxheight:signed",
+    "count_all": 74187
+  },
+  {
+    "key": "species:fr",
+    "count_all": 74052
+  },
+  {
+    "key": "parcel_mail_in",
+    "count_all": 73722
+  },
+  {
+    "key": "GeoBaseNHN:VALDATE",
+    "count_all": 73620
+  },
+  {
+    "key": "protected",
+    "count_all": 73475
+  },
+  {
+    "key": "name:pt",
+    "count_all": 73411
+  },
+  {
+    "key": "destination:symbol",
+    "count_all": 73061
+  },
+  {
+    "key": "subject",
+    "count_all": 73031
+  },
+  {
+    "key": "importance",
+    "count_all": 73021
+  },
+  {
+    "key": "map_size",
+    "count_all": 72930
+  },
+  {
+    "key": "source:highway",
+    "count_all": 72696
+  },
+  {
+    "key": "capacity:persons",
+    "count_all": 72556
+  },
+  {
+    "key": "addr:parish",
+    "count_all": 72488
+  },
+  {
+    "key": "order:strahler",
+    "count_all": 72473
+  },
+  {
+    "key": "mooring",
+    "count_all": 72457
+  },
+  {
+    "key": "seamark:topmark:shape",
+    "count_all": 72377
+  },
+  {
+    "key": "turn:lanes:both_ways",
+    "count_all": 72185
+  },
+  {
+    "key": "import_ref",
+    "count_all": 71943
+  },
+  {
+    "key": "railway:signal:main:states",
+    "count_all": 71916
+  },
+  {
+    "key": "railway:signal:speed_limit",
+    "count_all": 71847
+  },
+  {
+    "key": "name:nan",
+    "count_all": 71394
+  },
+  {
+    "key": "ski",
+    "count_all": 71342
+  },
+  {
+    "key": "rcn_ref",
+    "count_all": 71326
+  },
+  {
+    "key": "hoops",
+    "count_all": 71315
+  },
+  {
+    "key": "genus:wikidata",
+    "count_all": 71309
+  },
+  {
+    "key": "railway:signal:speed_limit:form",
+    "count_all": 71174
+  },
+  {
+    "key": "taxon:cultivar",
+    "count_all": 71165
+  },
+  {
+    "key": "architect",
+    "count_all": 71130
+  },
+  {
+    "key": "addr:nostreet",
+    "count_all": 71079
+  },
+  {
+    "key": "resource",
+    "count_all": 70810
+  },
+  {
+    "key": "reporting_marks",
+    "count_all": 70596
+  },
+  {
+    "key": "KSJ2:LIN",
+    "count_all": 70418
+  },
+  {
+    "key": "pcode",
+    "count_all": 70189
+  },
+  {
+    "key": "ref:drobne_pamatky",
+    "count_all": 70173
+  },
+  {
+    "key": "seamark:mooring:category",
+    "count_all": 69972
+  },
+  {
+    "key": "KSJ2:ODC",
+    "count_all": 69861
+  },
+  {
+    "key": "parcel_pickup",
+    "count_all": 69800
+  },
+  {
+    "key": "category",
+    "count_all": 69548
+  },
+  {
+    "key": "brand:ru",
+    "count_all": 69414
+  },
+  {
+    "key": "couplings:diameters",
+    "count_all": 69377
+  },
+  {
+    "key": "diet:vegan",
+    "count_all": 68805
+  },
+  {
+    "key": "statscan:rbuid",
+    "count_all": 68775
+  },
+  {
+    "key": "damage:event",
+    "count_all": 68548
+  },
+  {
+    "key": "min_age",
+    "count_all": 68459
+  },
+  {
+    "key": "royal_cypher",
+    "count_all": 68321
+  },
+  {
+    "key": "ref:BG:id",
+    "count_all": 68147
+  },
+  {
+    "key": "fire_operator",
+    "count_all": 68145
+  },
+  {
+    "key": "species:es",
+    "count_all": 68065
+  },
+  {
+    "key": "name:bg",
+    "count_all": 67781
+  },
+  {
+    "key": "name:lt",
+    "count_all": 67570
+  },
+  {
+    "key": "IBGE:COD_UNICO_ENDERECO",
+    "count_all": 67506
+  },
+  {
+    "key": "site_name",
+    "count_all": 67321
+  },
+  {
+    "key": "name:cs",
+    "count_all": 67188
+  },
+  {
+    "key": "name_2",
+    "count_all": 67135
+  },
+  {
+    "key": "constituency",
+    "count_all": 66835
+  },
+  {
+    "key": "plot_number",
+    "count_all": 66777
+  },
+  {
+    "key": "highway:class:pl",
+    "count_all": 66750
+  },
+  {
+    "key": "ref:usrn",
+    "count_all": 66717
+  },
+  {
+    "key": "ref:vatin",
+    "count_all": 66572
+  },
+  {
+    "key": "heritage:website",
+    "count_all": 66363
+  },
+  {
+    "key": "axle_load",
+    "count_all": 66261
+  },
+  {
+    "key": "tree_form",
+    "count_all": 66173
+  },
+  {
+    "key": "railway:signal:minor:form",
+    "count_all": 66118
+  },
+  {
+    "key": "seamark:light:colour",
+    "count_all": 66072
+  },
+  {
+    "key": "name:ro",
+    "count_all": 65883
+  },
+  {
+    "key": "geobase:UUID",
+    "count_all": 65803
+  },
+  {
+    "key": "railway:signal:main:height",
+    "count_all": 65751
+  },
+  {
+    "key": "name:ko-Hani",
+    "count_all": 65504
+  },
+  {
+    "key": "payment:app",
+    "count_all": 65485
+  },
+  {
+    "key": "source:surface",
+    "count_all": 65259
+  },
+  {
+    "key": "crossing:markings:colour",
+    "count_all": 64941
+  },
+  {
+    "key": "old_ref:1945",
+    "count_all": 64701
+  },
+  {
+    "key": "recycling:plastic_packaging",
+    "count_all": 64465
+  },
+  {
+    "key": "railway:signal:minor",
+    "count_all": 64432
+  },
+  {
+    "key": "railway:signal:speed_limit:speed",
+    "count_all": 64338
+  },
+  {
+    "key": "railway:signal:distant",
+    "count_all": 64316
+  },
+  {
+    "key": "ref:GB:wpd_site",
+    "count_all": 64245
+  },
+  {
+    "key": "ref:colour_tx",
+    "count_all": 64234
+  },
+  {
+    "key": "railway:signal:distant:form",
+    "count_all": 64134
+  },
+  {
+    "key": "maxwidth",
+    "count_all": 64052
+  },
+  {
+    "key": "name:kk",
+    "count_all": 63904
+  },
+  {
+    "key": "destroyed:building",
+    "count_all": 63844
+  },
+  {
+    "key": "rooms",
+    "count_all": 63833
+  },
+  {
+    "key": "seamark:buoy_lateral:colour",
+    "count_all": 63823
+  },
+  {
+    "key": "FIXME",
+    "count_all": 63823
+  },
+  {
+    "key": "dcgis:square",
+    "count_all": 63786
+  },
+  {
+    "key": "authentication:app",
+    "count_all": 63765
+  },
+  {
+    "key": "school:FR",
+    "count_all": 63354
+  },
+  {
+    "key": "old_name:uk",
+    "count_all": 63343
+  },
+  {
+    "key": "railway:track_type",
+    "count_all": 63047
+  },
+  {
+    "key": "source_ref:url",
+    "count_all": 62955
+  },
+  {
+    "key": "is_sidepath",
+    "count_all": 62807
+  },
+  {
+    "key": "second_hand",
+    "count_all": 62574
+  },
+  {
+    "key": "canal",
+    "count_all": 62533
+  },
+  {
+    "key": "stars",
+    "count_all": 62515
+  },
+  {
+    "key": "dcgis:lot",
+    "count_all": 62509
+  },
+  {
+    "key": "seamark:light:character",
+    "count_all": 62488
+  },
+  {
+    "key": "addr:city:ar",
+    "count_all": 62077
+  },
+  {
+    "key": "light:power",
+    "count_all": 62045
+  },
+  {
+    "key": "building:type:pl",
+    "count_all": 62010
+  },
+  {
+    "key": "beauty",
+    "count_all": 61941
+  },
+  {
+    "key": "ref:en",
+    "count_all": 61816
+  },
+  {
+    "key": "contact:mobile",
+    "count_all": 61684
+  },
+  {
+    "key": "name:be-tarask",
+    "count_all": 61469
+  },
+  {
+    "key": "maxspeed:freight",
+    "count_all": 61462
+  },
+  {
+    "key": "name:genitive",
+    "count_all": 61410
+  },
+  {
+    "key": "ref:INSEE",
+    "count_all": 61351
+  },
+  {
+    "key": "disused:highway",
+    "count_all": 61335
+  },
+  {
+    "key": "ref:UAI",
+    "count_all": 61131
+  },
+  {
+    "key": "street_cabinet",
+    "count_all": 61107
+  },
+  {
+    "key": "bdouble",
+    "count_all": 60768
+  },
+  {
+    "key": "seamark:topmark:colour",
+    "count_all": 60674
+  },
+  {
+    "key": "tents",
+    "count_all": 60553
+  },
+  {
+    "key": "damage:Melissa",
+    "count_all": 60349
+  },
+  {
+    "key": "floor:material",
+    "count_all": 60307
+  },
+  {
+    "key": "ref:GDF_pi_ciu",
+    "count_all": 60244
+  },
+  {
+    "key": "maxweightrating",
+    "count_all": 60112
+  },
+  {
+    "key": "tiger:name_direction_suffix_1",
+    "count_all": 60026
+  },
+  {
+    "key": "seamark:buoy_lateral:shape",
+    "count_all": 59847
+  },
+  {
+    "key": "seamark:buoy_lateral:category",
+    "count_all": 59795
+  },
+  {
+    "key": "compressed_air",
+    "count_all": 59621
+  },
+  {
+    "key": "source:damage:Melissa",
+    "count_all": 59223
+  },
+  {
+    "key": "class:bicycle",
+    "count_all": 59052
+  },
+  {
+    "key": "recycling:plastic_bottles",
+    "count_all": 58976
+  },
+  {
+    "key": "nhd-shp:fdate",
+    "count_all": 58879
+  },
+  {
+    "key": "bak:fac_type1",
+    "count_all": 58841
+  },
+  {
+    "key": "owner:wikidata",
+    "count_all": 58823
+  },
+  {
+    "key": "name:prefix:ru",
+    "count_all": 58761
+  },
+  {
+    "key": "narrow",
+    "count_all": 58716
+  },
+  {
+    "key": "snowplowing",
+    "count_all": 58609
+  },
+  {
+    "key": "damage:Melissa:assessment",
+    "count_all": 58607
+  },
+  {
+    "key": "ref:athensclarkeaddress",
+    "count_all": 58556
+  },
+  {
+    "key": "old_addr:housename",
+    "count_all": 58269
+  },
+  {
+    "key": "damage",
+    "count_all": 57928
+  },
+  {
+    "key": "name:mi",
+    "count_all": 57917
+  },
+  {
+    "key": "building:architecture",
+    "count_all": 57786
+  },
+  {
+    "key": "community_centre",
+    "count_all": 57679
+  },
+  {
+    "key": "ewmapa:warstwa",
+    "count_all": 57665
+  },
+  {
+    "key": "is_in:village",
+    "count_all": 57581
+  },
+  {
+    "key": "fountain",
+    "count_all": 57411
+  },
+  {
+    "key": "name:prefix:be",
+    "count_all": 57272
+  },
+  {
+    "key": "max_age",
+    "count_all": 57163
+  },
+  {
+    "key": "is_in:municipality",
+    "count_all": 57094
+  },
+  {
+    "key": "message",
+    "count_all": 57041
+  },
+  {
+    "key": "nhd-shp:com_id",
+    "count_all": 56978
+  },
+  {
+    "key": "alt_name:ar",
+    "count_all": 56970
+  },
+  {
+    "key": "gtfs:feed",
+    "count_all": 56767
+  },
+  {
+    "key": "rotor:diameter",
+    "count_all": 56718
+  },
+  {
+    "key": "caravans",
+    "count_all": 56604
+  },
+  {
+    "key": "irrigation",
+    "count_all": 56599
+  },
+  {
+    "key": "cycleway:left:lane",
+    "count_all": 56594
+  },
+  {
+    "key": "payment:notes",
+    "count_all": 56511
+  },
+  {
+    "key": "ref:HNITNUM",
+    "count_all": 56418
+  },
+  {
+    "key": "access:conditional",
+    "count_all": 56334
+  },
+  {
+    "key": "kerb:height",
+    "count_all": 55956
+  },
+  {
+    "key": "field_name",
+    "count_all": 55749
+  },
+  {
+    "key": "tee",
+    "count_all": 55685
+  },
+  {
+    "key": "payment:maestro",
+    "count_all": 55584
+  },
+  {
+    "key": "bak:fac_type2",
+    "count_all": 55534
+  },
+  {
+    "key": "source:postal_code",
+    "count_all": 55491
+  },
+  {
+    "key": "IBGE:CD_ADMINIS",
+    "count_all": 55405
+  },
+  {
+    "key": "sides",
+    "count_all": 55352
+  },
+  {
+    "key": "flood_prone",
+    "count_all": 55345
+  },
+  {
+    "key": "operator:ko",
+    "count_all": 55328
+  },
+  {
+    "key": "source:address",
+    "count_all": 55009
+  },
+  {
+    "key": "name:hy",
+    "count_all": 54925
+  },
+  {
+    "key": "railway:ls",
+    "count_all": 54894
+  },
+  {
+    "key": "access:delivery",
+    "count_all": 54845
+  },
+  {
+    "key": "railway:ctcs",
+    "count_all": 54837
+  },
+  {
+    "key": "ref:penndot",
+    "count_all": 54811
+  },
+  {
+    "key": "goods",
+    "count_all": 54598
+  },
+  {
+    "key": "maxwidth:physical",
+    "count_all": 54278
+  },
+  {
+    "key": "network:zh",
+    "count_all": 54249
+  },
+  {
+    "key": "lockable",
+    "count_all": 54246
+  },
+  {
+    "key": "reg_name",
+    "count_all": 54172
+  },
+  {
+    "key": "KSJ2:filename",
+    "count_all": 54066
+  },
+  {
+    "key": "socket:type2:output",
+    "count_all": 53952
+  },
+  {
+    "key": "rwn_ref",
+    "count_all": 53825
+  },
+  {
+    "key": "NJDOT_SRI",
+    "count_all": 53795
+  },
+  {
+    "key": "trolleybus",
+    "count_all": 53787
+  },
+  {
+    "key": "cash_in",
+    "count_all": 53744
+  },
+  {
+    "key": "damage:Chido",
+    "count_all": 53576
+  },
+  {
+    "key": "change:lanes:forward",
+    "count_all": 53565
+  },
+  {
+    "key": "couplings:type",
+    "count_all": 53493
+  },
+  {
+    "key": "ref:zh",
+    "count_all": 53233
+  },
+  {
+    "key": "NHD:FLOWDIR",
+    "count_all": 53077
+  },
+  {
+    "key": "construction:railway:etcs",
+    "count_all": 53070
+  },
+  {
+    "key": "gtfs:stop_code",
+    "count_all": 53022
+  },
+  {
+    "key": "cycle_barrier",
+    "count_all": 53020
+  },
+  {
+    "key": "railway:scmt",
+    "count_all": 52866
+  },
+  {
+    "key": "winter_service",
+    "count_all": 52713
+  },
+  {
+    "key": "name:vi",
+    "count_all": 52301
+  },
+  {
+    "key": "seamark:rock:water_level",
+    "count_all": 52291
+  },
+  {
+    "key": "seamark:buoy_lateral:system",
+    "count_all": 52136
+  },
+  {
+    "key": "was:building",
+    "count_all": 51928
+  },
+  {
+    "key": "animated",
+    "count_all": 51927
+  },
+  {
+    "key": "change:lanes:backward",
+    "count_all": 51892
+  },
+  {
+    "key": "name:ml",
+    "count_all": 51833
+  },
+  {
+    "key": "cycleway:right:buffer",
+    "count_all": 51782
+  },
+  {
+    "key": "allotments",
+    "count_all": 51729
+  },
+  {
+    "key": "platform:width",
+    "count_all": 51676
+  },
+  {
+    "key": "paving_stones:shape",
+    "count_all": 51537
+  },
+  {
+    "key": "name:be:word_stress",
+    "count_all": 51493
+  },
+  {
+    "key": "pole",
+    "count_all": 51471
+  },
+  {
+    "key": "flashing_lights",
+    "count_all": 51406
+  },
+  {
+    "key": "bridge:support",
+    "count_all": 51307
+  },
+  {
+    "key": "ref:US:NID",
+    "count_all": 51273
+  },
+  {
+    "key": "year_of_construction",
+    "count_all": 51245
+  },
+  {
+    "key": "telecom:medium",
+    "count_all": 51115
+  },
+  {
+    "key": "cycleway:width",
+    "count_all": 51049
+  },
+  {
+    "key": "naptan:BusStopType",
+    "count_all": 51031
+  },
+  {
+    "key": "power_supply",
+    "count_all": 50820
+  },
+  {
+    "key": "GNS:modify_date",
+    "count_all": 50779
+  },
+  {
+    "key": "damage:Chido:assessment",
+    "count_all": 50747
+  },
+  {
+    "key": "naptan:ShortCommonName",
+    "count_all": 50735
+  },
+  {
+    "key": "accuracy",
+    "count_all": 50713
+  },
+  {
+    "key": "luminous",
+    "count_all": 50438
+  },
+  {
+    "key": "bicycle_rental",
+    "count_all": 50396
+  },
+  {
+    "key": "naptan:StopAreaCode",
+    "count_all": 50354
+  },
+  {
+    "key": "naptan:StopAreaType",
+    "count_all": 50322
+  },
+  {
+    "key": "ref:GB:usrn",
+    "count_all": 50213
+  },
+  {
+    "key": "railway:aws",
+    "count_all": 50192
+  },
+  {
+    "key": "maintenance",
+    "count_all": 50179
+  },
+  {
+    "key": "nhd-shp:fcode",
+    "count_all": 50179
+  },
+  {
+    "key": "building:place",
+    "count_all": 49908
+  },
+  {
+    "key": "bunker_type",
+    "count_all": 49805
+  },
+  {
+    "key": "name:be-tarask:word_stress",
+    "count_all": 49728
+  },
+  {
+    "key": "ref:inspire",
+    "count_all": 49618
+  },
+  {
+    "key": "divipola",
+    "count_all": 49550
+  },
+  {
+    "key": "payment:american_express",
+    "count_all": 49536
+  },
+  {
+    "key": "gvr:code",
+    "count_all": 49243
+  },
+  {
+    "key": "note:addr_place",
+    "count_all": 49160
+  },
+  {
+    "key": "flag:name",
+    "count_all": 49111
+  },
+  {
+    "key": "royal_cypher:wikidata",
+    "count_all": 48914
+  },
+  {
+    "key": "official_ref",
+    "count_all": 48903
+  },
+  {
+    "key": "cairn",
+    "count_all": 48832
+  },
+  {
+    "key": "taxon:en",
+    "count_all": 48795
+  },
+  {
+    "key": "toilets:handwashing",
+    "count_all": 48763
+  },
+  {
+    "key": "is_in:country_code",
+    "count_all": 48487
+  },
+  {
+    "key": "flag:wikidata",
+    "count_all": 48485
+  },
+  {
+    "key": "handrail:left",
+    "count_all": 48259
+  },
+  {
+    "key": "railway:tpws",
+    "count_all": 48256
+  },
+  {
+    "key": "source:designation",
+    "count_all": 48235
+  },
+  {
+    "key": "cycle_network",
+    "count_all": 48183
+  },
+  {
+    "key": "handrail:right",
+    "count_all": 48171
+  },
+  {
+    "key": "school",
+    "count_all": 47977
+  },
+  {
+    "key": "name:tr",
+    "count_all": 47892
+  },
+  {
+    "key": "division_code",
+    "count_all": 47836
+  },
+  {
+    "key": "currency:EUR",
+    "count_all": 47820
+  },
+  {
+    "key": "duration",
+    "count_all": 47752
+  },
+  {
+    "key": "ramp:wheelchair",
+    "count_all": 47660
+  },
+  {
+    "key": "fuel:octane_98",
+    "count_all": 47394
+  },
+  {
+    "key": "building:ownership",
+    "count_all": 47212
+  },
+  {
+    "key": "seamark:light:period",
+    "count_all": 47202
+  },
+  {
+    "key": "building:use:residential",
+    "count_all": 47183
+  },
+  {
+    "key": "fire_hydrant:street",
+    "count_all": 47030
+  },
+  {
+    "key": "addr:subcounty",
+    "count_all": 46911
+  },
+  {
+    "key": "name:nan-Latn-tailo",
+    "count_all": 46861
+  },
+  {
+    "key": "tumulus",
+    "count_all": 46832
+  },
+  {
+    "key": "name:nan-Latn-pehoeji",
+    "count_all": 46788
+  },
+  {
+    "key": "motorboat",
+    "count_all": 46769
+  },
+  {
+    "key": "building:fi:id",
+    "count_all": 46692
+  },
+  {
+    "key": "railway:signal:shunting",
+    "count_all": 46629
+  },
+  {
+    "key": "ref:FR:ANFR",
+    "count_all": 46612
+  },
+  {
+    "key": "railway:signal:shunting:form",
+    "count_all": 46571
+  },
+  {
+    "key": "enforcement",
+    "count_all": 46567
+  },
+  {
+    "key": "count",
+    "count_all": 46349
+  },
+  {
+    "key": "access:roof",
+    "count_all": 46269
+  },
+  {
+    "key": "diocese",
+    "count_all": 46247
+  },
+  {
+    "key": "maxweightrating:hgv",
+    "count_all": 46240
+  },
+  {
+    "key": "name:cy",
+    "count_all": 46006
+  },
+  {
+    "key": "bus:lanes",
+    "count_all": 45950
+  },
+  {
+    "key": "naptan:Crossing",
+    "count_all": 45900
+  },
+  {
+    "key": "damage:type",
+    "count_all": 45814
+  },
+  {
+    "key": "network:ko",
+    "count_all": 45692
+  },
+  {
+    "key": "lift_gate:type",
+    "count_all": 45683
+  },
+  {
+    "key": "motor_vehicle:conditional",
+    "count_all": 45667
+  },
+  {
+    "key": "old_ref_legislative",
+    "count_all": 45657
+  },
+  {
+    "key": "toll:bus",
+    "count_all": 45561
+  },
+  {
+    "key": "check_date:smoothness",
+    "count_all": 45553
+  },
+  {
+    "key": "tiger:zip_left_2",
+    "count_all": 45409
+  },
+  {
+    "key": "building:floor_area",
+    "count_all": 45393
+  },
+  {
+    "key": "railway:signal:distant:height",
+    "count_all": 45047
+  },
+  {
+    "key": "line_arrangement",
+    "count_all": 44982
+  },
+  {
+    "key": "tmc",
+    "count_all": 44927
+  },
+  {
+    "key": "building:state_of_the_house",
+    "count_all": 44823
+  },
+  {
+    "key": "railway:signal:combined:form",
+    "count_all": 44661
+  },
+  {
+    "key": "railway:signal:combined",
+    "count_all": 44604
+  },
+  {
+    "key": "addr:housename:zh",
+    "count_all": 44572
+  },
+  {
+    "key": "ref:mhs",
+    "count_all": 44525
+  },
+  {
+    "key": "gate:type",
+    "count_all": 44466
+  },
+  {
+    "key": "railway:rail",
+    "count_all": 44440
+  },
+  {
+    "key": "tiger:name_type_2",
+    "count_all": 44347
+  },
+  {
+    "key": "ref:geopoz",
+    "count_all": 44280
+  },
+  {
+    "key": "genus:fr",
+    "count_all": 44227
+  },
+  {
+    "key": "smoothness:date",
+    "count_all": 44170
+  },
+  {
+    "key": "note:old_railway_operator",
+    "count_all": 44117
+  },
+  {
+    "key": "railway:signal:distant:states",
+    "count_all": 44064
+  },
+  {
+    "key": "toilets:access",
+    "count_all": 43869
+  },
+  {
+    "key": "parking:lane:right",
+    "count_all": 43865
+  },
+  {
+    "key": "mapwithai:source",
+    "count_all": 43841
+  },
+  {
+    "key": "source:maxspeed:forward",
+    "count_all": 43822
+  },
+  {
+    "key": "top_ele",
+    "count_all": 43804
+  },
+  {
+    "key": "athletics",
+    "count_all": 43799
+  },
+  {
+    "key": "manufacturer:type",
+    "count_all": 43774
+  },
+  {
+    "key": "razed:building",
+    "count_all": 43659
+  },
+  {
+    "key": "driveway",
+    "count_all": 43561
+  },
+  {
+    "key": "name:signed",
+    "count_all": 43368
+  },
+  {
+    "key": "source:maxspeed:backward",
+    "count_all": 43089
+  },
+  {
+    "key": "facebook",
+    "count_all": 42989
+  },
+  {
+    "key": "object:postcode",
+    "count_all": 42878
+  },
+  {
+    "key": "socket:type2_combo",
+    "count_all": 42670
+  },
+  {
+    "key": "fire_hydrant:housenumber",
+    "count_all": 42404
+  },
+  {
+    "key": "website:menu",
+    "count_all": 42353
+  },
+  {
+    "key": "surface:colour",
+    "count_all": 42199
+  },
+  {
+    "key": "name:nan-Hant",
+    "count_all": 42124
+  },
+  {
+    "key": "building:category_of_the_house",
+    "count_all": 42121
+  },
+  {
+    "key": "GeoBaseNHN:DatasetName",
+    "count_all": 42084
+  },
+  {
+    "key": "generator:place",
+    "count_all": 42048
+  },
+  {
+    "key": "NHD:Elevation",
+    "count_all": 41979
+  },
+  {
+    "key": "recycling:waste",
+    "count_all": 41960
+  },
+  {
+    "key": "IPP:CodEdificio",
+    "count_all": 41887
+  },
+  {
+    "key": "admin_type:PH",
+    "count_all": 41884
+  },
+  {
+    "key": "old_name:ru",
+    "count_all": 41816
+  },
+  {
+    "key": "ephemeral",
+    "count_all": 41648
+  },
+  {
+    "key": "railway:signal:speed_limit:height",
+    "count_all": 41416
+  },
+  {
+    "key": "recycling:cardboard",
+    "count_all": 41415
+  },
+  {
+    "key": "ref:addr",
+    "count_all": 41405
+  },
+  {
+    "key": "cycleway:left:oneway",
+    "count_all": 41331
+  },
+  {
+    "key": "time",
+    "count_all": 41312
+  },
+  {
+    "key": "paving_stones:material",
+    "count_all": 41203
+  },
+  {
+    "key": "description:en",
+    "count_all": 41148
+  },
+  {
+    "key": "railway:signal:combined:function",
+    "count_all": 41141
+  },
+  {
+    "key": "name:ta",
+    "count_all": 41068
+  },
+  {
+    "key": "service_times",
+    "count_all": 40676
+  },
+  {
+    "key": "object:housenumber",
+    "count_all": 40603
+  },
+  {
+    "key": "gtfs:route_id",
+    "count_all": 40552
+  },
+  {
+    "key": "cycleway:right:oneway",
+    "count_all": 40531
+  },
+  {
+    "key": "razed:railway",
+    "count_all": 40459
+  },
+  {
+    "key": "date",
+    "count_all": 40418
+  },
+  {
+    "key": "toilets:position",
+    "count_all": 40406
+  },
+  {
+    "key": "mountain_pass",
+    "count_all": 40377
+  },
+  {
+    "key": "species:ro",
+    "count_all": 40322
+  },
+  {
+    "key": "location:accuracy",
+    "count_all": 40164
+  },
+  {
+    "key": "cosmha",
+    "count_all": 40122
+  },
+  {
+    "key": "name:mk",
+    "count_all": 40088
+  },
+  {
+    "key": "light:aviation",
+    "count_all": 40085
+  },
+  {
+    "key": "hcpaogis:dorcode",
+    "count_all": 39953
+  },
+  {
+    "key": "maxspeed:variable",
+    "count_all": 39932
+  },
+  {
+    "key": "review",
+    "count_all": 39927
+  },
+  {
+    "key": "crossing:saltire",
+    "count_all": 39859
+  },
+  {
+    "key": "stile",
+    "count_all": 39825
+  },
+  {
+    "key": "parking:fee",
+    "count_all": 39789
+  },
+  {
+    "key": "proposed:voltage",
+    "count_all": 39730
+  },
+  {
+    "key": "massgis:IT_VALDESC",
+    "count_all": 39679
+  },
+  {
+    "key": "ref:GB:tflcid",
+    "count_all": 39605
+  },
+  {
+    "key": "proposed:electrified",
+    "count_all": 39523
+  },
+  {
+    "key": "massgis:SOURCE",
+    "count_all": 39519
+  },
+  {
+    "key": "land_property",
+    "count_all": 39516
+  },
+  {
+    "key": "proposed:frequency",
+    "count_all": 39397
+  },
+  {
+    "key": "source:destination",
+    "count_all": 39389
+  },
+  {
+    "key": "maxspeed:practical",
+    "count_all": 39375
+  },
+  {
+    "key": "lamp_operator",
+    "count_all": 39320
+  },
+  {
+    "key": "ssr:type",
+    "count_all": 39187
+  },
+  {
+    "key": "destination:colour",
+    "count_all": 39140
+  },
+  {
+    "key": "old_ref:legislative",
+    "count_all": 39117
+  },
+  {
+    "key": "heritage:ref",
+    "count_all": 39112
+  },
+  {
+    "key": "utahagrc:parcelid",
+    "count_all": 39012
+  },
+  {
+    "key": "mhs:inscription_date",
+    "count_all": 38969
+  },
+  {
+    "key": "object:country",
+    "count_all": 38897
+  },
+  {
+    "key": "GNS:dsg_string",
+    "count_all": 38811
+  },
+  {
+    "key": "id",
+    "count_all": 38755
+  },
+  {
+    "key": "mml:ref",
+    "count_all": 38741
+  },
+  {
+    "key": "koatuu",
+    "count_all": 38675
+  },
+  {
+    "key": "fuel:lpg",
+    "count_all": 38634
+  },
+  {
+    "key": "ref:FR:SIS",
+    "count_all": 38632
+  },
+  {
+    "key": "massgis:PALIS_ID",
+    "count_all": 38596
+  },
+  {
+    "key": "bottle",
+    "count_all": 38541
+  },
+  {
+    "key": "massgis:IT_VALC",
+    "count_all": 38526
+  },
+  {
+    "key": "massgis:WETCODE",
+    "count_all": 38525
+  },
+  {
+    "key": "massgis:POLY_CODE",
+    "count_all": 38522
+  },
+  {
+    "key": "massgis:SOURCE_SCA",
+    "count_all": 38521
+  },
+  {
+    "key": "massgis:OBJECTID",
+    "count_all": 38516
+  },
+  {
+    "key": "check_date:cycleway",
+    "count_all": 38427
+  },
+  {
+    "key": "ramp:stroller",
+    "count_all": 38420
+  },
+  {
+    "key": "ele:accuracy",
+    "count_all": 38414
+  },
+  {
+    "key": "reservoir_type",
+    "count_all": 38403
+  },
+  {
+    "key": "addr:housename:en",
+    "count_all": 38270
+  },
+  {
+    "key": "parking:right:restriction",
+    "count_all": 38253
+  },
+  {
+    "key": "townhall:type",
+    "count_all": 38246
+  },
+  {
+    "key": "ref:DK:cvr",
+    "count_all": 38099
+  },
+  {
+    "key": "automated",
+    "count_all": 37990
+  },
+  {
+    "key": "conveying",
+    "count_all": 37975
+  },
+  {
+    "key": "source:lanes",
+    "count_all": 37926
+  },
+  {
+    "key": "addr:community",
+    "count_all": 37655
+  },
+  {
+    "key": "height:hub",
+    "count_all": 37646
+  },
+  {
+    "key": "tunnel:name",
+    "count_all": 37609
+  },
+  {
+    "key": "ref:ruian",
+    "count_all": 37588
+  },
+  {
+    "key": "cycle_barrier:installation",
+    "count_all": 37469
+  },
+  {
+    "key": "rating",
+    "count_all": 37418
+  },
+  {
+    "key": "source_date",
+    "count_all": 37326
+  },
+  {
+    "key": "maxlength",
+    "count_all": 37311
+  },
+  {
+    "key": "addr:division",
+    "count_all": 37305
+  },
+  {
+    "key": "removed:building",
+    "count_all": 37234
+  },
+  {
+    "key": "railway:etms",
+    "count_all": 37109
+  },
+  {
+    "key": "addr:barangay",
+    "count_all": 37099
+  },
+  {
+    "key": "share_taxi",
+    "count_all": 37066
+  },
+  {
+    "key": "description:de",
+    "count_all": 36960
+  },
+  {
+    "key": "wall:material",
+    "count_all": 36788
+  },
+  {
+    "key": "gst:feat_id",
+    "count_all": 36677
+  },
+  {
+    "key": "railway:signal:minor:height",
+    "count_all": 36610
+  },
+  {
+    "key": "cesena:ref_id",
+    "count_all": 36586
+  },
+  {
+    "key": "ref:FR:FINESS",
+    "count_all": 36571
+  },
+  {
+    "key": "destination:ref:lanes",
+    "count_all": 36478
+  },
+  {
+    "key": "TMC:cid_58:tabcd_1:LocationCode",
+    "count_all": 36463
+  },
+  {
+    "key": "TMC:cid_58:tabcd_1:Class",
+    "count_all": 36390
+  },
+  {
+    "key": "TMC:cid_58:tabcd_1:LCLversion",
+    "count_all": 36350
+  },
+  {
+    "key": "parking:lane:left",
+    "count_all": 36333
+  },
+  {
+    "key": "recycling:shoes",
+    "count_all": 36284
+  },
+  {
+    "key": "source:pkey",
+    "count_all": 36180
+  },
+  {
+    "key": "KSJ2:ADS",
+    "count_all": 36179
+  },
+  {
+    "key": "maxweight:conditional",
+    "count_all": 36093
+  },
+  {
+    "key": "old_addr:street",
+    "count_all": 36039
+  },
+  {
+    "key": "source:heritage",
+    "count_all": 36028
+  },
+  {
+    "key": "socket:type2_combo:output",
+    "count_all": 35946
+  },
+  {
+    "key": "maxspeed:source",
+    "count_all": 35912
+  },
+  {
+    "key": "railway:signal:minor:states",
+    "count_all": 35888
+  },
+  {
+    "key": "logging:start_date",
+    "count_all": 35872
+  },
+  {
+    "key": "national_highways:area",
+    "count_all": 35833
+  },
+  {
+    "key": "destination:ref:to",
+    "count_all": 35823
+  },
+  {
+    "key": "subject:wikipedia",
+    "count_all": 35763
+  },
+  {
+    "key": "ref:FR:STIF",
+    "count_all": 35735
+  },
+  {
+    "key": "building:cladding",
+    "count_all": 35692
+  },
+  {
+    "key": "working",
+    "count_all": 35688
+  },
+  {
+    "key": "species:ja",
+    "count_all": 35638
+  },
+  {
+    "key": "source:addr:street",
+    "count_all": 35532
+  },
+  {
+    "key": "implicit",
+    "count_all": 35523
+  },
+  {
+    "key": "is_sidepath:of",
+    "count_all": 35515
+  },
+  {
+    "key": "legal_type:FR",
+    "count_all": 35412
+  },
+  {
+    "key": "KSJ2:AdminArea",
+    "count_all": 35372
+  },
+  {
+    "key": "full_name",
+    "count_all": 35359
+  },
+  {
+    "key": "railway:signal:combined:states",
+    "count_all": 35339
+  },
+  {
+    "key": "project",
+    "count_all": 35323
+  },
+  {
+    "key": "markings",
+    "count_all": 35313
+  },
+  {
+    "key": "check_date:capacity",
+    "count_all": 35277
+  },
+  {
+    "key": "source:damage:Chido",
+    "count_all": 35219
+  },
+  {
+    "key": "damage:Chido:event",
+    "count_all": 35176
+  },
+  {
+    "key": "ref:DK:cvr:pnummer",
+    "count_all": 35167
+  },
+  {
+    "key": "disc_golf",
+    "count_all": 35101
+  },
+  {
+    "key": "shrubbery:density",
+    "count_all": 35068
+  },
+  {
+    "key": "contact:linkedin",
+    "count_all": 35049
+  },
+  {
+    "key": "private",
+    "count_all": 35047
+  },
+  {
+    "key": "is_in:province",
+    "count_all": 35021
+  },
+  {
+    "key": "tomb",
+    "count_all": 34987
+  },
+  {
+    "key": "katotth",
+    "count_all": 34968
+  },
+  {
+    "key": "height_ft",
+    "count_all": 34952
+  },
+  {
+    "key": "ref:CRFOP",
+    "count_all": 34949
+  },
+  {
+    "key": "check_date:tactile_paving",
+    "count_all": 34924
+  },
+  {
+    "key": "abandoned:man_made",
+    "count_all": 34816
+  },
+  {
+    "key": "frontage_road",
+    "count_all": 34548
+  },
+  {
+    "key": "name:tt",
+    "count_all": 34507
+  },
+  {
+    "key": "name:pa",
+    "count_all": 34497
+  },
+  {
+    "key": "name:right",
+    "count_all": 34460
+  },
+  {
+    "key": "contact:ok",
+    "count_all": 34438
+  },
+  {
+    "key": "name:left",
+    "count_all": 34427
+  },
+  {
+    "key": "fire_hydrant:city",
+    "count_all": 34413
+  },
+  {
+    "key": "railway:signal:main:substitute_signal",
+    "count_all": 34339
+  },
+  {
+    "key": "recycling:green_waste",
+    "count_all": 34312
+  },
+  {
+    "key": "ref:linz:place_id",
+    "count_all": 34290
+  },
+  {
+    "key": "network:ja",
+    "count_all": 34246
+  },
+  {
+    "key": "backup_generator",
+    "count_all": 34239
+  },
+  {
+    "key": "traffic_sign:2",
+    "count_all": 34149
+  },
+  {
+    "key": "construction:railway",
+    "count_all": 34131
+  },
+  {
+    "key": "lwn_name",
+    "count_all": 34119
+  },
+  {
+    "key": "backcountry",
+    "count_all": 34105
+  },
+  {
+    "key": "parking:right:fee",
+    "count_all": 34104
+  },
+  {
+    "key": "fvst:navnelbnr",
+    "count_all": 34004
+  },
+  {
+    "key": "emergency:phone",
+    "count_all": 33888
+  },
+  {
+    "key": "source:type",
+    "count_all": 33844
+  },
+  {
+    "key": "gns:dsg",
+    "count_all": 33749
+  },
+  {
+    "key": "piste:name",
+    "count_all": 33728
+  },
+  {
+    "key": "ferry",
+    "count_all": 33714
+  },
+  {
+    "key": "alt_name:zh",
+    "count_all": 33688
+  },
+  {
+    "key": "njgin:guid",
+    "count_all": 33656
+  },
+  {
+    "key": "id_origin",
+    "count_all": 33576
+  },
+  {
+    "key": "organic",
+    "count_all": 33528
+  },
+  {
+    "key": "building:start_date",
+    "count_all": 33520
+  },
+  {
+    "key": "taxi",
+    "count_all": 33482
+  },
+  {
+    "key": "ref:EU:EVSE",
+    "count_all": 33437
+  },
+  {
+    "key": "post:city",
+    "count_all": 33423
+  },
+  {
+    "key": "disused:building",
+    "count_all": 33411
+  },
+  {
+    "key": "maxspeed:hgv:conditional",
+    "count_all": 33411
+  },
+  {
+    "key": "bar",
+    "count_all": 33370
+  },
+  {
+    "key": "aquaculture",
+    "count_all": 33294
+  },
+  {
+    "key": "flour_fortified",
+    "count_all": 33262
+  },
+  {
+    "key": "fee:conditional",
+    "count_all": 33245
+  },
+  {
+    "key": "parking:left:restriction",
+    "count_all": 33243
+  },
+  {
+    "key": "addr:hamlet:de",
+    "count_all": 33206
+  },
+  {
+    "key": "addr:hamlet:it",
+    "count_all": 33123
+  },
+  {
+    "key": "building:floor",
+    "count_all": 33098
+  },
+  {
+    "key": "name:gl",
+    "count_all": 33097
+  },
+  {
+    "key": "unocha:pcode",
+    "count_all": 33087
+  },
+  {
+    "key": "placement:forward",
+    "count_all": 33055
+  },
+  {
+    "key": "emergency_telephone_code",
+    "count_all": 32986
+  },
+  {
+    "key": "railway:signal:shunting:height",
+    "count_all": 32976
+  },
+  {
+    "key": "is_in:town",
+    "count_all": 32944
+  },
+  {
+    "key": "name:ku",
+    "count_all": 32909
+  },
+  {
+    "key": "gtfs:stop_name:IL-MOT",
+    "count_all": 32868
+  },
+  {
+    "key": "passenger",
+    "count_all": 32753
+  },
+  {
+    "key": "class:bicycle:mtb",
+    "count_all": 32739
+  },
+  {
+    "key": "expected_rwn_route_relations",
+    "count_all": 32613
+  },
+  {
+    "key": "display",
+    "count_all": 32607
+  },
+  {
+    "key": "garden:style",
+    "count_all": 32567
+  },
+  {
+    "key": "ref:cadastre",
+    "count_all": 32471
+  },
+  {
+    "key": "name:te",
+    "count_all": 32389
+  },
+  {
+    "key": "ref:gid",
+    "count_all": 32318
+  },
+  {
+    "key": "person:date_of_birth",
+    "count_all": 32112
+  },
+  {
+    "key": "railway:milestone:emergency_brake_override",
+    "count_all": 32090
+  },
+  {
+    "key": "name:sw",
+    "count_all": 32063
+  },
+  {
+    "key": "name:hsb",
+    "count_all": 31844
+  },
+  {
+    "key": "est_height",
+    "count_all": 31841
+  },
+  {
+    "key": "paving_stones:length",
+    "count_all": 31696
+  },
+  {
+    "key": "oneway:mofa",
+    "count_all": 31669
+  },
+  {
+    "key": "zone:TEC",
+    "count_all": 31648
+  },
+  {
+    "key": "flow_rate",
+    "count_all": 31623
+  },
+  {
+    "key": "ref:FR:Grenoble:trees",
+    "count_all": 31593
+  },
+  {
+    "key": "fitness_station",
+    "count_all": 31581
+  },
+  {
+    "key": "ship",
+    "count_all": 31576
+  },
+  {
+    "key": "nat_name:en",
+    "count_all": 31545
+  },
+  {
+    "key": "population:pupils:2015",
+    "count_all": 31530
+  },
+  {
+    "key": "official_name:ja",
+    "count_all": 31517
+  },
+  {
+    "key": "STIF:zone",
+    "count_all": 31436
+  },
+  {
+    "key": "railway:signal:shunting:states",
+    "count_all": 31431
+  },
+  {
+    "key": "trunk",
+    "count_all": 31383
+  },
+  {
+    "key": "taxon:pt",
+    "count_all": 31362
+  },
+  {
+    "key": "source_type_imagery",
+    "count_all": 31361
+  },
+  {
+    "key": "hgv:conditional",
+    "count_all": 31345
+  },
+  {
+    "key": "source:maxweight",
+    "count_all": 31295
+  },
+  {
+    "key": "railway:signal:speed_limit_distant",
+    "count_all": 31276
+  },
+  {
+    "key": "operator:short:en",
+    "count_all": 31269
+  },
+  {
+    "key": "odbl",
+    "count_all": 31253
+  },
+  {
+    "key": "addr:pak",
+    "count_all": 31228
+  },
+  {
+    "key": "tiger:name_base_3",
+    "count_all": 31193
+  },
+  {
+    "key": "guidepost",
+    "count_all": 31176
+  },
+  {
+    "key": "payment:apple_pay",
+    "count_all": 31145
+  },
+  {
+    "key": "devices",
+    "count_all": 31123
+  },
+  {
+    "key": "gtfs:stop_id:IL-MOT",
+    "count_all": 31077
+  },
+  {
+    "key": "gtfs:stop_code:IL-MOT",
+    "count_all": 31066
+  },
+  {
+    "key": "authentication:membership_card",
+    "count_all": 31040
+  },
+  {
+    "key": "parking:both:fee",
+    "count_all": 30947
+  },
+  {
+    "key": "population:pupils:2012",
+    "count_all": 30914
+  },
+  {
+    "key": "station",
+    "count_all": 30871
+  },
+  {
+    "key": "check_date:crossing",
+    "count_all": 30852
+  },
+  {
+    "key": "source:geometry:version",
+    "count_all": 30820
+  },
+  {
+    "key": "ref:ar",
+    "count_all": 30751
+  },
+  {
+    "key": "note:de",
+    "count_all": 30722
+  },
+  {
+    "key": "playground:theme",
+    "count_all": 30716
+  },
+  {
+    "key": "school:type",
+    "count_all": 30702
+  },
+  {
+    "key": "railway:atb",
+    "count_all": 30691
+  },
+  {
+    "key": "name:uk-Latn",
+    "count_all": 30672
+  },
+  {
+    "key": "diet:halal",
+    "count_all": 30672
+  },
+  {
+    "key": "railway:signal:speed_limit_distant:form",
+    "count_all": 30666
+  },
+  {
+    "key": "seamark:beacon_lateral:category",
+    "count_all": 30578
+  },
+  {
+    "key": "ascent",
+    "count_all": 30572
+  },
+  {
+    "key": "listed_status",
+    "count_all": 30549
+  },
+  {
+    "key": "fire_hydrant:type:zh",
+    "count_all": 30513
+  },
+  {
+    "key": "currency:XBT",
+    "count_all": 30478
+  },
+  {
+    "key": "ref:UFID",
+    "count_all": 30470
+  },
+  {
+    "key": "ref:DGNID",
+    "count_all": 30470
+  },
+  {
+    "key": "name:uz",
+    "count_all": 30458
+  },
+  {
+    "key": "ref:ES:rednap",
+    "count_all": 30421
+  },
+  {
+    "key": "ref:FR:Enedis",
+    "count_all": 30380
+  },
+  {
+    "key": "editor",
+    "count_all": 30345
+  },
+  {
+    "key": "railway:ballastless",
+    "count_all": 30337
+  },
+  {
+    "key": "railway_milepost",
+    "count_all": 30300
+  },
+  {
+    "key": "old_name:de",
+    "count_all": 30253
+  },
+  {
+    "key": "diff:ref:FR:RNB",
+    "count_all": 30241
+  },
+  {
+    "key": "ref:lor",
+    "count_all": 30158
+  },
+  {
+    "key": "traffic_signals:countdown",
+    "count_all": 30140
+  },
+  {
+    "key": "BRN",
+    "count_all": 29838
+  },
+  {
+    "key": "ref:De_Lijn",
+    "count_all": 29774
+  },
+  {
+    "key": "source:power",
+    "count_all": 29771
+  },
+  {
+    "key": "railway:tvm",
+    "count_all": 29721
+  },
+  {
+    "key": "KSJ2:curve_type",
+    "count_all": 29592
+  },
+  {
+    "key": "crossing:activation",
+    "count_all": 29375
+  },
+  {
+    "key": "castle_type",
+    "count_all": 29367
+  },
+  {
+    "key": "fireplace",
+    "count_all": 29297
+  },
+  {
+    "key": "interval",
+    "count_all": 29292
+  },
+  {
+    "key": "railway:maxspeed:diverging",
+    "count_all": 29260
+  },
+  {
+    "key": "interlocking:ref",
+    "count_all": 29219
+  },
+  {
+    "key": "electricity",
+    "count_all": 29086
+  },
+  {
+    "key": "memorial:addr",
+    "count_all": 29056
+  },
+  {
+    "key": "grande_circulation",
+    "count_all": 29053
+  },
+  {
+    "key": "source:highway:class:pl",
+    "count_all": 29001
+  },
+  {
+    "key": "traffic",
+    "count_all": 28982
+  },
+  {
+    "key": "sorting_name",
+    "count_all": 28922
+  },
+  {
+    "key": "railway:shp",
+    "count_all": 28898
+  },
+  {
+    "key": "source:alt_name",
+    "count_all": 28860
+  },
+  {
+    "key": "removed:power",
+    "count_all": 28764
+  },
+  {
+    "key": "exit",
+    "count_all": 28741
+  },
+  {
+    "key": "check_date:recycling",
+    "count_all": 28678
+  },
+  {
+    "key": "shower",
+    "count_all": 28586
+  },
+  {
+    "key": "dibavod:needs:review",
+    "count_all": 28384
+  },
+  {
+    "key": "maxweightrating:hgv:conditional",
+    "count_all": 28382
+  },
+  {
+    "key": "source:description",
+    "count_all": 28361
+  },
+  {
+    "key": "route_ref:De_Lijn",
+    "count_all": 28350
+  },
+  {
+    "key": "ogr_pkid",
+    "count_all": 28341
+  },
+  {
+    "key": "ref:objectid",
+    "count_all": 28206
+  },
+  {
+    "key": "seamark:beacon_lateral:colour",
+    "count_all": 28147
+  },
+  {
+    "key": "ref:ES:catastro",
+    "count_all": 28082
+  },
+  {
+    "key": "ramp:bicycle",
+    "count_all": 28024
+  },
+  {
+    "key": "name:sk",
+    "count_all": 27945
+  },
+  {
+    "key": "ref:sap_id",
+    "count_all": 27919
+  },
+  {
+    "key": "name:ar1",
+    "count_all": 27905
+  },
+  {
+    "key": "name:bn",
+    "count_all": 27890
+  },
+  {
+    "key": "survey_point:structure",
+    "count_all": 27796
+  },
+  {
+    "key": "source_dat",
+    "count_all": 27678
+  },
+  {
+    "key": "ref:HR:kucni_broj",
+    "count_all": 27657
+  },
+  {
+    "key": "hgv:lanes",
+    "count_all": 27636
+  },
+  {
+    "key": "ref:drain_zone",
+    "count_all": 27623
+  },
+  {
+    "key": "metre_load",
+    "count_all": 27571
+  },
+  {
+    "key": "roof:angle",
+    "count_all": 27500
+  },
+  {
+    "key": "recycling:paper_packaging",
+    "count_all": 27441
+  },
+  {
+    "key": "ref:drain_type",
+    "count_all": 27432
+  },
+  {
+    "key": "ref:signed",
+    "count_all": 27419
+  },
+  {
+    "key": "toilets:num_chambers",
+    "count_all": 27410
+  },
+  {
+    "key": "ref:drain_number",
+    "count_all": 27405
+  },
+  {
+    "key": "two_sided",
+    "count_all": 27403
+  },
+  {
+    "key": "not:name",
+    "count_all": 27392
+  },
+  {
+    "key": "crown_type",
+    "count_all": 27384
+  },
+  {
+    "key": "piste:oneway",
+    "count_all": 27381
+  },
+  {
+    "key": "seamark:light:range",
+    "count_all": 27381
+  },
+  {
+    "key": "turn",
+    "count_all": 27370
+  },
+  {
+    "key": "cycleway:both:buffer",
+    "count_all": 27339
+  },
+  {
+    "key": "waterway:type",
+    "count_all": 27283
+  },
+  {
+    "key": "railway:switch:heated",
+    "count_all": 27282
+  },
+  {
+    "key": "payment:google_pay",
+    "count_all": 27237
+  },
+  {
+    "key": "maxweight:hgv",
+    "count_all": 27149
+  },
+  {
+    "key": "was:highway",
+    "count_all": 27124
+  },
+  {
+    "key": "name:ne",
+    "count_all": 27124
+  },
+  {
+    "key": "destination:lang:en",
+    "count_all": 27110
+  },
+  {
+    "key": "surface:grade",
+    "count_all": 27099
+  },
+  {
+    "key": "fortification_type",
+    "count_all": 27079
+  },
+  {
+    "key": "name:mr",
+    "count_all": 26996
+  },
+  {
+    "key": "parking:left:fee",
+    "count_all": 26987
+  },
+  {
+    "key": "addr:parentstreet",
+    "count_all": 26984
+  },
+  {
+    "key": "stop_id",
+    "count_all": 26855
+  },
+  {
+    "key": "taxon:wikidata",
+    "count_all": 26823
+  },
+  {
+    "key": "holding_position:type",
+    "count_all": 26728
+  },
+  {
+    "key": "catastro:codigo",
+    "count_all": 26718
+  },
+  {
+    "key": "payment:discover_card",
+    "count_all": 26688
+  },
+  {
+    "key": "seamark:source",
+    "count_all": 26568
+  },
+  {
+    "key": "lamp_flames",
+    "count_all": 26337
+  },
+  {
+    "key": "museum",
+    "count_all": 26300
+  },
+  {
+    "key": "payment:onchain",
+    "count_all": 26293
+  },
+  {
+    "key": "deanery",
+    "count_all": 26177
+  },
+  {
+    "key": "TMC:cid_58:tabcd_1:PrevLocationCode",
+    "count_all": 26158
+  },
+  {
+    "key": "TMC:cid_58:tabcd_1:NextLocationCode",
+    "count_all": 26143
+  },
+  {
+    "key": "light_rail",
+    "count_all": 26100
+  },
+  {
+    "key": "maxspeed:lanes",
+    "count_all": 26038
+  },
+  {
+    "key": "toilets:location",
+    "count_all": 26008
+  },
+  {
+    "key": "zone:De_Lijn",
+    "count_all": 25994
+  },
+  {
+    "key": "payment:lightning",
+    "count_all": 25980
+  },
+  {
+    "key": "ref:edubase",
+    "count_all": 25943
+  },
+  {
+    "key": "board:title",
+    "count_all": 25931
+  },
+  {
+    "key": "source:lake",
+    "count_all": 25916
+  },
+  {
+    "key": "railway:signal:speed_limit_distant:speed",
+    "count_all": 25914
+  },
+  {
+    "key": "access_control",
+    "count_all": 25907
+  },
+  {
+    "key": "design:incomplete",
+    "count_all": 25895
+  },
+  {
+    "key": "was:name",
+    "count_all": 25890
+  },
+  {
+    "key": "video",
+    "count_all": 25829
+  },
+  {
+    "key": "clc:code",
+    "count_all": 25803
+  },
+  {
+    "key": "fhrs:local_authority_id",
+    "count_all": 25801
+  },
+  {
+    "key": "notes",
+    "count_all": 25731
+  },
+  {
+    "key": "alt_name:ja",
+    "count_all": 25709
+  },
+  {
+    "key": "guest_house",
+    "count_all": 25670
+  },
+  {
+    "key": "fdot:sis",
+    "count_all": 25668
+  },
+  {
+    "key": "DeKalb:id",
+    "count_all": 25557
+  },
+  {
+    "key": "addr:street:ru",
+    "count_all": 25540
+  },
+  {
+    "key": "ref:ProRailSpoortak",
+    "count_all": 25534
+  },
+  {
+    "key": "school:type_idn",
+    "count_all": 25518
+  },
+  {
+    "key": "object:suburb",
+    "count_all": 25482
+  },
+  {
+    "key": "fhrs:authority",
+    "count_all": 25465
+  },
+  {
+    "key": "wiki:symbol",
+    "count_all": 25463
+  },
+  {
+    "key": "internet_access:ssid",
+    "count_all": 25463
+  },
+  {
+    "key": "name:pnb",
+    "count_all": 25446
+  },
+  {
+    "key": "cai_scale",
+    "count_all": 25325
+  },
+  {
+    "key": "ref:oslo:tree",
+    "count_all": 25278
+  },
+  {
+    "key": "seamark:light:height",
+    "count_all": 25261
+  },
+  {
+    "key": "SEP:CLAVEESC",
+    "count_all": 25254
+  },
+  {
+    "key": "name:hr",
+    "count_all": 25242
+  },
+  {
+    "key": "ref:FR:bordeaux:tree",
+    "count_all": 25240
+  },
+  {
+    "key": "communication",
+    "count_all": 25147
+  },
+  {
+    "key": "orchard",
+    "count_all": 25135
+  },
+  {
+    "key": "railway:tbl",
+    "count_all": 25082
+  },
+  {
+    "key": "authentication:none",
+    "count_all": 25035
+  },
+  {
+    "key": "check_date:collection_times",
+    "count_all": 24969
+  },
+  {
+    "key": "lamp_model:de",
+    "count_all": 24966
+  },
+  {
+    "key": "service:bicycle:pump",
+    "count_all": 24952
+  },
+  {
+    "key": "payment:visa_electron",
+    "count_all": 24897
+  },
+  {
+    "key": "naptan:Notes",
+    "count_all": 24885
+  },
+  {
+    "key": "heritage:since",
+    "count_all": 24803
+  },
+  {
+    "key": "crfop:inscription_date",
+    "count_all": 24699
+  },
+  {
+    "key": "recycling:beverage_cartons",
+    "count_all": 24638
+  },
+  {
+    "key": "mtb:type",
+    "count_all": 24540
+  },
+  {
+    "key": "TMC:cid_58:tabcd_1:Direction",
+    "count_all": 24490
+  },
+  {
+    "key": "ref:FR:MemorialGenWeb",
+    "count_all": 24448
+  },
+  {
+    "key": "paloalto_ca:id",
+    "count_all": 24440
+  },
+  {
+    "key": "stream",
+    "count_all": 24432
+  },
+  {
+    "key": "seamark:harbour:category",
+    "count_all": 24425
+  },
+  {
+    "key": "ID",
+    "count_all": 24379
+  },
+  {
+    "key": "light:mount",
+    "count_all": 24315
+  },
+  {
+    "key": "bicycle_road",
+    "count_all": 24286
+  },
+  {
+    "key": "direction_north",
+    "count_all": 24270
+  },
+  {
+    "key": "reef",
+    "count_all": 24252
+  },
+  {
+    "key": "parking:condition:both",
+    "count_all": 24234
+  },
+  {
+    "key": "operator:short:ja",
+    "count_all": 24205
+  },
+  {
+    "key": "detail",
+    "count_all": 24194
+  },
+  {
+    "key": "post_office",
+    "count_all": 24136
+  },
+  {
+    "key": "railway:signal:traversable",
+    "count_all": 24134
+  },
+  {
+    "key": "alt_name:full",
+    "count_all": 24131
+  },
+  {
+    "key": "oneway:moped",
+    "count_all": 24090
+  },
+  {
+    "key": "operator:abbr",
+    "count_all": 24042
+  },
+  {
+    "key": "gritting",
+    "count_all": 24040
+  },
+  {
+    "key": "survey_point:purpose",
+    "count_all": 24021
+  },
+  {
+    "key": "yh:LINE_NAME",
+    "count_all": 24013
+  },
+  {
+    "key": "yh:LINE_NUM",
+    "count_all": 23975
+  },
+  {
+    "key": "barrier:keypad",
+    "count_all": 23934
+  },
+  {
+    "key": "direction_south",
+    "count_all": 23918
+  },
+  {
+    "key": "old_ref:fap",
+    "count_all": 23876
+  },
+  {
+    "key": "construction:voltage",
+    "count_all": 23867
+  },
+  {
+    "key": "format",
+    "count_all": 23811
+  },
+  {
+    "key": "light:height",
+    "count_all": 23786
+  },
+  {
+    "key": "designated_direction",
+    "count_all": 23782
+  },
+  {
+    "key": "source:old_ref:fap",
+    "count_all": 23757
+  },
+  {
+    "key": "structure_gauge",
+    "count_all": 23694
+  },
+  {
+    "key": "payment:jcb",
+    "count_all": 23679
+  },
+  {
+    "key": "post:street",
+    "count_all": 23668
+  },
+  {
+    "key": "levels",
+    "count_all": 23652
+  },
+  {
+    "key": "brewery",
+    "count_all": 23650
+  },
+  {
+    "key": "rcn",
+    "count_all": 23592
+  },
+  {
+    "key": "disabled",
+    "count_all": 23578
+  },
+  {
+    "key": "alt_name:prefix",
+    "count_all": 23567
+  },
+  {
+    "key": "railway:preserved",
+    "count_all": 23538
+  },
+  {
+    "key": "railway:signal:traversable:type",
+    "count_all": 23509
+  },
+  {
+    "key": "railway:radius",
+    "count_all": 23507
+  },
+  {
+    "key": "mtb:name",
+    "count_all": 23477
+  },
+  {
+    "key": "bus_bay",
+    "count_all": 23461
+  },
+  {
+    "key": "railway:signal:stop",
+    "count_all": 23447
+  },
+  {
+    "key": "ref:zabaged",
+    "count_all": 23443
+  },
+  {
+    "key": "seamark:beacon_lateral:shape",
+    "count_all": 23418
+  },
+  {
+    "key": "direction_east",
+    "count_all": 23384
+  },
+  {
+    "key": "contact:telegram",
+    "count_all": 23272
+  },
+  {
+    "key": "post:housenumber",
+    "count_all": 23261
+  },
+  {
+    "key": "us.fo:Adressutal",
+    "count_all": 23241
+  },
+  {
+    "key": "land_area",
+    "count_all": 23228
+  },
+  {
+    "key": "name:az",
+    "count_all": 23224
+  },
+  {
+    "key": "damage:date",
+    "count_all": 23219
+  },
+  {
+    "key": "ref:kystverket",
+    "count_all": 23209
+  },
+  {
+    "key": "bonnet:colour",
+    "count_all": 23186
+  },
+  {
+    "key": "direction_west",
+    "count_all": 23178
+  },
+  {
+    "key": "wood:density",
+    "count_all": 23175
+  },
+  {
+    "key": "carriage",
+    "count_all": 23168
+  },
+  {
+    "key": "ref:fid",
+    "count_all": 23163
+  },
+  {
+    "key": "wood:age",
+    "count_all": 23158
+  },
+  {
+    "key": "railway:signal:stop:form",
+    "count_all": 23130
+  },
+  {
+    "key": "teryt:rm",
+    "count_all": 23111
+  },
+  {
+    "key": "obstacle:parking",
+    "count_all": 23081
+  },
+  {
+    "key": "door:wings",
+    "count_all": 23073
+  },
+  {
+    "key": "railway:signal:combined:height",
+    "count_all": 22950
+  },
+  {
+    "key": "disused:name",
+    "count_all": 22929
+  },
+  {
+    "key": "seamark:landmark:category",
+    "count_all": 22784
+  },
+  {
+    "key": "tiger:mtfcc",
+    "count_all": 22739
+  },
+  {
+    "key": "ref:BLfD",
+    "count_all": 22706
+  },
+  {
+    "key": "building:prefabricated",
+    "count_all": 22701
+  },
+  {
+    "key": "construction:electrified",
+    "count_all": 22681
+  },
+  {
+    "key": "paving_stones:width",
+    "count_all": 22661
+  },
+  {
+    "key": "communication:radio",
+    "count_all": 22655
+  },
+  {
+    "key": "seamark:beacon_lateral:system",
+    "count_all": 22650
+  },
+  {
+    "key": "seamark:light:reference",
+    "count_all": 22616
+  },
+  {
+    "key": "name:lv",
+    "count_all": 22598
+  },
+  {
+    "key": "check_date:lit",
+    "count_all": 22575
+  },
+  {
+    "key": "VRS:gemeinde",
+    "count_all": 22540
+  },
+  {
+    "key": "maritime",
+    "count_all": 22530
+  },
+  {
+    "key": "fuel:octane_92",
+    "count_all": 22496
+  },
+  {
+    "key": "addr2:street",
+    "count_all": 22459
+  },
+  {
+    "key": "VRS:ortsteil",
+    "count_all": 22438
+  },
+  {
+    "key": "construction:frequency",
+    "count_all": 22406
+  },
+  {
+    "key": "seamark:notice:function",
+    "count_all": 22395
+  },
+  {
+    "key": "addr:door",
+    "count_all": 22386
+  },
+  {
+    "key": "traces",
+    "count_all": 22383
+  },
+  {
+    "key": "stilts",
+    "count_all": 22378
+  },
+  {
+    "key": "was:amenity",
+    "count_all": 22369
+  },
+  {
+    "key": "height:median",
+    "count_all": 22351
+  },
+  {
+    "key": "geobase:uuid",
+    "count_all": 22348
+  },
+  {
+    "key": "seamark:notice:category",
+    "count_all": 22300
+  },
+  {
+    "key": "sanitary_dump_station",
+    "count_all": 22289
+  },
+  {
+    "key": "ref:ProRailID",
+    "count_all": 22253
+  },
+  {
+    "key": "VRS:ref",
+    "count_all": 22227
+  },
+  {
+    "key": "source:oneway",
+    "count_all": 22206
+  },
+  {
+    "key": "swing_gate:type",
+    "count_all": 22150
+  },
+  {
+    "key": "related_law",
+    "count_all": 22118
+  },
+  {
+    "key": "climbing:grade:uiaa",
+    "count_all": 22108
+  },
+  {
+    "key": "source:lit",
+    "count_all": 22080
+  },
+  {
+    "key": "expected_lwn_route_relations",
+    "count_all": 22080
+  },
+  {
+    "key": "dcgis:featurecode",
+    "count_all": 22051
+  },
+  {
+    "key": "LINZ:reviewed",
+    "count_all": 22035
+  },
+  {
+    "key": "todo",
+    "count_all": 21942
+  },
+  {
+    "key": "railway:signal:speed_limit_distant:height",
+    "count_all": 21931
+  },
+  {
+    "key": "roof:orientation:compass",
+    "count_all": 21858
+  },
+  {
+    "key": "operator:ja_rm",
+    "count_all": 21846
+  },
+  {
+    "key": "building:facade:colour",
+    "count_all": 21831
+  },
+  {
+    "key": "source:website",
+    "count_all": 21818
+  },
+  {
+    "key": "generator:orientation",
+    "count_all": 21789
+  },
+  {
+    "key": "ref:cue",
+    "count_all": 21771
+  },
+  {
+    "key": "kvl_hro:type",
+    "count_all": 21725
+  },
+  {
+    "key": "name:af",
+    "count_all": 21718
+  },
+  {
+    "key": "railway:asfa",
+    "count_all": 21702
+  },
+  {
+    "key": "name:kab",
+    "count_all": 21672
+  },
+  {
+    "key": "geobase:datasetName",
+    "count_all": 21646
+  },
+  {
+    "key": "recycling:scrap_metal",
+    "count_all": 21645
+  },
+  {
+    "key": "piste:lit",
+    "count_all": 21619
+  },
+  {
+    "key": "descent",
+    "count_all": 21618
+  },
+  {
+    "key": "roof:ridge",
+    "count_all": 21596
+  },
+  {
+    "key": "addr2:housenumber",
+    "count_all": 21573
+  },
+  {
+    "key": "triple_tower",
+    "count_all": 21535
+  },
+  {
+    "key": "payment:lightning_contactless",
+    "count_all": 21519
+  },
+  {
+    "key": "hunting_stand",
+    "count_all": 21510
+  },
+  {
+    "key": "beds",
+    "count_all": 21478
+  },
+  {
+    "key": "arpav_codice_bacino",
+    "count_all": 21465
+  },
+  {
+    "key": "capacity:parent",
+    "count_all": 21456
+  },
+  {
+    "key": "payment:diners_club",
+    "count_all": 21383
+  },
+  {
+    "key": "addr:place:zh",
+    "count_all": 21366
+  },
+  {
+    "key": "gtfs:release_date",
+    "count_all": 21344
+  },
+  {
+    "key": "ref:ruian:street",
+    "count_all": 21323
+  },
+  {
+    "key": "parish",
+    "count_all": 21214
+  },
+  {
+    "key": "source:damage",
+    "count_all": 21190
+  },
+  {
+    "key": "building:adjacency",
+    "count_all": 21189
+  },
+  {
+    "key": "ref:HU:edid",
+    "count_all": 21181
+  },
+  {
+    "key": "old_operator",
+    "count_all": 21134
+  },
+  {
+    "key": "cyclestreet",
+    "count_all": 21119
+  },
+  {
+    "key": "destination:ref:forward",
+    "count_all": 21061
+  },
+  {
+    "key": "teryt:stan_na",
+    "count_all": 21033
+  },
+  {
+    "key": "arpav_codice_sottobacino",
+    "count_all": 21030
+  },
+  {
+    "key": "restriction:conditional",
+    "count_all": 21012
+  },
+  {
+    "key": "transport:zone",
+    "count_all": 20942
+  },
+  {
+    "key": "maxspeed:designed",
+    "count_all": 20939
+  },
+  {
+    "key": "name:ckb",
+    "count_all": 20924
+  },
+  {
+    "key": "rental",
+    "count_all": 20898
+  },
+  {
+    "key": "description:fr",
+    "count_all": 20849
+  },
+  {
+    "key": "network:nan",
+    "count_all": 20833
+  },
+  {
+    "key": "access:lanes",
+    "count_all": 20828
+  },
+  {
+    "key": "network:nan-Latn-pehoeji",
+    "count_all": 20819
+  },
+  {
+    "key": "network:nan-Latn-tailo",
+    "count_all": 20819
+  },
+  {
+    "key": "KSJ2:DFC_label",
+    "count_all": 20808
+  },
+  {
+    "key": "KSJ2:DFC",
+    "count_all": 20797
+  },
+  {
+    "key": "KSJ2:forest_id",
+    "count_all": 20770
+  },
+  {
+    "key": "booth",
+    "count_all": 20742
+  },
+  {
+    "key": "source:area",
+    "count_all": 20734
+  },
+  {
+    "key": "gtfs_stop_code",
+    "count_all": 20719
+  },
+  {
+    "key": "trade",
+    "count_all": 20716
+  },
+  {
+    "key": "KSJ2:PRC",
+    "count_all": 20714
+  },
+  {
+    "key": "KSJ2:BDC",
+    "count_all": 20711
+  },
+  {
+    "key": "atv",
+    "count_all": 20700
+  },
+  {
+    "key": "KSJ2:PRC_label",
+    "count_all": 20695
+  },
+  {
+    "key": "lanes:psv",
+    "count_all": 20642
+  },
+  {
+    "key": "network:nan-Hant",
+    "count_all": 20641
+  },
+  {
+    "key": "ref:colour_bg",
+    "count_all": 20596
+  },
+  {
+    "key": "obstacle",
+    "count_all": 20444
+  },
+  {
+    "key": "source:name:date",
+    "count_all": 20429
+  },
+  {
+    "key": "post:postcode",
+    "count_all": 20419
+  },
+  {
+    "key": "service:bicycle:repair",
+    "count_all": 20407
+  },
+  {
+    "key": "bbr:husnummer",
+    "count_all": 20400
+  },
+  {
+    "key": "hov:lanes",
+    "count_all": 20375
+  },
+  {
+    "key": "monitoring:water_level",
+    "count_all": 20334
+  },
+  {
+    "key": "name:ug",
+    "count_all": 20322
+  },
+  {
+    "key": "except",
+    "count_all": 20307
+  },
+  {
+    "key": "not:operator:wikidata",
+    "count_all": 20295
+  },
+  {
+    "key": "code",
+    "count_all": 20289
+  },
+  {
+    "key": "ref:mise",
+    "count_all": 20271
+  },
+  {
+    "key": "alt_name:zh-Hant",
+    "count_all": 20186
+  },
+  {
+    "key": "capacity:women",
+    "count_all": 20151
+  },
+  {
+    "key": "gbfs:station_id",
+    "count_all": 20130
+  },
+  {
+    "key": "boundary_name:cs",
+    "count_all": 20100
+  },
+  {
+    "key": "species:nl",
+    "count_all": 20082
+  },
+  {
+    "key": "alt_name:ru",
+    "count_all": 20068
+  },
+  {
+    "key": "grassland",
+    "count_all": 20068
+  },
+  {
+    "key": "fuel",
+    "count_all": 19868
+  },
+  {
+    "key": "fdot:fihs",
+    "count_all": 19860
+  },
+  {
+    "key": "seamark:light:group",
+    "count_all": 19850
+  },
+  {
+    "key": "connectivity",
+    "count_all": 19849
+  },
+  {
+    "key": "light:support",
+    "count_all": 19845
+  },
+  {
+    "key": "gbfs:system_id",
+    "count_all": 19825
+  },
+  {
+    "key": "CEMT",
+    "count_all": 19821
+  },
+  {
+    "key": "cycleway:lane",
+    "count_all": 19820
+  },
+  {
+    "key": "contact:whatsapp",
+    "count_all": 19788
+  },
+  {
+    "key": "fuel:e10",
+    "count_all": 19726
+  },
+  {
+    "key": "tree:ref_area",
+    "count_all": 19688
+  },
+  {
+    "key": "cap:colour",
+    "count_all": 19662
+  },
+  {
+    "key": "railway:maxspeed:straight",
+    "count_all": 19661
+  },
+  {
+    "key": "source:footprint",
+    "count_all": 19536
+  },
+  {
+    "key": "traffic_signals:arrow",
+    "count_all": 19490
+  },
+  {
+    "key": "railway:signal:combined:substitute_signal",
+    "count_all": 19486
+  },
+  {
+    "key": "abandoned:place",
+    "count_all": 19437
+  },
+  {
+    "key": "blind",
+    "count_all": 19422
+  },
+  {
+    "key": "maxstay:conditional",
+    "count_all": 19358
+  },
+  {
+    "key": "taxon:fr",
+    "count_all": 19335
+  },
+  {
+    "key": "name:gd",
+    "count_all": 19293
+  },
+  {
+    "key": "type:FR:FINESS",
+    "count_all": 19268
+  },
+  {
+    "key": "source:highway_classification",
+    "count_all": 19232
+  },
+  {
+    "key": "source_ref:maxspeed",
+    "count_all": 19193
+  },
+  {
+    "key": "public_bookcase:type",
+    "count_all": 19152
+  },
+  {
+    "key": "expected_rcn_route_relations",
+    "count_all": 19082
+  },
+  {
+    "key": "proposed:railway",
+    "count_all": 19067
+  },
+  {
+    "key": "climbing:sport",
+    "count_all": 19040
+  },
+  {
+    "key": "source:bridge",
+    "count_all": 19038
+  },
+  {
+    "key": "icao",
+    "count_all": 19033
+  },
+  {
+    "key": "ref:vayla",
+    "count_all": 19021
+  },
+  {
+    "key": "direction_northeast",
+    "count_all": 19005
+  },
+  {
+    "key": "destination:ref:backward",
+    "count_all": 18999
+  },
+  {
+    "key": "recycling:batteries",
+    "count_all": 18957
+  },
+  {
+    "key": "railway:ats",
+    "count_all": 18901
+  },
+  {
+    "key": "tourist_bus",
+    "count_all": 18881
+  },
+  {
+    "key": "direction_southwest",
+    "count_all": 18870
+  },
+  {
+    "key": "not:brand:wikidata",
+    "count_all": 18848
+  },
+  {
+    "key": "magic_wand",
+    "count_all": 18848
+  },
+  {
+    "key": "cycleway:right:segregated",
+    "count_all": 18825
+  },
+  {
+    "key": "shape:plan",
+    "count_all": 18824
+  },
+  {
+    "key": "gfoss_id",
+    "count_all": 18820
+  },
+  {
+    "key": "order",
+    "count_all": 18813
+  },
+  {
+    "key": "3dr:type",
+    "count_all": 18799
+  },
+  {
+    "key": "hide",
+    "count_all": 18757
+  },
+  {
+    "key": "name:tl",
+    "count_all": 18750
+  },
+  {
+    "key": "source:bicycle",
+    "count_all": 18745
+  },
+  {
+    "key": "memorial:conflict",
+    "count_all": 18709
+  },
+  {
+    "key": "siruta:code",
+    "count_all": 18703
+  },
+  {
+    "key": "cycleway:left:width",
+    "count_all": 18677
+  },
+  {
+    "key": "gutter",
+    "count_all": 18663
+  },
+  {
+    "key": "HU:ed_direction",
+    "count_all": 18657
+  },
+  {
+    "key": "bridge:ref",
+    "count_all": 18614
+  },
+  {
+    "key": "payment:visa_debit",
+    "count_all": 18611
+  },
+  {
+    "key": "roof:downpipe",
+    "count_all": 18608
+  },
+  {
+    "key": "gtfs:trip_id:sample",
+    "count_all": 18555
+  },
+  {
+    "key": "animal",
+    "count_all": 18541
+  },
+  {
+    "key": "lanes:bus",
+    "count_all": 18515
+  },
+  {
+    "key": "direction_northwest",
+    "count_all": 18510
+  },
+  {
+    "key": "socket:chademo",
+    "count_all": 18482
+  },
+  {
+    "key": "name:azb",
+    "count_all": 18479
+  },
+  {
+    "key": "state",
+    "count_all": 18475
+  },
+  {
+    "key": "redwood_city_ca:bld_gid",
+    "count_all": 18473
+  },
+  {
+    "key": "ref:fra_crossing",
+    "count_all": 18467
+  },
+  {
+    "key": "source:wheelchair",
+    "count_all": 18456
+  },
+  {
+    "key": "ref:sous-surveillance_net",
+    "count_all": 18452
+  },
+  {
+    "key": "name:no",
+    "count_all": 18442
+  },
+  {
+    "key": "KSJ2:PubFacAdmin",
+    "count_all": 18426
+  },
+  {
+    "key": "name:da",
+    "count_all": 18419
+  },
+  {
+    "key": "direction_southeast",
+    "count_all": 18375
+  },
+  {
+    "key": "ref:FR:commune",
+    "count_all": 18349
+  },
+  {
+    "key": "ref_trips",
+    "count_all": 18317
+  },
+  {
+    "key": "mapillary:map_feature",
+    "count_all": 18303
+  },
+  {
+    "key": "LandPro08:LU_NAME",
+    "count_all": 18279
+  },
+  {
+    "key": "LandPro08:LC_NAME",
+    "count_all": 18279
+  },
+  {
+    "key": "artist:wikidata",
+    "count_all": 18269
+  },
+  {
+    "key": "payment:unionpay",
+    "count_all": 18255
+  },
+  {
+    "key": "school:gender",
+    "count_all": 18226
+  },
+  {
+    "key": "LandPro08:DE3",
+    "count_all": 18216
+  },
+  {
+    "key": "railway:signal:electricity:form",
+    "count_all": 18208
+  },
+  {
+    "key": "railway:evm",
+    "count_all": 18195
+  },
+  {
+    "key": "railway:signal:electricity",
+    "count_all": 18188
+  },
+  {
+    "key": "payment:girocard",
+    "count_all": 18175
+  },
+  {
+    "key": "name:sq",
+    "count_all": 18150
+  },
+  {
+    "key": "nat_name:ja",
+    "count_all": 18116
+  },
+  {
+    "key": "name:se",
+    "count_all": 18102
+  },
+  {
+    "key": "FMMP_modified",
+    "count_all": 18087
+  },
+  {
+    "key": "roof",
+    "count_all": 18060
+  },
+  {
+    "key": "LandPro08:reviewed",
+    "count_all": 18029
+  },
+  {
+    "key": "width:carriageway",
+    "count_all": 18026
+  },
+  {
+    "key": "seamark:lnam",
+    "count_all": 18013
+  },
+  {
+    "key": "plant",
+    "count_all": 17977
+  },
+  {
+    "key": "ref:type",
+    "count_all": 17966
+  },
+  {
+    "key": "fire_hydrant:description",
+    "count_all": 17966
+  },
+  {
+    "key": "ref:INEP",
+    "count_all": 17943
+  },
+  {
+    "key": "short_name:en",
+    "count_all": 17902
+  },
+  {
+    "key": "KSJ2:ARE",
+    "count_all": 17891
+  },
+  {
+    "key": "psv:lanes",
+    "count_all": 17853
+  },
+  {
+    "key": "railway:signal:electricity:type",
+    "count_all": 17827
+  },
+  {
+    "key": "operator:ru",
+    "count_all": 17820
+  },
+  {
+    "key": "name:et",
+    "count_all": 17809
+  },
+  {
+    "key": "esr:user",
+    "count_all": 17765
+  },
+  {
+    "key": "FMMP_reviewed",
+    "count_all": 17756
+  },
+  {
+    "key": "IBGE:GEOCODIGO",
+    "count_all": 17732
+  },
+  {
+    "key": "service:vehicle:car_repair",
+    "count_all": 17680
+  },
+  {
+    "key": "payment:electronic_purses",
+    "count_all": 17679
+  },
+  {
+    "key": "heritage:operator:wikidata",
+    "count_all": 17679
+  },
+  {
+    "key": "communication:microwave",
+    "count_all": 17655
+  },
+  {
+    "key": "complete",
+    "count_all": 17647
+  },
+  {
+    "key": "brand:uk",
+    "count_all": 17632
+  },
+  {
+    "key": "hairdresser",
+    "count_all": 17622
+  },
+  {
+    "key": "bridge:name:ko",
+    "count_all": 17611
+  },
+  {
+    "key": "note:name",
+    "count_all": 17607
+  },
+  {
+    "key": "position",
+    "count_all": 17578
+  },
+  {
+    "key": "hwpi",
+    "count_all": 17513
+  },
+  {
+    "key": "acres",
+    "count_all": 17497
+  },
+  {
+    "key": "note:cadastre:building_use",
+    "count_all": 17482
+  },
+  {
+    "key": "currency:USD",
+    "count_all": 17468
+  },
+  {
+    "key": "demolished:highway",
+    "count_all": 17441
+  },
+  {
+    "key": "parking:condition:right",
+    "count_all": 17435
+  },
+  {
+    "key": "ref:GB:ukprn",
+    "count_all": 17433
+  },
+  {
+    "key": "KSJ2:BDC_label",
+    "count_all": 17413
+  },
+  {
+    "key": "recycling:newspaper",
+    "count_all": 17370
+  },
+  {
+    "key": "ref:FR:LaPoste",
+    "count_all": 17332
+  },
+  {
+    "key": "dcgis:dataset",
+    "count_all": 17331
+  },
+  {
+    "key": "lock",
+    "count_all": 17321
+  },
+  {
+    "key": "health_facility:type",
+    "count_all": 17318
+  },
+  {
+    "key": "nvdb:id",
+    "count_all": 17303
+  },
+  {
+    "key": "placement:backward",
+    "count_all": 17248
+  },
+  {
+    "key": "oktmo:user",
+    "count_all": 17245
+  },
+  {
+    "key": "diplomatic",
+    "count_all": 17239
+  },
+  {
+    "key": "mapillary:image",
+    "count_all": 17219
+  },
+  {
+    "key": "teryt:updated_by",
+    "count_all": 17207
+  },
+  {
+    "key": "genus:ru",
+    "count_all": 17191
+  },
+  {
+    "key": "osm_id",
+    "count_all": 17158
+  },
+  {
+    "key": "catenary_mast:supporting",
+    "count_all": 17130
+  },
+  {
+    "key": "MCC",
+    "count_all": 17116
+  },
+  {
+    "key": "source_ref:name",
+    "count_all": 17111
+  },
+  {
+    "key": "mechanical",
+    "count_all": 17093
+  },
+  {
+    "key": "crossing:continuous",
+    "count_all": 17091
+  },
+  {
+    "key": "massgis:ARTICLE97",
+    "count_all": 17084
+  },
+  {
+    "key": "massgis:ATT_DATE",
+    "count_all": 17057
+  },
+  {
+    "key": "source:housenumber",
+    "count_all": 17053
+  },
+  {
+    "key": "railway:signal:distant:repeated",
+    "count_all": 17052
+  },
+  {
+    "key": "redwood_city_ca:addr_id",
+    "count_all": 17032
+  },
+  {
+    "key": "practicability",
+    "count_all": 16989
+  },
+  {
+    "key": "bicycle:conditional",
+    "count_all": 16982
+  },
+  {
+    "key": "species:no",
+    "count_all": 16938
+  },
+  {
+    "key": "camera:angle",
+    "count_all": 16926
+  },
+  {
+    "key": "ruins:building",
+    "count_all": 16916
+  },
+  {
+    "key": "disused:public_transport",
+    "count_all": 16902
+  },
+  {
+    "key": "energy_class",
+    "count_all": 16853
+  },
+  {
+    "key": "heritage:operator:short",
+    "count_all": 16848
+  },
+  {
+    "key": "massgis:OS_ID",
+    "count_all": 16845
+  },
+  {
+    "key": "kerb:approach_aid",
+    "count_all": 16832
+  },
+  {
+    "key": "recycling:magazines",
+    "count_all": 16818
+  },
+  {
+    "key": "ref:FR:ARCEP",
+    "count_all": 16813
+  },
+  {
+    "key": "name:ps",
+    "count_all": 16804
+  },
+  {
+    "key": "name:eo",
+    "count_all": 16785
+  },
+  {
+    "key": "horse_scale",
+    "count_all": 16778
+  },
+  {
+    "key": "ref:nrhp",
+    "count_all": 16759
+  },
+  {
+    "key": "operator:fr",
+    "count_all": 16743
+  },
+  {
+    "key": "ref:SDIS34",
+    "count_all": 16740
+  },
+  {
+    "key": "damage:assessment",
+    "count_all": 16736
+  },
+  {
+    "key": "proposed:highway",
+    "count_all": 16719
+  },
+  {
+    "key": "massgis:ASSESS_ACR",
+    "count_all": 16713
+  },
+  {
+    "key": "addr:union",
+    "count_all": 16709
+  },
+  {
+    "key": "fishing",
+    "count_all": 16667
+  },
+  {
+    "key": "payment:ep_easycard",
+    "count_all": 16656
+  },
+  {
+    "key": "old_name:pl",
+    "count_all": 16648
+  },
+  {
+    "key": "historic:period",
+    "count_all": 16621
+  },
+  {
+    "key": "authentication:contactless",
+    "count_all": 16611
+  },
+  {
+    "key": "check_date:tracktype",
+    "count_all": 16590
+  },
+  {
+    "key": "ref:PID",
+    "count_all": 16545
+  },
+  {
+    "key": "railway:tilting",
+    "count_all": 16537
+  },
+  {
+    "key": "contact:tiktok",
+    "count_all": 16536
+  },
+  {
+    "key": "zhb_code",
+    "count_all": 16522
+  },
+  {
+    "key": "note:address_buildingnumber",
+    "count_all": 16518
+  },
+  {
+    "key": "demolished:power",
+    "count_all": 16502
+  },
+  {
+    "key": "brand:ko",
+    "count_all": 16449
+  },
+  {
+    "key": "ref:FR:SNCF_Reseau:GAIA",
+    "count_all": 16437
+  },
+  {
+    "key": "payment:ep_ipass",
+    "count_all": 16419
+  },
+  {
+    "key": "naptan:Status",
+    "count_all": 16375
+  },
+  {
+    "key": "geological",
+    "count_all": 16366
+  },
+  {
+    "key": "operator:ar",
+    "count_all": 16359
+  },
+  {
+    "key": "maxspeed:tilting",
+    "count_all": 16327
+  },
+  {
+    "key": "railway:acses",
+    "count_all": 16320
+  },
+  {
+    "key": "tiger:zip_right_2",
+    "count_all": 16268
+  },
+  {
+    "key": "MNC",
+    "count_all": 16261
+  },
+  {
+    "key": "seamark:buoy_special_purpose:colour",
+    "count_all": 16256
+  },
+  {
+    "key": "wood",
+    "count_all": 16244
+  },
+  {
+    "key": "massgis:FEE_OWNER",
+    "count_all": 16233
+  },
+  {
+    "key": "managed",
+    "count_all": 16224
+  },
+  {
+    "key": "ref:corine_land_cover",
+    "count_all": 16224
+  },
+  {
+    "key": "massgis:PRIM_PURP",
+    "count_all": 16220
+  },
+  {
+    "key": "siren:purpose",
+    "count_all": 16217
+  },
+  {
+    "key": "massgis:PUB_ACCESS",
+    "count_all": 16207
+  },
+  {
+    "key": "hov",
+    "count_all": 16193
+  },
+  {
+    "key": "embedded_rails",
+    "count_all": 16172
+  },
+  {
+    "key": "massgis:TOWN_ID",
+    "count_all": 16165
+  },
+  {
+    "key": "payment:cheque",
+    "count_all": 16164
+  },
+  {
+    "key": "massgis:OWNER_TYPE",
+    "count_all": 16164
+  },
+  {
+    "key": "addr:contact",
+    "count_all": 16164
+  },
+  {
+    "key": "massgis:LEV_PROT",
+    "count_all": 16157
+  },
+  {
+    "key": "massgis:FEESYM",
+    "count_all": 16156
+  },
+  {
+    "key": "object:citydistrict",
+    "count_all": 16139
+  },
+  {
+    "key": "massgis:FY_FUNDING",
+    "count_all": 16135
+  },
+  {
+    "key": "fire_hydrant:diameter:signed",
+    "count_all": 16130
+  },
+  {
+    "key": "nvdb:date",
+    "count_all": 16107
+  },
+  {
+    "key": "massgis:EOEAINVOLV",
+    "count_all": 16101
+  },
+  {
+    "key": "massgis:OS_DEED_BO",
+    "count_all": 16079
+  },
+  {
+    "key": "massgis:DCAM_ID",
+    "count_all": 16078
+  },
+  {
+    "key": "massgis:OS_DEED_PA",
+    "count_all": 16076
+  },
+  {
+    "key": "massgis:DEED_ACRES",
+    "count_all": 16073
+  },
+  {
+    "key": "brand:ar",
+    "count_all": 16054
+  },
+  {
+    "key": "seamark:buoy_special_purpose:shape",
+    "count_all": 16016
+  },
+  {
+    "key": "language:en",
+    "count_all": 16013
+  },
+  {
+    "key": "massgis:POLY_ID",
+    "count_all": 16002
+  },
+  {
+    "key": "seamark:recommended_track:minimum_depth",
+    "count_all": 15991
+  },
+  {
+    "key": "stroke",
+    "count_all": 15970
+  },
+  {
+    "key": "nsdi_code",
+    "count_all": 15959
+  },
+  {
+    "key": "source:old_name",
+    "count_all": 15951
+  },
+  {
+    "key": "food",
+    "count_all": 15947
+  },
+  {
+    "key": "gtfs:stop_id:HU-VOLAN",
+    "count_all": 15945
+  },
+  {
+    "key": "name:yue",
+    "count_all": 15876
+  },
+  {
+    "key": "church:type",
+    "count_all": 15845
+  },
+  {
+    "key": "full_id",
+    "count_all": 15838
+  },
+  {
+    "key": "climbing:length",
+    "count_all": 15816
+  },
+  {
+    "key": "addr:street:zh",
+    "count_all": 15805
+  },
+  {
+    "key": "source:start_date",
+    "count_all": 15796
+  },
+  {
+    "key": "request_stop",
+    "count_all": 15779
+  },
+  {
+    "key": "it:fvg:regional_catalog:corsi_acqua:codice_fvg",
+    "count_all": 15777
+  },
+  {
+    "key": "it:fvg:regional_catalog:corsi_acqua:caratteristica",
+    "count_all": 15757
+  },
+  {
+    "key": "ref:nid",
+    "count_all": 15753
+  },
+  {
+    "key": "post:state",
+    "count_all": 15741
+  },
+  {
+    "key": "water_tank:volume",
+    "count_all": 15722
+  },
+  {
+    "key": "ref:cobe",
+    "count_all": 15715
+  },
+  {
+    "key": "diet:gluten_free",
+    "count_all": 15706
+  },
+  {
+    "key": "lamp_ref_swd",
+    "count_all": 15683
+  },
+  {
+    "key": "name:sl",
+    "count_all": 15675
+  },
+  {
+    "key": "name:ky",
+    "count_all": 15663
+  },
+  {
+    "key": "automatic_door",
+    "count_all": 15652
+  },
+  {
+    "key": "busway:right",
+    "count_all": 15650
+  },
+  {
+    "key": "ref:psma:loc_pid",
+    "count_all": 15648
+  },
+  {
+    "key": "operational_status_quality",
+    "count_all": 15646
+  },
+  {
+    "key": "ref:geoportal_id",
+    "count_all": 15637
+  },
+  {
+    "key": "check_date:currency:XBT",
+    "count_all": 15606
+  },
+  {
+    "key": "catmp-RoadID",
+    "count_all": 15557
+  },
+  {
+    "key": "FITOFISION",
+    "count_all": 15556
+  },
+  {
+    "key": "brand:fr",
+    "count_all": 15546
+  },
+  {
+    "key": "name:dak",
+    "count_all": 15516
+  },
+  {
+    "key": "species:fi",
+    "count_all": 15514
+  },
+  {
+    "key": "salting:ref",
+    "count_all": 15473
+  },
+  {
+    "key": "preschool",
+    "count_all": 15461
+  },
+  {
+    "key": "ntd_id",
+    "count_all": 15449
+  },
+  {
+    "key": "alt_name:zh-Hans",
+    "count_all": 15443
+  },
+  {
+    "key": "perennial",
+    "count_all": 15418
+  },
+  {
+    "key": "window",
+    "count_all": 15416
+  },
+  {
+    "key": "gns:ufi",
+    "count_all": 15406
+  },
+  {
+    "key": "local_code",
+    "count_all": 15398
+  },
+  {
+    "key": "seamark:distance_mark:category",
+    "count_all": 15368
+  },
+  {
+    "key": "fdot:ref",
+    "count_all": 15354
+  },
+  {
+    "key": "person:date_of_death",
+    "count_all": 15307
+  },
+  {
+    "key": "gtfs:shape_id",
+    "count_all": 15286
+  },
+  {
+    "key": "passing_places",
+    "count_all": 15238
+  },
+  {
+    "key": "lcn_ref",
+    "count_all": 15232
+  },
+  {
+    "key": "seamark:distance_mark:distance",
+    "count_all": 15215
+  },
+  {
+    "key": "ref:fgkz",
+    "count_all": 15199
+  },
+  {
+    "key": "railway:track_capacity",
+    "count_all": 15178
+  },
+  {
+    "key": "shoulder:right",
+    "count_all": 15173
+  },
+  {
+    "key": "parking:both:zone",
+    "count_all": 15170
+  },
+  {
+    "key": "mtb:winter",
+    "count_all": 15153
+  },
+  {
+    "key": "name:mn",
+    "count_all": 15124
+  },
+  {
+    "key": "alt_name:fr",
+    "count_all": 15123
+  },
+  {
+    "key": "roof:edge",
+    "count_all": 15120
+  },
+  {
+    "key": "typhoon:reviewed",
+    "count_all": 15116
+  },
+  {
+    "key": "name:zh-Bopo",
+    "count_all": 15098
+  },
+  {
+    "key": "motorway",
+    "count_all": 15096
+  },
+  {
+    "key": "ref:hr:maticni_broj",
+    "count_all": 15066
+  },
+  {
+    "key": "maxspeed:motorcar",
+    "count_all": 15042
+  },
+  {
+    "key": "highway:category",
+    "count_all": 15042
+  },
+  {
+    "key": "cycleway:right:width",
+    "count_all": 15030
+  },
+  {
+    "key": "priority",
+    "count_all": 14999
+  },
+  {
+    "key": "kvl_hro:amenity",
+    "count_all": 14994
+  },
+  {
+    "key": "restaurant",
+    "count_all": 14989
+  },
+  {
+    "key": "target",
+    "count_all": 14967
+  },
+  {
+    "key": "foot:conditional",
+    "count_all": 14952
+  },
+  {
+    "key": "traffic_sign:2:forward",
+    "count_all": 14941
+  },
+  {
+    "key": "naptan:StopType",
+    "count_all": 14937
+  },
+  {
+    "key": "tiger:zip_left_3",
+    "count_all": 14933
+  },
+  {
+    "key": "network:website",
+    "count_all": 14886
+  },
+  {
+    "key": "note:cadastre:id",
+    "count_all": 14851
+  },
+  {
+    "key": "crossing:signed",
+    "count_all": 14851
+  },
+  {
+    "key": "description:it",
+    "count_all": 14816
+  },
+  {
+    "key": "seamark:distance_mark:units",
+    "count_all": 14805
+  },
+  {
+    "key": "destination:symbol:lanes",
+    "count_all": 14805
+  },
+  {
+    "key": "iucn_level",
+    "count_all": 14785
+  },
+  {
+    "key": "statue",
+    "count_all": 14748
+  },
+  {
+    "key": "addr:place:de",
+    "count_all": 14738
+  },
+  {
+    "key": "addr:place:it",
+    "count_all": 14682
+  },
+  {
+    "key": "local_authority:IN",
+    "count_all": 14677
+  },
+  {
+    "key": "source:geometry:oidn",
+    "count_all": 14672
+  },
+  {
+    "key": "author",
+    "count_all": 14669
+  },
+  {
+    "key": "ref:anncsu",
+    "count_all": 14643
+  },
+  {
+    "key": "faces",
+    "count_all": 14633
+  },
+  {
+    "key": "service:bicycle:tools",
+    "count_all": 14618
+  },
+  {
+    "key": "name:lkt",
+    "count_all": 14591
+  },
+  {
+    "key": "gtfs:id",
+    "count_all": 14590
+  },
+  {
+    "key": "ele:datum",
+    "count_all": 14573
+  },
+  {
+    "key": "fuel:cng",
+    "count_all": 14571
+  },
+  {
+    "key": "baby",
+    "count_all": 14569
+  },
+  {
+    "key": "official_short_type",
+    "count_all": 14526
+  },
+  {
+    "key": "name:ber",
+    "count_all": 14489
+  },
+  {
+    "key": "size",
+    "count_all": 14483
+  },
+  {
+    "key": "brand:ur",
+    "count_all": 14466
+  },
+  {
+    "key": "rapids",
+    "count_all": 14415
+  },
+  {
+    "key": "tactile_paving:colour",
+    "count_all": 14405
+  },
+  {
+    "key": "prominence",
+    "count_all": 14404
+  },
+  {
+    "key": "ref_catastral",
+    "count_all": 14377
+  },
+  {
+    "key": "source:streetnumber",
+    "count_all": 14353
+  },
+  {
+    "key": "osm_type",
+    "count_all": 14349
+  },
+  {
+    "key": "gdot:grip",
+    "count_all": 14344
+  },
+  {
+    "key": "building_status",
+    "count_all": 14341
+  },
+  {
+    "key": "note:relevance",
+    "count_all": 14330
+  },
+  {
+    "key": "ref:linz:hydrographic_id",
+    "count_all": 14318
+  },
+  {
+    "key": "old_postal_code",
+    "count_all": 14313
+  },
+  {
+    "key": "ref:zsj",
+    "count_all": 14308
+  },
+  {
+    "key": "handrail:center",
+    "count_all": 14263
+  },
+  {
+    "key": "maxspeed:psv:conditional",
+    "count_all": 14252
+  },
+  {
+    "key": "studio",
+    "count_all": 14250
+  },
+  {
+    "key": "communication:lte",
+    "count_all": 14244
+  },
+  {
+    "key": "operator:branch",
+    "count_all": 14211
+  },
+  {
+    "key": "megalith_type",
+    "count_all": 14192
+  },
+  {
+    "key": "typhoon:damage",
+    "count_all": 14171
+  },
+  {
+    "key": "historic:railway",
+    "count_all": 14158
+  },
+  {
+    "key": "name:cv",
+    "count_all": 14129
+  },
+  {
+    "key": "cycleway:right:traffic_sign",
+    "count_all": 14014
+  },
+  {
+    "key": "ref:REI",
+    "count_all": 14012
+  },
+  {
+    "key": "destination:int_ref",
+    "count_all": 14008
+  },
+  {
+    "key": "postal_code:source",
+    "count_all": 13977
+  },
+  {
+    "key": "plant_community:it",
+    "count_all": 13967
+  },
+  {
+    "key": "evacuation_center",
+    "count_all": 13959
+  },
+  {
+    "key": "inlet",
+    "count_all": 13948
+  },
+  {
+    "key": "hov:minimum",
+    "count_all": 13916
+  },
+  {
+    "key": "source:HFCS",
+    "count_all": 13863
+  },
+  {
+    "key": "alt_ref",
+    "count_all": 13857
+  },
+  {
+    "key": "ice_road",
+    "count_all": 13848
+  },
+  {
+    "key": "name:tg",
+    "count_all": 13843
+  },
+  {
+    "key": "gid",
+    "count_all": 13829
+  },
+  {
+    "key": "omkum:old_name",
+    "count_all": 13806
+  },
+  {
+    "key": "fast_food",
+    "count_all": 13791
+  },
+  {
+    "key": "fuel:octane_91",
+    "count_all": 13787
+  },
+  {
+    "key": "bridge:name:en",
+    "count_all": 13787
+  },
+  {
+    "key": "survey_point",
+    "count_all": 13781
+  },
+  {
+    "key": "it:fvg:regional_catalog:corsi_acqua:bacino",
+    "count_all": 13753
+  },
+  {
+    "key": "seamark:pipeline_submarine:category",
+    "count_all": 13723
+  },
+  {
+    "key": "scvwd:ROUTEID",
+    "count_all": 13682
+  },
+  {
+    "key": "service:bicycle:retail",
+    "count_all": 13661
+  },
+  {
+    "key": "siruta:county_code",
+    "count_all": 13657
+  },
+  {
+    "key": "siruta:code_sup",
+    "count_all": 13657
+  },
+  {
+    "key": "siruta:county_id",
+    "count_all": 13656
+  },
+  {
+    "key": "siruta:county",
+    "count_all": 13655
+  },
+  {
+    "key": "siruta:type",
+    "count_all": 13655
+  },
+  {
+    "key": "siruta:name_sup",
+    "count_all": 13653
+  },
+  {
+    "key": "population:census:1992",
+    "count_all": 13639
+  },
+  {
+    "key": "seamark:beacon_isolated_danger:shape",
+    "count_all": 13628
+  },
+  {
+    "key": "change:backward",
+    "count_all": 13602
+  },
+  {
+    "key": "tiger:name_direction_prefix_2",
+    "count_all": 13602
+  },
+  {
+    "key": "picnic_table",
+    "count_all": 13591
+  },
+  {
+    "key": "avalanche_protection",
+    "count_all": 13589
+  },
+  {
+    "key": "bike_ride",
+    "count_all": 13575
+  },
+  {
+    "key": "opening_hours:drive_through",
+    "count_all": 13565
+  },
+  {
+    "key": "old_network",
+    "count_all": 13561
+  },
+  {
+    "key": "trailer",
+    "count_all": 13531
+  },
+  {
+    "key": "name:grc",
+    "count_all": 13525
+  },
+  {
+    "key": "source:opening_hours",
+    "count_all": 13518
+  },
+  {
+    "key": "name:km",
+    "count_all": 13514
+  },
+  {
+    "key": "maxspeed:goods",
+    "count_all": 13499
+  },
+  {
+    "key": "diet:kosher",
+    "count_all": 13485
+  },
+  {
+    "key": "Observation",
+    "count_all": 13470
+  },
+  {
+    "key": "source:filename",
+    "count_all": 13465
+  },
+  {
+    "key": "siren:type",
+    "count_all": 13446
+  },
+  {
+    "key": "rwn:name",
+    "count_all": 13430
+  },
+  {
+    "key": "name:kw",
+    "count_all": 13389
+  },
+  {
+    "key": "ref:hmdb",
+    "count_all": 13386
+  },
+  {
+    "key": "generator:output:hot_water",
+    "count_all": 13385
+  },
+  {
+    "key": "payment:alipay",
+    "count_all": 13342
+  },
+  {
+    "key": "bicycle:signed",
+    "count_all": 13320
+  },
+  {
+    "key": "ref:CIS_JR",
+    "count_all": 13301
+  },
+  {
+    "key": "coa:place_id",
+    "count_all": 13298
+  },
+  {
+    "key": "valley",
+    "count_all": 13287
+  },
+  {
+    "key": "is_in:district",
+    "count_all": 13285
+  },
+  {
+    "key": "memorial:website",
+    "count_all": 13284
+  },
+  {
+    "key": "source:maxwidth:physical",
+    "count_all": 13271
+  },
+  {
+    "key": "unmil:id",
+    "count_all": 13245
+  },
+  {
+    "key": "ref:edubase:group",
+    "count_all": 13244
+  },
+  {
+    "key": "carriageway",
+    "count_all": 13238
+  },
+  {
+    "key": "operator:uk",
+    "count_all": 13226
+  },
+  {
+    "key": "opening_hours:url",
+    "count_all": 13224
+  },
+  {
+    "key": "ladder",
+    "count_all": 13220
+  },
+  {
+    "key": "ref:gravId",
+    "count_all": 13208
+  },
+  {
+    "key": "school:group:type",
+    "count_all": 13168
+  },
+  {
+    "key": "ref:OnroerendErfgoed",
+    "count_all": 13154
+  },
+  {
+    "key": "brand:short",
+    "count_all": 13151
+  },
+  {
+    "key": "ref:lfd",
+    "count_all": 13148
+  },
+  {
+    "key": "crossing_link",
+    "count_all": 13142
+  },
+  {
+    "key": "name:etymology:description",
+    "count_all": 13119
+  },
+  {
+    "key": "alt_name_1",
+    "count_all": 13092
+  },
+  {
+    "key": "ref:US-TX:thc",
+    "count_all": 13091
+  },
+  {
+    "key": "old_ref:pre_1945",
+    "count_all": 13079
+  },
+  {
+    "key": "lit_by_gaslight",
+    "count_all": 13073
+  },
+  {
+    "key": "thc:designation",
+    "count_all": 13068
+  },
+  {
+    "key": "railway:twc",
+    "count_all": 13064
+  },
+  {
+    "key": "destination:colour:forward",
+    "count_all": 13049
+  },
+  {
+    "key": "elevation",
+    "count_all": 13024
+  },
+  {
+    "key": "monitoring:weather",
+    "count_all": 13022
+  },
+  {
+    "key": "lamp:shape",
+    "count_all": 13019
+  },
+  {
+    "key": "seamark:pipeline_submarine:product",
+    "count_all": 12995
+  },
+  {
+    "key": "guyed",
+    "count_all": 12995
+  },
+  {
+    "key": "ref:HU:vatin",
+    "count_all": 12967
+  },
+  {
+    "key": "oneway:foot",
+    "count_all": 12966
+  },
+  {
+    "key": "sagns_id",
+    "count_all": 12966
+  },
+  {
+    "key": "cycleway:right:surface",
+    "count_all": 12965
+  },
+  {
+    "key": "massgis:SITE_NAME",
+    "count_all": 12962
+  },
+  {
+    "key": "ref:NUM_ILOT",
+    "count_all": 12946
+  },
+  {
+    "key": "geometry:reviewed",
+    "count_all": 12943
+  },
+  {
+    "key": "source:old_ref",
+    "count_all": 12936
+  },
+  {
+    "key": "name:bo",
+    "count_all": 12931
+  },
+  {
+    "key": "operator:addr",
+    "count_all": 12922
+  },
+  {
+    "key": "phone:UA",
+    "count_all": 12921
+  },
+  {
+    "key": "check_date:ramp",
+    "count_all": 12919
+  },
+  {
+    "key": "name:tk",
+    "count_all": 12910
+  },
+  {
+    "key": "microbrewery",
+    "count_all": 12904
+  },
+  {
+    "key": "ceremonial_gate",
+    "count_all": 12901
+  },
+  {
+    "key": "depth:exposition",
+    "count_all": 12885
+  },
+  {
+    "key": "seats:separated",
+    "count_all": 12881
+  },
+  {
+    "key": "cycling_width",
+    "count_all": 12875
+  },
+  {
+    "key": "payment:membership_card",
+    "count_all": 12865
+  },
+  {
+    "key": "railway:cbtc",
+    "count_all": 12865
+  },
+  {
+    "key": "bicycle:lanes",
+    "count_all": 12858
+  },
+  {
+    "key": "addr:city:ur",
+    "count_all": 12855
+  },
+  {
+    "key": "check_date:fee",
+    "count_all": 12848
+  },
+  {
+    "key": "source:access",
+    "count_all": 12843
+  },
+  {
+    "key": "parking:condition:left",
+    "count_all": 12840
+  },
+  {
+    "key": "wikipedia:ru",
+    "count_all": 12823
+  },
+  {
+    "key": "recycling:organic",
+    "count_all": 12813
+  },
+  {
+    "key": "health_level",
+    "count_all": 12784
+  },
+  {
+    "key": "was:shop",
+    "count_all": 12784
+  },
+  {
+    "key": "operator:old",
+    "count_all": 12758
+  },
+  {
+    "key": "source:highway_authority_ref",
+    "count_all": 12746
+  },
+  {
+    "key": "survey:name",
+    "count_all": 12738
+  },
+  {
+    "key": "map",
+    "count_all": 12700
+  },
+  {
+    "key": "recycling:food_waste",
+    "count_all": 12698
+  },
+  {
+    "key": "service:vehicle:tyres",
+    "count_all": 12690
+  },
+  {
+    "key": "OnroerendErfgoed:criteria",
+    "count_all": 12685
+  },
+  {
+    "key": "post_box:design",
+    "count_all": 12648
+  },
+  {
+    "key": "mappingdc:gid",
+    "count_all": 12634
+  },
+  {
+    "key": "name:ks",
+    "count_all": 12631
+  },
+  {
+    "key": "vehicle:conditional",
+    "count_all": 12625
+  },
+  {
+    "key": "change:forward",
+    "count_all": 12605
+  },
+  {
+    "key": "payment:wechat",
+    "count_all": 12583
+  },
+  {
+    "key": "massgis:OWNER_ABRV",
+    "count_all": 12581
+  },
+  {
+    "key": "ewmapa:kod_znakowy",
+    "count_all": 12580
+  },
+  {
+    "key": "ocean",
+    "count_all": 12563
+  },
+  {
+    "key": "istat_id",
+    "count_all": 12548
+  },
+  {
+    "key": "railway:train_protection",
+    "count_all": 12543
+  },
+  {
+    "key": "de:regionalschluessel",
+    "count_all": 12535
+  },
+  {
+    "key": "motorhome",
+    "count_all": 12531
+  },
+  {
+    "key": "ref:SWD-PWS",
+    "count_all": 12522
+  },
+  {
+    "key": "payment:mastercard_contactless",
+    "count_all": 12512
+  },
+  {
+    "key": "short_protection_title",
+    "count_all": 12504
+  },
+  {
+    "key": "operator:ref",
+    "count_all": 12501
+  },
+  {
+    "key": "gritting_operator",
+    "count_all": 12479
+  },
+  {
+    "key": "socket:chademo:output",
+    "count_all": 12471
+  },
+  {
+    "key": "destination:colour:lanes",
+    "count_all": 12468
+  },
+  {
+    "key": "seamark:light:1:colour",
+    "count_all": 12460
+  },
+  {
+    "key": "portage",
+    "count_all": 12460
+  },
+  {
+    "key": "architect:wikidata",
+    "count_all": 12444
+  },
+  {
+    "key": "addr:street:fr",
+    "count_all": 12413
+  },
+  {
+    "key": "name:la",
+    "count_all": 12403
+  },
+  {
+    "key": "crane:type",
+    "count_all": 12396
+  },
+  {
+    "key": "parking:lane:both:parallel",
+    "count_all": 12395
+  },
+  {
+    "key": "sangis:OBJECTID",
+    "count_all": 12390
+  },
+  {
+    "key": "offshore",
+    "count_all": 12385
+  },
+  {
+    "key": "political_division",
+    "count_all": 12378
+  },
+  {
+    "key": "sangis:TYPE",
+    "count_all": 12371
+  },
+  {
+    "key": "roller_coaster",
+    "count_all": 12368
+  },
+  {
+    "key": "hot_water",
+    "count_all": 12360
+  },
+  {
+    "key": "overtaking:hgv",
+    "count_all": 12341
+  },
+  {
+    "key": "scenic",
+    "count_all": 12327
+  },
+  {
+    "key": "seamark:light:1:character",
+    "count_all": 12311
+  },
+  {
+    "key": "developer",
+    "count_all": 12294
+  },
+  {
+    "key": "fut_ref",
+    "count_all": 12279
+  },
+  {
+    "key": "incline:across",
+    "count_all": 12254
+  },
+  {
+    "key": "seamark:light:sequence",
+    "count_all": 12251
+  },
+  {
+    "key": "naptan:Towards",
+    "count_all": 12247
+  },
+  {
+    "key": "ref:csioz",
+    "count_all": 12244
+  },
+  {
+    "key": "westra_ref",
+    "count_all": 12225
+  },
+  {
+    "key": "de:amtlicher_gemeindeschluessel",
+    "count_all": 12194
+  },
+  {
+    "key": "crossing:supervision",
+    "count_all": 12191
+  },
+  {
+    "key": "addr:street:eu",
+    "count_all": 12190
+  },
+  {
+    "key": "post_box:mounting",
+    "count_all": 12183
+  },
+  {
+    "key": "project:mappingforniger",
+    "count_all": 12165
+  },
+  {
+    "key": "seamark:small_craft_facility:category",
+    "count_all": 12143
+  },
+  {
+    "key": "ref:admin:CN:nbs",
+    "count_all": 12119
+  },
+  {
+    "key": "ref:bag:old",
+    "count_all": 12118
+  },
+  {
+    "key": "cycleway:left:segregated",
+    "count_all": 12093
+  },
+  {
+    "key": "gns_classification",
+    "count_all": 12079
+  },
+  {
+    "key": "symbol:it",
+    "count_all": 12070
+  },
+  {
+    "key": "official_name:zh",
+    "count_all": 12043
+  },
+  {
+    "key": "fire_hydrant:style",
+    "count_all": 12016
+  },
+  {
+    "key": "lifeguard",
+    "count_all": 12012
+  },
+  {
+    "key": "survey_point:zh",
+    "count_all": 11998
+  },
+  {
+    "key": "railway:signal:whistle:form",
+    "count_all": 11994
+  },
+  {
+    "key": "ref:at:bda",
+    "count_all": 11963
+  },
+  {
+    "key": "brand:ka",
+    "count_all": 11961
+  },
+  {
+    "key": "payment:cryptocurrencies",
+    "count_all": 11936
+  },
+  {
+    "key": "railway:signal:whistle",
+    "count_all": 11928
+  },
+  {
+    "key": "network:long",
+    "count_all": 11904
+  },
+  {
+    "key": "ref:HH",
+    "count_all": 11842
+  },
+  {
+    "key": "operator:official",
+    "count_all": 11840
+  },
+  {
+    "key": "source:geometry:id",
+    "count_all": 11794
+  },
+  {
+    "key": "format:top",
+    "count_all": 11786
+  },
+  {
+    "key": "surveillance:purpose",
+    "count_all": 11768
+  },
+  {
+    "key": "authoritative",
+    "count_all": 11747
+  },
+  {
+    "key": "ref:capad:pa_id",
+    "count_all": 11745
+  },
+  {
+    "key": "source:geometry:description",
+    "count_all": 11729
+  },
+  {
+    "key": "winter_service:salting",
+    "count_all": 11721
+  },
+  {
+    "key": "name:fil",
+    "count_all": 11682
+  },
+  {
+    "key": "stairs",
+    "count_all": 11679
+  },
+  {
+    "key": "temporary",
+    "count_all": 11672
+  },
+  {
+    "key": "addr:substreet",
+    "count_all": 11655
+  },
+  {
+    "key": "min_level",
+    "count_all": 11655
+  },
+  {
+    "key": "opening_hours:covid19",
+    "count_all": 11650
+  },
+  {
+    "key": "name:pronunciation",
+    "count_all": 11606
+  },
+  {
+    "key": "fuel:GTL_diesel",
+    "count_all": 11603
+  },
+  {
+    "key": "irrigated",
+    "count_all": 11571
+  },
+  {
+    "key": "railway:signal:distant:shape",
+    "count_all": 11570
+  },
+  {
+    "key": "seamark:buoy_cardinal:category",
+    "count_all": 11563
+  },
+  {
+    "key": "openfire",
+    "count_all": 11563
+  },
+  {
+    "key": "brand:pa",
+    "count_all": 11562
+  },
+  {
+    "key": "seamark:buoy_cardinal:colour",
+    "count_all": 11545
+  },
+  {
+    "key": "ref:hjertestarterregister",
+    "count_all": 11543
+  },
+  {
+    "key": "toilets:number",
+    "count_all": 11519
+  },
+  {
+    "key": "seamark:buoy_cardinal:colour_pattern",
+    "count_all": 11501
+  },
+  {
+    "key": "pole:colour",
+    "count_all": 11496
+  },
+  {
+    "key": "seamark:notice:impact",
+    "count_all": 11474
+  },
+  {
+    "key": "maxspeed:coach",
+    "count_all": 11445
+  },
+  {
+    "key": "CDOT_route",
+    "count_all": 11438
+  },
+  {
+    "key": "HE_ref",
+    "count_all": 11415
+  },
+  {
+    "key": "is_in:suburb",
+    "count_all": 11414
+  },
+  {
+    "key": "gns:uni",
+    "count_all": 11406
+  },
+  {
+    "key": "seamark:buoy_cardinal:shape",
+    "count_all": 11404
+  },
+  {
+    "key": "ohv",
+    "count_all": 11403
+  },
+  {
+    "key": "winter_service:gritting",
+    "count_all": 11401
+  },
+  {
+    "key": "capacity:teachers",
+    "count_all": 11389
+  },
+  {
+    "key": "waterway:sign",
+    "count_all": 11383
+  },
+  {
+    "key": "gns_ufi",
+    "count_all": 11380
+  },
+  {
+    "key": "change",
+    "count_all": 11375
+  },
+  {
+    "key": "rtsa_scale",
+    "count_all": 11360
+  },
+  {
+    "key": "tiger:name_direction_suffix_2",
+    "count_all": 11351
+  },
+  {
+    "key": "flats",
+    "count_all": 11342
+  },
+  {
+    "key": "panoramax:0",
+    "count_all": 11292
+  },
+  {
+    "key": "it:pv:pavia:UN_VOL_POR",
+    "count_all": 11279
+  },
+  {
+    "key": "traffic_sign:3",
+    "count_all": 11265
+  },
+  {
+    "key": "alt_name:de",
+    "count_all": 11252
+  },
+  {
+    "key": "ts_calle",
+    "count_all": 11244
+  },
+  {
+    "key": "ts_orientacion",
+    "count_all": 11242
+  },
+  {
+    "key": "city_limit",
+    "count_all": 11230
+  },
+  {
+    "key": "faa",
+    "count_all": 11225
+  },
+  {
+    "key": "ts_hacia",
+    "count_all": 11218
+  },
+  {
+    "key": "canvec:ROADCLASS",
+    "count_all": 11213
+  },
+  {
+    "key": "it:pv:pavia:ANNO_SOGLI",
+    "count_all": 11209
+  },
+  {
+    "key": "massgis:SOURCE_MAP",
+    "count_all": 11199
+  },
+  {
+    "key": "raised",
+    "count_all": 11192
+  },
+  {
+    "key": "boules",
+    "count_all": 11189
+  },
+  {
+    "key": "ref:NO:orgnr",
+    "count_all": 11172
+  },
+  {
+    "key": "hinge",
+    "count_all": 11163
+  },
+  {
+    "key": "alt_name:sr",
+    "count_all": 11161
+  },
+  {
+    "key": "canvec:STRUCTYPE",
+    "count_all": 11143
+  },
+  {
+    "key": "name:ce",
+    "count_all": 11142
+  },
+  {
+    "key": "district",
+    "count_all": 11139
+  },
+  {
+    "key": "name:fy",
+    "count_all": 11138
+  },
+  {
+    "key": "ts_desde",
+    "count_all": 11131
+  },
+  {
+    "key": "ref:gss",
+    "count_all": 11127
+  },
+  {
+    "key": "railway:block_section",
+    "count_all": 11120
+  },
+  {
+    "key": "razed:highway",
+    "count_all": 11118
+  },
+  {
+    "key": "name:source",
+    "count_all": 11112
+  },
+  {
+    "key": "ts_codigo",
+    "count_all": 11100
+  },
+  {
+    "key": "camp_site",
+    "count_all": 11094
+  },
+  {
+    "key": "climbing:grade:french",
+    "count_all": 11090
+  },
+  {
+    "key": "addr:city:fr",
+    "count_all": 11085
+  },
+  {
+    "key": "seamark:light:1:height",
+    "count_all": 11068
+  },
+  {
+    "key": "VRS:name",
+    "count_all": 11067
+  },
+  {
+    "key": "seamark:bridge:category",
+    "count_all": 11066
+  },
+  {
+    "key": "source:access_control",
+    "count_all": 11058
+  },
+  {
+    "key": "parking:right:access",
+    "count_all": 11054
+  },
+  {
+    "key": "verge",
+    "count_all": 11046
+  },
+  {
+    "key": "building:use:parking",
+    "count_all": 11040
+  },
+  {
+    "key": "nrhp:inscription_date",
+    "count_all": 11025
+  },
+  {
+    "key": "massgis:ASSESS_MAP",
+    "count_all": 11023
+  },
+  {
+    "key": "ref:YorkvilleAddressID",
+    "count_all": 11002
+  },
+  {
+    "key": "rack",
+    "count_all": 11001
+  },
+  {
+    "key": "seamark:light:1:range",
+    "count_all": 10988
+  },
+  {
+    "key": "ref:US:EIA",
+    "count_all": 10987
+  },
+  {
+    "key": "destination:lanes:forward",
+    "count_all": 10981
+  },
+  {
+    "key": "communication:amateur_radio:pota",
+    "count_all": 10977
+  },
+  {
+    "key": "teryt:typ",
+    "count_all": 10976
+  },
+  {
+    "key": "gritting_route_ref",
+    "count_all": 10975
+  },
+  {
+    "key": "construction:power",
+    "count_all": 10971
+  },
+  {
+    "key": "theatre:type",
+    "count_all": 10969
+  },
+  {
+    "key": "seamark:notice:system",
+    "count_all": 10957
+  },
+  {
+    "key": "fog",
+    "count_all": 10937
+  },
+  {
+    "key": "recycling:cartons",
+    "count_all": 10936
+  },
+  {
+    "key": "embassy",
+    "count_all": 10933
+  },
+  {
+    "key": "name:kk-Arab",
+    "count_all": 10933
+  },
+  {
+    "key": "building:soft_storey",
+    "count_all": 10931
+  },
+  {
+    "key": "population:pupils:date",
+    "count_all": 10931
+  },
+  {
+    "key": "population:pupils",
+    "count_all": 10929
+  },
+  {
+    "key": "aerialway:occupancy",
+    "count_all": 10925
+  },
+  {
+    "key": "description:es",
+    "count_all": 10912
+  },
+  {
+    "key": "egrn:cad_num",
+    "count_all": 10910
+  },
+  {
+    "key": "egrn:categoryName",
+    "count_all": 10909
+  },
+  {
+    "key": "egrn:label",
+    "count_all": 10907
+  },
+  {
+    "key": "egrn:descr",
+    "count_all": 10907
+  },
+  {
+    "key": "egrn:permittedUseEstablishedByDocument",
+    "count_all": 10905
+  },
+  {
+    "key": "roof:structure",
+    "count_all": 10893
+  },
+  {
+    "key": "capacity:pupils",
+    "count_all": 10882
+  },
+  {
+    "key": "bicycle:backward",
+    "count_all": 10878
+  },
+  {
+    "key": "road_marking:stroke",
+    "count_all": 10870
+  },
+  {
+    "key": "alt_name:sr-Latn",
+    "count_all": 10851
+  },
+  {
+    "key": "osmc:name",
+    "count_all": 10840
+  },
+  {
+    "key": "ref:FR:RTE",
+    "count_all": 10839
+  },
+  {
+    "key": "railway:signal:crossing_distant:form",
+    "count_all": 10834
+  },
+  {
+    "key": "railway:signal:crossing_distant",
+    "count_all": 10833
+  },
+  {
+    "key": "currency:others",
+    "count_all": 10832
+  },
+  {
+    "key": "building:overhang",
+    "count_all": 10831
+  },
+  {
+    "key": "water_point",
+    "count_all": 10827
+  },
+  {
+    "key": "NHD:subbasin",
+    "count_all": 10825
+  },
+  {
+    "key": "NHD:subbasin_name",
+    "count_all": 10825
+  },
+  {
+    "key": "it:pv:pavia:EDIFC_USO",
+    "count_all": 10820
+  },
+  {
+    "key": "ref:GB:the_circuit",
+    "count_all": 10803
+  },
+  {
+    "key": "alt_name:be",
+    "count_all": 10790
+  },
+  {
+    "key": "source:version",
+    "count_all": 10777
+  },
+  {
+    "key": "shape:elevation",
+    "count_all": 10774
+  },
+  {
+    "key": "roundabout",
+    "count_all": 10773
+  },
+  {
+    "key": "ewmapa:funkcja",
+    "count_all": 10757
+  },
+  {
+    "key": "object:addr:city",
+    "count_all": 10746
+  },
+  {
+    "key": "lamp:count",
+    "count_all": 10722
+  },
+  {
+    "key": "cycleway:crossing:markings",
+    "count_all": 10710
+  },
+  {
+    "key": "data_zmiany",
+    "count_all": 10709
+  },
+  {
+    "key": "KSJ2:lat",
+    "count_all": 10701
+  },
+  {
+    "key": "KSJ2:long",
+    "count_all": 10701
+  },
+  {
+    "key": "sourcedb:id",
+    "count_all": 10700
+  },
+  {
+    "key": "KSJ2:coordinate",
+    "count_all": 10700
+  },
+  {
+    "key": "alt_name:ko",
+    "count_all": 10685
+  },
+  {
+    "key": "datum:horizontal",
+    "count_all": 10680
+  },
+  {
+    "key": "artwork_subject",
+    "count_all": 10675
+  },
+  {
+    "key": "railway:signal:crossing:form",
+    "count_all": 10675
+  },
+  {
+    "key": "railway:signal:crossing",
+    "count_all": 10670
+  },
+  {
+    "key": "capacity:charging",
+    "count_all": 10658
+  },
+  {
+    "key": "defibrillator:location:zh",
+    "count_all": 10646
+  },
+  {
+    "key": "GeoBaseNHN:PROVIDER",
+    "count_all": 10640
+  },
+  {
+    "key": "metcouncil:nroutes",
+    "count_all": 10639
+  },
+  {
+    "key": "seamark:retro_reflector:colour",
+    "count_all": 10636
+  },
+  {
+    "key": "payment:telephone_cards",
+    "count_all": 10627
+  },
+  {
+    "key": "river:waterway_distance",
+    "count_all": 10620
+  },
+  {
+    "key": "fire_hydrant:awwa_class",
+    "count_all": 10614
+  },
+  {
+    "key": "cycleway:right:bicycle",
+    "count_all": 10608
+  },
+  {
+    "key": "metcouncil:city_id",
+    "count_all": 10608
+  },
+  {
+    "key": "metcouncil:site_on",
+    "count_all": 10606
+  },
+  {
+    "key": "metcouncil:site_at",
+    "count_all": 10606
+  },
+  {
+    "key": "metcouncil:sat_trips",
+    "count_all": 10604
+  },
+  {
+    "key": "metcouncil:wkdy_trips",
+    "count_all": 10604
+  },
+  {
+    "key": "object:addr:full",
+    "count_all": 10603
+  },
+  {
+    "key": "metcouncil:sun_trips",
+    "count_all": 10603
+  },
+  {
+    "key": "object:addr:district",
+    "count_all": 10603
+  },
+  {
+    "key": "hear_aed:defibrillator:location",
+    "count_all": 10602
+  },
+  {
+    "key": "hear_aed:site:name",
+    "count_all": 10602
+  },
+  {
+    "key": "ref:TW:AED",
+    "count_all": 10601
+  },
+  {
+    "key": "hear_aed:id",
+    "count_all": 10601
+  },
+  {
+    "key": "ref:TW:AED:site",
+    "count_all": 10601
+  },
+  {
+    "key": "metcouncil:site_hfn",
+    "count_all": 10601
+  },
+  {
+    "key": "metcouncil:dfz",
+    "count_all": 10601
+  },
+  {
+    "key": "metcouncil:corner_loc",
+    "count_all": 10600
+  },
+  {
+    "key": "metcouncil:corn_desc",
+    "count_all": 10600
+  },
+  {
+    "key": "source:cycleway:width",
+    "count_all": 10593
+  },
+  {
+    "key": "hear_aed:site_type1",
+    "count_all": 10577
+  },
+  {
+    "key": "GeoBaseNHN:UUID",
+    "count_all": 10559
+  },
+  {
+    "key": "protected_area",
+    "count_all": 10558
+  },
+  {
+    "key": "ref:FR:SNCF_Reseau:RESEAU",
+    "count_all": 10553
+  },
+  {
+    "key": "note:pt",
+    "count_all": 10539
+  },
+  {
+    "key": "species:mp",
+    "count_all": 10521
+  },
+  {
+    "key": "seamark:beacon_special_purpose:category",
+    "count_all": 10509
+  },
+  {
+    "key": "damage:review_date",
+    "count_all": 10500
+  },
+  {
+    "key": "design:code:SPb",
+    "count_all": 10500
+  },
+  {
+    "key": "datum:horizontal:epoch",
+    "count_all": 10498
+  },
+  {
+    "key": "addr:lot",
+    "count_all": 10485
+  },
+  {
+    "key": "region",
+    "count_all": 10467
+  },
+  {
+    "key": "note:lanes",
+    "count_all": 10445
+  },
+  {
+    "key": "is_in:barangay",
+    "count_all": 10436
+  },
+  {
+    "key": "pihatie",
+    "count_all": 10431
+  },
+  {
+    "key": "metcouncil:routes",
+    "count_all": 10430
+  },
+  {
+    "key": "damage:organization",
+    "count_all": 10421
+  },
+  {
+    "key": "notas",
+    "count_all": 10421
+  },
+  {
+    "key": "seamark:topmark:information",
+    "count_all": 10414
+  },
+  {
+    "key": "name:start_date",
+    "count_all": 10413
+  },
+  {
+    "key": "pressure",
+    "count_all": 10390
+  },
+  {
+    "key": "closed",
+    "count_all": 10379
+  },
+  {
+    "key": "destination:lang:ar",
+    "count_all": 10370
+  },
+  {
+    "key": "towpath",
+    "count_all": 10369
+  },
+  {
+    "key": "alt_name:zh-Latn-pinyin",
+    "count_all": 10368
+  },
+  {
+    "key": "is_in:state_code",
+    "count_all": 10360
+  },
+  {
+    "key": "hear_aed:site:description",
+    "count_all": 10355
+  },
+  {
+    "key": "ref:IFOPT:description",
+    "count_all": 10351
+  },
+  {
+    "key": "damage:reconstruction",
+    "count_all": 10337
+  },
+  {
+    "key": "metcouncil:site_id",
+    "count_all": 10320
+  },
+  {
+    "key": "maxspeed:motorcycle",
+    "count_all": 10317
+  },
+  {
+    "key": "width:lanes",
+    "count_all": 10311
+  },
+  {
+    "key": "parcel_locker:type",
+    "count_all": 10304
+  },
+  {
+    "key": "scooter",
+    "count_all": 10296
+  },
+  {
+    "key": "portable",
+    "count_all": 10285
+  },
+  {
+    "key": "roof:condition",
+    "count_all": 10283
+  },
+  {
+    "key": "repeat_on",
+    "count_all": 10270
+  },
+  {
+    "key": "wood:origin",
+    "count_all": 10249
+  },
+  {
+    "key": "removed:highway",
+    "count_all": 10240
+  },
+  {
+    "key": "ref:FR:prix-carburants",
+    "count_all": 10239
+  },
+  {
+    "key": "payment:qr_code",
+    "count_all": 10235
+  },
+  {
+    "key": "ref:rce",
+    "count_all": 10232
+  },
+  {
+    "key": "seamark:notice:orientation",
+    "count_all": 10223
+  },
+  {
+    "key": "busway:left",
+    "count_all": 10218
+  },
+  {
+    "key": "abandoned:power",
+    "count_all": 10199
+  },
+  {
+    "key": "brand:es",
+    "count_all": 10168
+  },
+  {
+    "key": "smoothness:inline_skates",
+    "count_all": 10168
+  },
+  {
+    "key": "brand:hi",
+    "count_all": 10165
+  },
+  {
+    "key": "source:geometry:url",
+    "count_all": 10162
+  },
+  {
+    "key": "uuid:building",
+    "count_all": 10161
+  },
+  {
+    "key": "community_centre:for",
+    "count_all": 10144
+  },
+  {
+    "key": "alt_name:es",
+    "count_all": 10139
+  },
+  {
+    "key": "parking:lane:right:parallel",
+    "count_all": 10136
+  },
+  {
+    "key": "massgis:ASSESS_LOT",
+    "count_all": 10124
+  },
+  {
+    "key": "communication:gsm",
+    "count_all": 10108
+  },
+  {
+    "key": "give_way",
+    "count_all": 10107
+  },
+  {
+    "key": "it:fvg:regional_catalog:corsi_acqua:sottobacino",
+    "count_all": 10089
+  },
+  {
+    "key": "railway:signal:main:shape",
+    "count_all": 10086
+  },
+  {
+    "key": "operator:email",
+    "count_all": 10085
+  },
+  {
+    "key": "name:sd",
+    "count_all": 10068
+  },
+  {
+    "key": "railway:signal:catenary_mast",
+    "count_all": 10062
+  },
+  {
+    "key": "brand:pnb",
+    "count_all": 10053
+  },
+  {
+    "key": "railway:jkv",
+    "count_all": 10046
+  },
+  {
+    "key": "ref:ES:roi",
+    "count_all": 10020
+  },
+  {
+    "key": "animal_keeping",
+    "count_all": 10018
+  },
+  {
+    "key": "surface:note",
+    "count_all": 10013
+  },
+  {
+    "key": "school:selective",
+    "count_all": 10012
+  },
+  {
+    "key": "service:vehicle:oil_change",
+    "count_all": 10006
+  },
+  {
+    "key": "hazmat:water",
+    "count_all": 10002
+  },
+  {
+    "key": "contact:webcam",
+    "count_all": 10001
+  }
+]

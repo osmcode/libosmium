@@ -1,6 +1,7 @@
 #include "catch.hpp"
 
 #include <osmium/util/options.hpp>
+#include <osmium/util/options_json.hpp>
 
 TEST_CASE("Set a single option value from string") {
     osmium::Options o;
@@ -20,6 +21,11 @@ TEST_CASE("Set a single option value from string") {
 
     REQUIRE(1 == o.size());
     REQUIRE_FALSE(o.empty());
+
+    REQUIRE(osmium::to_json(o).dump() == R"({"foo":"bar"})");
+
+    const auto o2 = osmium::from_json<osmium::Options>(osmium::to_json(o));
+    REQUIRE("bar" == o.get("foo"));
 }
 
 TEST_CASE("Set option values from booleans") {
@@ -38,6 +44,7 @@ TEST_CASE("Set option values from booleans") {
     REQUIRE_FALSE(o.is_not_false("f"));
 
     REQUIRE(2 == o.size());
+    REQUIRE(osmium::to_json(o).dump() == R"({"f":"false","t":"true"})");
 }
 
 TEST_CASE("Set option value from string with equal sign") {
@@ -46,6 +53,7 @@ TEST_CASE("Set option value from string with equal sign") {
     o.set("foo=bar");
     REQUIRE("bar" == o.get("foo"));
     REQUIRE(1 == o.size());
+    REQUIRE(osmium::to_json(o).dump() == R"({"foo":"bar"})");
 }
 
 TEST_CASE("Set option value from string without equal sign") {
@@ -58,6 +66,7 @@ TEST_CASE("Set option value from string without equal sign") {
     REQUIRE(o.is_not_false("foo"));
 
     REQUIRE(1 == o.size());
+    REQUIRE(osmium::to_json(o).dump() == R"({"foo":"true"})");
 }
 
 TEST_CASE("Options with initializer list") {
@@ -68,6 +77,7 @@ TEST_CASE("Options with initializer list") {
     REQUIRE(o.is_true("foo"));
     REQUIRE_FALSE(o.is_true("bar"));
     REQUIRE(o.size() == 2);
+    REQUIRE(osmium::to_json(o).dump() == R"({"bar":"17","foo":"true"})");
 
     SECTION("Change existing value") {
         o.set("foo", "false");

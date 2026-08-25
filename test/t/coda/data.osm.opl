@@ -1,0 +1,5 @@
+n11 x11 y11
+n12 x12 y12 Tfoo=bar
+n13 x13 y13
+w20 Nn11,n12,n13 Tabc=def
+r30 Mw20@ Ttype=test

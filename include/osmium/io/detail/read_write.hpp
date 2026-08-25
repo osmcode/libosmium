@@ -91,6 +91,34 @@ namespace osmium {
             }
 
             /**
+             * Open file for appending. If the file is not there it will be
+             * created.
+             *
+             * @param filename Name of file to be opened.
+             * @returns File descriptor of open file.
+             * @throws system_error if the file can't be opened.
+             *         runtime_error if file name is empty or "-"
+             */
+            inline int open_for_appending(const std::string& filename) {
+#ifdef _MSC_VER
+                osmium::detail::disable_invalid_parameter_handler diph;
+#endif
+                if (filename.empty() || filename == "-") {
+                    throw std::runtime_error{"stdin/stdout not allowed"};
+                }
+
+                int flags = O_WRONLY | O_CREAT | O_APPEND; // NOLINT(hicpp-signed-bitwise)
+#ifdef _WIN32
+                flags |= O_BINARY; // NOLINT(hicpp-signed-bitwise)
+#endif
+                const int fd = ::open(filename.c_str(), flags, 0666);
+                if (fd < 0) {
+                    throw std::system_error{errno, std::system_category(), std::string("Open failed for '") + filename + "'"};
+                }
+                return fd;
+            }
+
+            /**
              * Open file for reading. If the file name is empty or "-", no file
              * is opened and the stdin file descriptor (0) is returned.
              *

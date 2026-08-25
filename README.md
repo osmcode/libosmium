@@ -50,6 +50,20 @@ earlier versions of libosmium, but isn't any more.
 * test: Tests (see below).
 
 
+## CODA
+
+Libosmium has experimental support for a CODA (Compact OpenStreetMap Data
+Archive) database. This has been developed as part of the [Project
+CODA](https://osm2pgsql.org/project-coda/).
+
+Everything related to CODA, including the includes in `include/osmium/coda` and
+the examples in `examples/osmium_coda_*` is experimental and might change
+without notice.
+
+In CMake set `CODA_LIB` to `none` to disable coda support. Set it to `leveldb`,
+`rocksdb`, or `lmdb` to build CODA based on one of those libraries.
+
+
 ## Building
 
 Osmium is a header-only library, so there is nothing to build for the
