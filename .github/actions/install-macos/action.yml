@@ -7,5 +7,7 @@ runs:
       run: |
         brew install \
           boost \
-          gdal
+          gdal \
+          leveldb \
+          nlohmann-json
       shell: bash

@@ -37,8 +37,10 @@ jobs:
             libbz2-dev \
             libexpat1-dev \
             libgdal-dev \
+            libleveldb-dev \
             liblz4-dev \
             make \
+            nlohmann-json3-dev \
             zlib1g-dev
         shell: bash
       - uses: actions/checkout@v7

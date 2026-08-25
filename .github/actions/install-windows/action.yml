@@ -9,6 +9,8 @@ runs:
           boost-crc \
           bzip2 \
           expat \
+          leveldb \
           lz4 \
+          nlohmann-json \
           zlib
       shell: bash

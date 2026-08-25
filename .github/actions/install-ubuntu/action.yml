@@ -11,7 +11,9 @@ runs:
              libboost-dev \
              libbz2-dev \
              libgdal-dev \
+             libleveldb-dev \
              liblz4-dev \
+             nlohmann-json3-dev \
              ruby-json \
              spatialite-bin
       shell: bash

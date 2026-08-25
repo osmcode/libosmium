@@ -92,6 +92,8 @@ option(INSTALL_GDALCPP  "also install gdalcpp headers" OFF)
 
 option(WITH_PROFILING   "add flags needed for profiling" OFF)
 
+set(CODA_LIB leveldb CACHE STRING "library to use for the CODA database functionality ('leveldb', 'rocksdb', 'lmdb', or 'none')")
+
 
 #-----------------------------------------------------------------------------
 #
@@ -190,6 +192,13 @@ set(_own_index)
 
 include_directories(SYSTEM ${OSMIUM_INCLUDE_DIRS})
 
+#-----------------------------------------------------------------------------
+#
+#  For the database functionality
+#
+#-----------------------------------------------------------------------------
+find_path(NLOHMANN_INCLUDE_DIR nlohmann/json.hpp)
+include_directories(SYSTEM ${NLOHMANN_INCLUDE_DIR})
 
 #-----------------------------------------------------------------------------
 #
@@ -238,6 +247,30 @@ mark_as_advanced(
 
 if(WITH_PROFILING)
     add_definitions(-fno-omit-frame-pointer)
+endif()
+
+if(CODA_LIB STREQUAL "none")
+    message(STATUS "No coda library set, compiling without coda support")
+elseif(CODA_LIB STREQUAL "leveldb")
+    message(STATUS "Using leveldb for CODA")
+    find_package(leveldb REQUIRED)
+    set(CODA_BASE_LIBS leveldb::leveldb)
+    add_definitions(-DOSMIUM_WITH_CODA)
+    add_definitions(-DOSMIUM_CODA_USE_LEVELDB)
+elseif(CODA_LIB STREQUAL "rocksdb")
+    message(STATUS "Using rocksdb for CODA")
+    find_package(RocksDB REQUIRED)
+    set(CODA_BASE_LIBS RocksDB::rocksdb)
+    add_definitions(-DOSMIUM_WITH_CODA)
+    add_definitions(-DOSMIUM_CODA_USE_ROCKSDB)
+elseif(CODA_LIB STREQUAL "lmdb")
+    message(STATUS "Using lmdb for CODA")
+    find_library(LMDB_LIB lmdb REQUIRED)
+    set(CODA_BASE_LIBS ${LMDB_LIB})
+    add_definitions(-DOSMIUM_WITH_CODA)
+    add_definitions(-DOSMIUM_CODA_USE_LMDB)
+else()
+    message(FATAL_ERROR "CODA_LIB must be set to 'leveldb', 'rocksdb', lmdb', or 'none'")
 endif()
 
 
@@ -389,9 +422,15 @@ if(BUILD_HEADERS)
          RELATIVE "${CMAKE_CURRENT_SOURCE_DIR}/include"
          include/osmium/*.hpp)
 
+    foreach(hpp ${ALL_HPPS})
+        if((NOT hpp MATCHES "coda") OR (NOT CODA_LIB STREQUAL "none"))
+            list(APPEND CHECK_HPPS ${hpp})
+        endif()
+    endforeach()
+
     file(MAKE_DIRECTORY header_check)
 
-    foreach(hpp ${ALL_HPPS})
+    foreach(hpp ${CHECK_HPPS})
         if((GDAL_FOUND) OR NOT ((hpp STREQUAL "osmium/area/problem_reporter_ogr.hpp") OR (hpp STREQUAL "osmium/geom/ogr.hpp")))
             string(REPLACE ".hpp" "" tmp ${hpp})
             string(REPLACE "/" "__" libname ${tmp})

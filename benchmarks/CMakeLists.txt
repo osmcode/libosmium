@@ -31,7 +31,7 @@ foreach(benchmark ${BENCHMARKS})
     add_executable(osmium_benchmark_${benchmark}
                    "osmium_benchmark_${benchmark}.cpp")
     target_link_libraries(osmium_benchmark_${benchmark}
-                          ${OSMIUM_IO_LIBRARIES}
+                          ${OSMIUM_IO_LIBRARIES} ${CODA_BASE_LIBS}
                           ${BENCHMARK_LIBS_${benchmark}})
     configure_file(run_benchmark_${benchmark}.sh
                    ${CMAKE_CURRENT_BINARY_DIR}/run_benchmark_${benchmark}.sh
