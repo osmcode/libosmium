@@ -68,11 +68,11 @@ namespace osmium {
                     // intentionally left blank
                 }
 
-                TValue get(const TId id) const final {
+                TValue get(const TId id) final {
                     throw osmium::not_found{id};
                 }
 
-                TValue get_noexcept(const TId /*id*/) const noexcept final {
+                TValue get_noexcept(const TId /*id*/) noexcept final {
                     return osmium::index::empty_value<TValue>();
                 }
 

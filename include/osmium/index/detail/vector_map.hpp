@@ -88,7 +88,7 @@ namespace osmium {
                     m_vector[id] = value;
                 }
 
-                TValue get(const TId id) const final {
+                TValue get(const TId id) final {
                     if (id >= m_vector.size()) {
                         throw osmium::not_found{id};
                     }
@@ -99,7 +99,7 @@ namespace osmium {
                     return value;
                 }
 
-                TValue get_noexcept(const TId id) const noexcept final {
+                TValue get_noexcept(const TId id) noexcept final {
                     if (id >= m_vector.size()) {
                         return osmium::index::empty_value<TValue>();
                     }
@@ -199,7 +199,7 @@ namespace osmium {
                     m_vector.push_back(element_type(id, value));
                 }
 
-                TValue get(const TId id) const final {
+                TValue get(const TId id) final {
                     const auto result = find_id(id);
                     if (result == m_vector.end() || result->first != id) {
                         throw osmium::not_found{id};
@@ -208,7 +208,7 @@ namespace osmium {
                     return result->second;
                 }
 
-                TValue get_noexcept(const TId id) const noexcept final {
+                TValue get_noexcept(const TId id) noexcept final {
                     const auto result = find_id(id);
                     if (result == m_vector.end() || result->first != id) {
                         return osmium::index::empty_value<TValue>();

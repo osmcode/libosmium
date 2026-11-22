@@ -76,7 +76,7 @@ namespace osmium {
                     m_elements[id] = value;
                 }
 
-                TValue get(const TId id) const final {
+                TValue get(const TId id) final {
                     const auto it = m_elements.find(id);
                     if (it == m_elements.end()) {
                         throw osmium::not_found{id};
@@ -84,7 +84,7 @@ namespace osmium {
                     return it->second;
                 }
 
-                TValue get_noexcept(const TId id) const noexcept final {
+                TValue get_noexcept(const TId id) noexcept final {
                     const auto it = m_elements.find(id);
                     if (it == m_elements.end()) {
                         return osmium::index::empty_value<TValue>();

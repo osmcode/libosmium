@@ -71,11 +71,11 @@ public:
 
     virtual ~IndexAccess() noexcept = default;
 
-    virtual void dump() const = 0;
+    virtual void dump() = 0;
 
-    virtual bool search(const osmium::unsigned_object_id_type& key) const = 0;
+    virtual bool search(const osmium::unsigned_object_id_type& key) = 0;
 
-    bool search(const std::vector<osmium::unsigned_object_id_type>& keys) const {
+    bool search(const std::vector<osmium::unsigned_object_id_type>& keys) {
         return std::all_of(keys.cbegin(), keys.cend(), [this](const osmium::unsigned_object_id_type& key) {
             return search(key);
         });
@@ -104,8 +104,8 @@ public:
 
     ~IndexAccessDense() noexcept override = default;
 
-    void dump() const override {
-        const index_type index{this->fd()};
+    void dump() override {
+        index_type index{this->fd()};
 
         for (std::size_t i = 0; i < index.size(); ++i) {
             if (index.get(i) != TValue{}) {
@@ -114,8 +114,8 @@ public:
         }
     }
 
-    bool search(const osmium::unsigned_object_id_type& key) const override {
-        const index_type index{this->fd()};
+    bool search(const osmium::unsigned_object_id_type& key) override {
+        index_type index{this->fd()};
 
         try {
             TValue value = index.get(key);
@@ -151,7 +151,7 @@ public:
 
     ~IndexAccessSparse() noexcept override = default;
 
-    void dump() const override {
+    void dump() override {
         const index_type index{this->fd()};
 
         for (const auto& element : index) {
@@ -159,7 +159,7 @@ public:
         }
     }
 
-    bool search(const osmium::unsigned_object_id_type& key) const override {
+    bool search(const osmium::unsigned_object_id_type& key) override {
         using element_type = typename index_type::element_type;
         index_type index{this->fd()};
 
@@ -337,7 +337,7 @@ std::unique_ptr<IndexAccess<TValue>> create(bool dense, int fd) {
 
 // Do the actual work: Either dump the index or search in the index.
 template <typename TValue>
-int run(const IndexAccess<TValue>& index, const Options& options) {
+int run(IndexAccess<TValue>& index, const Options& options) {
     if (options.do_dump()) {
         index.dump();
         return 0;

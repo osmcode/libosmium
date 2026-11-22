@@ -133,7 +133,7 @@ namespace osmium {
                  * @returns Value.
                  * @throws osmium::not_found if the id could not be found.
                  */
-                virtual TValue get(const TId id) const = 0;
+                virtual TValue get(const TId id) = 0;
 
                 /**
                  * Retrieve value by id.
@@ -144,7 +144,7 @@ namespace osmium {
                  *          usually the default constructed value of type
                  *          TValue.
                  */
-                virtual TValue get_noexcept(const TId id) const noexcept = 0;
+                virtual TValue get_noexcept(const TId id) noexcept = 0;
 
                 /**
                  * Get the approximate number of items in the storage. The storage

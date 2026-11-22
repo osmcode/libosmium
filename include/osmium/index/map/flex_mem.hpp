@@ -204,14 +204,14 @@ namespace osmium {
                     }
                 }
 
-                TValue get_noexcept(const TId id) const noexcept final {
+                TValue get_noexcept(const TId id) noexcept final {
                     if (m_dense) {
                         return get_dense(id);
                     }
                     return get_sparse(id);
                 }
 
-                TValue get(const TId id) const final {
+                TValue get(const TId id) final {
                     const auto value = get_noexcept(id);
                     if (value == osmium::index::empty_value<TValue>()) {
                         throw osmium::not_found{id};
