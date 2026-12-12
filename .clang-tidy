@@ -14,6 +14,7 @@ Checks:
   - '-cppcoreguidelines-avoid-magic-numbers'  # Generally good advice, but there are too many places where this is useful, for instance in tests.
   - '-cppcoreguidelines-owning-memory'  # Don't want to add dependency on gsl library.
   - '-cppcoreguidelines-pro-bounds-array-to-pointer-decay'  # Limited use and many false positives including for all asserts.
+  - '-cppcoreguidelines-pro-bounds-avoid-unchecked-container-access'  # A bit too radical for the moment and far too many to fix. Should look at this.
   - '-cppcoreguidelines-pro-bounds-constant-array-index'  # Is needed for low-level code.
   - '-cppcoreguidelines-pro-bounds-pointer-arithmetic'  # This is a low-level library, it needs to do pointer arithmetic.
   - '-cppcoreguidelines-pro-type-const-cast'  # When you need it, you need it.
@@ -25,6 +26,7 @@ Checks:
   - '-hicpp-avoid-c-arrays'  # Makes sense for some arrays, but especially for char arrays using std::array isn't a good solution.
   - '-hicpp-no-array-decay'  # Limited use and many false positives including for all asserts.
   - '-hicpp-vararg'  # Too strict, sometimes calling vararg functions is necessary.
+  - '-llvm-header-guard'  # Doesn't apply.
   - '-llvm-prefer-static-over-anonymous-namespace'  # Don't want that.
   - '-llvm-qualified-auto'  # This reports too many cases. Typical case is an iterator that might be a pointer on one system but some special type on another.
   - '-llvm-use-ranges'  # Doesn't apply.
