@@ -545,7 +545,7 @@ namespace osmium {
             osmium::memory::Buffer buffer{1024UL * 1024UL, osmium::memory::Buffer::auto_grow::yes};
 
             Reader reader{std::forward<TArgs>(args)...};
-            while (auto read_buffer = reader.read()) {
+            while (const auto read_buffer = reader.read()) {
                 buffer.add_buffer(read_buffer);
                 buffer.commit();
             }

@@ -175,7 +175,7 @@ TEST_CASE("Relationship between boxes: overlaps") {
 }
 
 TEST_CASE("Creating box from two undefined locations is okay") {
-    osmium::Box outer{osmium::Location{}, osmium::Location{}};
+    const osmium::Box outer{osmium::Location{}, osmium::Location{}};
 
     REQUIRE_FALSE(outer.is_defined());
 }
