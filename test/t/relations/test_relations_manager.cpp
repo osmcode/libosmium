@@ -11,6 +11,8 @@
 #include <cstdlib>
 #include <iterator>
 
+namespace {
+
 struct EmptyRM : public osmium::relations::RelationsManager<EmptyRM, true, true, true> {
 };
 
@@ -110,6 +112,8 @@ struct AnyRM : public osmium::relations::RelationsManager<AnyRM, true, true, tru
         return true;
     }
 };
+
+} // anonymous namespace
 
 TEST_CASE("Use RelationsManager without any overloaded functions in derived class") {
     const osmium::io::File file{with_data_dir("t/relations/data.osm")};

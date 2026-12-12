@@ -4,6 +4,8 @@
 
 #include <stdexcept>
 
+namespace {
+
 struct test_job_with_result {
     int operator()() const {
         return 42;
@@ -15,6 +17,8 @@ struct test_job_throw {
         throw std::runtime_error{"exception in pool thread"};
     }
 };
+
+} // anonymous namespace
 
 TEST_CASE("number of threads in pool") {
 

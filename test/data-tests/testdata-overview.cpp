@@ -13,6 +13,8 @@
 #include <iostream>
 #include <string>
 
+namespace {
+
 using index_type = osmium::index::map::SparseMemArray<osmium::unsigned_object_id_type, osmium::Location>;
 using location_handler_type = osmium::handler::NodeLocationsForWays<index_type>;
 
@@ -71,6 +73,8 @@ public:
     }
 
 };
+
+} // anonymous namespace
 
 /* ================================================== */
 

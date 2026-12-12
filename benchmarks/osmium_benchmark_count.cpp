@@ -14,6 +14,8 @@
 #include <iostream>
 #include <string>
 
+namespace {
+
 struct CountHandler : public osmium::handler::Handler {
 
     uint64_t nodes = 0;
@@ -33,6 +35,8 @@ struct CountHandler : public osmium::handler::Handler {
     }
 
 };
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {

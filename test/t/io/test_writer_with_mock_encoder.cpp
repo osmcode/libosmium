@@ -12,6 +12,8 @@
 #include <string>
 #include <utility>
 
+namespace {
+
 class MockOutputFormat : public osmium::io::detail::OutputFormat {
 
     std::string m_fail_in;
@@ -45,6 +47,8 @@ public:
     }
 
 }; // class MockOutputFormat
+
+} // anonymous namespace
 
 TEST_CASE("Test Writer with MockOutputFormat") {
 

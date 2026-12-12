@@ -9,6 +9,8 @@
 #include <string>
 #include <utility>
 
+namespace {
+
 class MockCompressor final : public osmium::io::Compressor {
 
     std::string m_fail_in;
@@ -44,6 +46,8 @@ public:
     }
 
 }; // class MockCompressor
+
+} // anonymous namespace
 
 TEST_CASE("Write with mock compressor") {
 

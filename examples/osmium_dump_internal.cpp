@@ -58,6 +58,8 @@
 #include <osmium/index/map/sparse_mem_array.hpp>
 #include <osmium/index/multimap/sparse_mem_array.hpp>
 
+namespace {
+
 using offset_index_type = osmium::index::map::SparseMemArray<osmium::unsigned_object_id_type, size_t>;
 using map_type = osmium::index::multimap::SparseMemArray<osmium::unsigned_object_id_type, osmium::unsigned_object_id_type>;
 
@@ -98,6 +100,8 @@ public:
     }
 
 }; // class IndexFile
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 3) {

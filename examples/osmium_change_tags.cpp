@@ -43,6 +43,8 @@
 // For osmium::apply()
 #include <osmium/visitor.hpp>
 
+namespace {
+
 // The functions in this class will be called for each object in the input
 // and will write a (changed) copy of those objects to the given buffer.
 class RewriteHandler : public osmium::handler::Handler {
@@ -145,6 +147,8 @@ public:
     }
 
 }; // class RewriteHandler
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 3) {

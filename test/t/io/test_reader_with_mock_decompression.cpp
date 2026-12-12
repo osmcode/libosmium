@@ -9,6 +9,8 @@
 #include <string>
 #include <utility>
 
+namespace {
+
 // The MockDecompressor behaves like other Decompressor classes, but "invents"
 // OSM data in XML format that can be read. Through a parameter to the
 // constructor it can be instructed to throw an exception in specific parts
@@ -75,6 +77,8 @@ public:
     }
 
 }; // class MockDecompressor
+
+} // anonymous namespace
 
 TEST_CASE("Test Reader using MockDecompressor") {
 

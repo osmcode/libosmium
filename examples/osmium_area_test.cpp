@@ -56,6 +56,8 @@
 // This will work for all input files keeping the index in memory.
 #include <osmium/index/map/flex_mem.hpp>
 
+namespace {
+
 // The type of index used. This must match the include file above
 using index_type = osmium::index::map::FlexMem<osmium::unsigned_object_id_type, osmium::Location>;
 
@@ -82,8 +84,6 @@ public:
     }
 
 }; // class WKTDump
-
-namespace {
 
 void print_help() {
     std::cout << "osmium_area_test [OPTIONS] OSMFILE\n\n"

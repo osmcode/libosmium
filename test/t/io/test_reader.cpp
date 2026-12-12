@@ -13,6 +13,8 @@
 #include <stdexcept>
 #include <vector>
 
+namespace {
+
 struct CountHandler : public osmium::handler::Handler {
 
     int count = 0;
@@ -45,6 +47,7 @@ struct ZeroPositionNodeCountHandler : public osmium::handler::Handler {
 
 }; // class ZeroPositionNodeCountHandler
 
+} // anonymous namespace
 
 TEST_CASE("Reader can be initialized with file") {
     const osmium::io::File file{with_data_dir("t/io/data.osm")};

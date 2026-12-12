@@ -17,6 +17,8 @@
 #include <string>
 #include <utility>
 
+namespace {
+
 class MockParser : public osmium::io::detail::Parser {
 
     std::string m_fail_in;
@@ -48,6 +50,8 @@ public:
     }
 
 }; // class MockParser
+
+} // anonymous namespace
 
 TEST_CASE("Test Reader using MockParser") {
 

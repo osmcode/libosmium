@@ -4,6 +4,8 @@
 #include <osmium/dynamic_handler.hpp>
 #include <osmium/visitor.hpp>
 
+namespace {
+
 struct Handler1 : public osmium::handler::Handler {
 
     int& count; // NOLINT(cppcoreguidelines-avoid-const-or-ref-data-members)
@@ -67,8 +69,6 @@ struct Handler2 : public osmium::handler::Handler {
     }
 
 };
-
-namespace {
 
 osmium::memory::Buffer fill_buffer() {
     using namespace osmium::builder::attr; // NOLINT(google-build-using-namespace)

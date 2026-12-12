@@ -15,6 +15,8 @@
 #include <iostream>
 #include <string>
 
+namespace {
+
 struct GeomHandler : public osmium::handler::Handler {
 
     osmium::geom::WKBFactory<osmium::geom::MercatorProjection> factory;
@@ -24,6 +26,8 @@ struct GeomHandler : public osmium::handler::Handler {
     }
 
 };
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {

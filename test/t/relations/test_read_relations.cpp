@@ -7,6 +7,8 @@
 #include <osmium/relations/manager_util.hpp>
 #include <osmium/util/progress_bar.hpp>
 
+namespace {
+
 class TestHandler : public osmium::handler::Handler {
 
 public:
@@ -23,6 +25,8 @@ public:
     }
 
 }; // class TestHandler
+
+} // anonymous namespace
 
 TEST_CASE("Read relations with one handler") {
     const osmium::io::File file{with_data_dir("t/relations/data.osm")};

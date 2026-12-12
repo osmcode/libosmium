@@ -51,6 +51,8 @@
 // For osmium::apply()
 #include <osmium/visitor.hpp>
 
+namespace {
+
 // Chose one of these two. "sparse" is best used for small and medium extracts,
 // the "dense" index for large extracts or the whole planet.
 using index_type = osmium::index::map::SparseFileArray<osmium::unsigned_object_id_type, osmium::Location>;
@@ -73,6 +75,8 @@ struct MyHandler : public osmium::handler::Handler {
     }
 
 }; // struct MyHandler
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 3) {

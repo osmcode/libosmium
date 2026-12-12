@@ -46,6 +46,8 @@
 // Basic Osmium types
 #include <osmium/osm/types.hpp>
 
+namespace {
+
 // Virtual class for disk index access. If offers functions to dump the
 // indexes and to search for ids in the index.
 template <typename TValue>
@@ -318,8 +320,6 @@ public:
     }
 
 }; // class Options
-
-namespace {
 
 // Factory function to create the right IndexAccess-derived class.
 template <typename TValue>

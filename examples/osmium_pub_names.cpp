@@ -31,6 +31,8 @@
 // For osmium::apply()
 #include <osmium/visitor.hpp>
 
+namespace {
+
 class NamesHandler : public osmium::handler::Handler {
 
     static void output_pubs(const osmium::OSMObject& object) {
@@ -72,6 +74,8 @@ public:
     }
 
 }; // class NamesHandler
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {

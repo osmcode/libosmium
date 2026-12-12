@@ -36,12 +36,6 @@
 // For the NodeLocationForWays handler
 #include <osmium/handler/node_locations_for_ways.hpp>
 
-// The type of index used. This must match the include file above
-using index_type = osmium::index::map::FlexMem<osmium::unsigned_object_id_type, osmium::Location>;
-
-// The location handler always depends on the index type
-using location_handler_type = osmium::handler::NodeLocationsForWays<index_type>;
-
 // For assembling multipolygons
 #include <osmium/area/assembler.hpp>
 #include <osmium/area/multipolygon_manager.hpp>
@@ -54,6 +48,14 @@ using location_handler_type = osmium::handler::NodeLocationsForWays<index_type>;
 
 // For osmium::geom::Coordinates
 #include <osmium/geom/coordinates.hpp>
+
+namespace {
+
+// The type of index used. This must match the include file above
+using index_type = osmium::index::map::FlexMem<osmium::unsigned_object_id_type, osmium::Location>;
+
+// The location handler always depends on the index type
+using location_handler_type = osmium::handler::NodeLocationsForWays<index_type>;
 
 class AmenityHandler : public osmium::handler::Handler {
 
@@ -110,6 +112,8 @@ public:
     }
 
 }; // class AmenityHandler
+
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {

@@ -33,6 +33,8 @@
 // For osmium::apply()
 #include <osmium/visitor.hpp>
 
+namespace {
+
 // Handler derive from the osmium::handler::Handler base class. Usually you
 // overwrite functions node(), way(), and relation(). Other functions are
 // available, too. Read the API documentation for details.
@@ -59,6 +61,7 @@ struct CountHandler : public osmium::handler::Handler {
 
 }; // struct CountHandler
 
+} // anonymous namespace
 
 int main(int argc, char* argv[]) {
     if (argc != 2) {

@@ -5,6 +5,8 @@
 
 #include <iterator>
 
+namespace {
+
 struct CallbackClass {
 
     int count = 0;
@@ -15,6 +17,8 @@ struct CallbackClass {
     }
 
 }; // struct CallbackClass
+
+} // anonymous namespace
 
 TEST_CASE("Purge data from empty buffer") {
     constexpr const size_t buffer_size = 10000;
