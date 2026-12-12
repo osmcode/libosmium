@@ -13,6 +13,7 @@ runs:
              libgdal-dev \
              libleveldb-dev \
              liblz4-dev \
+             libsnappy-dev \
              nlohmann-json3-dev \
              ruby-json \
              spatialite-bin

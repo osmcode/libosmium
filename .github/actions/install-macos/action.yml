@@ -9,5 +9,6 @@ runs:
           boost \
           gdal \
           leveldb \
-          nlohmann-json
+          nlohmann-json \
+          snappy
       shell: bash

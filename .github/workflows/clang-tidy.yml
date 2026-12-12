@@ -39,6 +39,7 @@ jobs:
             libgdal-dev \
             libleveldb-dev \
             liblz4-dev \
+            libsnappy-dev \
             make \
             nlohmann-json3-dev \
             zlib1g-dev

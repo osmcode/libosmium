@@ -89,6 +89,7 @@ jobs:
             libgdal-dev \
             libleveldb-dev \
             liblz4-dev \
+            libsnappy-dev \
             make \
             nlohmann-json3-dev \
             ruby \
@@ -116,6 +117,7 @@ jobs:
             make \
             ruby \
             rubygem-json \
+            snappy-devel \
             spatialite-tools \
             zlib-devel
       - uses: actions/checkout@v7
