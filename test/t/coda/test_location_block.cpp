@@ -115,3 +115,38 @@ TEST_CASE("Encode a location block with single element, then delete it") {
     block.encode(&block_buffer_empty);
     REQUIRE(block_buffer_empty.empty());
 }
+
+TEST_CASE("Encode a location block with large coordinate differences") {
+    const std::size_t BITS = 5;
+    osmium::coda::detail::location_block<BITS> block;
+
+    REQUIRE(block.set(0, osmium::Location{0.0, 0.0}));
+    REQUIRE(block.set(1, osmium::Location{180.0, 90.0}));
+    REQUIRE(block.set(2, osmium::Location{-180.0, -90.0}));
+    REQUIRE(block.set(3, osmium::Location{180.0, 90.0}));
+    REQUIRE(block.set(4, osmium::Location{1.1, 1.1}));
+    REQUIRE(block.set(6, osmium::Location{-180.0, -90.0}));
+    REQUIRE(block.set(8, osmium::Location{-180.0, 90.0}));
+    REQUIRE(block.set(10, osmium::Location{180.0, 90.0}));
+    REQUIRE(block.set(12, osmium::Location{180.0, -90.0}));
+    std::string block_buffer;
+    block.encode(&block_buffer);
+    REQUIRE_FALSE(block_buffer.empty());
+
+    osmium::coda::detail::location_block<BITS> block2;
+    block2.decode(block_buffer);
+    REQUIRE(block2.get(0) == osmium::Location{0.0, 0.0});
+    REQUIRE(block2.get(1) == osmium::Location{180.0, 90.0});
+    REQUIRE(block2.get(2) == osmium::Location{-180.0, -90.0});
+    REQUIRE(block2.get(3) == osmium::Location{180.0, 90.0});
+    REQUIRE(block2.get(4) == osmium::Location{1.1, 1.1});
+    REQUIRE(block2.get(5) == osmium::Location{});
+    REQUIRE(block2.get(6) == osmium::Location{-180.0, -90.0});
+    REQUIRE(block2.get(7) == osmium::Location{});
+    REQUIRE(block2.get(8) == osmium::Location{-180.0, 90.0});
+    REQUIRE(block2.get(9) == osmium::Location{});
+    REQUIRE(block2.get(10) == osmium::Location{180.0, 90.0});
+    REQUIRE(block2.get(11) == osmium::Location{});
+    REQUIRE(block2.get(12) == osmium::Location{180.0, -90.0});
+    REQUIRE(block2.get(13) == osmium::Location{});
+}

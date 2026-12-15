@@ -123,8 +123,8 @@ namespace osmium::coda::detail {
             assert(data);
             assert(data->empty());
 
-            osmium::DeltaEncode<std::int32_t> dx;
-            osmium::DeltaEncode<std::int32_t> dy;
+            osmium::DeltaEncode<std::int64_t> dx;
+            osmium::DeltaEncode<std::int64_t> dy;
             data->append(bitfield_size, '\0');
 
             std::size_t n = 0;
@@ -169,16 +169,16 @@ namespace osmium::coda::detail {
                 throw database_corruption_error{"location block too small"};
             }
 
-            osmium::DeltaDecode<std::int32_t> dx;
-            osmium::DeltaDecode<std::int32_t> dy;
+            osmium::DeltaDecode<std::int64_t> dx;
+            osmium::DeltaDecode<std::int64_t> dy;
             const char *d = data.data() + bitfield_size;
             const char *const end = data.data() + data.size();
             std::size_t n = 0;
             std::size_t bit = 1U;
             for (std::size_t i = 0; i < block::size(); i++) {
                 if (static_cast<std::size_t>(data[n]) & bit) {
-                    const std::int32_t x = dx.update(protozero::decode_zigzag32(protozero::decode_varint(&d, end)));
-                    const std::int32_t y = dy.update(protozero::decode_zigzag32(protozero::decode_varint(&d, end)));
+                    const std::int32_t x = dx.update(protozero::decode_zigzag64(protozero::decode_varint(&d, end)));
+                    const std::int32_t y = dy.update(protozero::decode_zigzag64(protozero::decode_varint(&d, end)));
                     m_bdata[i] = osmium::Location{x, y};
                 } else {
                     m_bdata[i] = osmium::Location{};
