@@ -163,3 +163,34 @@ TEST_CASE("Deleting non-existing object does not fail") {
 
     store.close();
 }
+
+TEST_CASE("Read all object store contents") {
+    const test_directory dir{"test_object_store.coda"};
+
+    const osmium::coda::detail::TagDict tag_dict;
+    osmium::coda::WayStore store{&tag_dict};
+
+    store.open(dir.path(), osmium::coda::database_mode::create);
+
+    osmium::memory::Buffer write_buffer{1024};
+    osmium::builder::WayBuilder builder{write_buffer};
+    builder.set_id(123);
+    builder.add_node_refs({ 5, 3, 2 });
+    builder.add_tags({
+        { "highway", "primary" },
+        { "name", "MyWay" }
+    });
+
+    const osmium::Way& written_way = write_buffer.get<osmium::Way>(0);
+    store.put(written_way);
+
+    osmium::coda::WayStoreReader reader{&store};
+
+    const auto buffer = reader.read();
+    REQUIRE(buffer);
+
+    const auto& way = buffer.get<osmium::Way>(0);
+    REQUIRE(way.id() == 123);
+
+    REQUIRE_FALSE(reader.read());
+}

@@ -116,6 +116,9 @@ namespace osmium::coda {
             std::unique_ptr<detail::BaseStoreIterator> m_it;
             const detail::TagDict* m_tag_dict;
 
+            template <typename TObject>
+            friend class ObjectStoreReader;
+
         protected:
 
             detail::BaseStore& base_store() noexcept {
@@ -303,6 +306,49 @@ namespace osmium::coda {
 
         }; // class ObjectStore
 
+        /**
+         * For reading contents of an object store buffer by buffer.
+         *
+         * Use the convenient aliases NodeStoreReader, WayStoreReader, and
+         * RelationStoreReader.
+         */
+        template <typename TObject>
+        class ObjectStoreReader {
+
+            const ObjectStoreBase *m_store;
+            detail::BaseStoreIterator m_it;
+
+        public:
+
+            ObjectStoreReader(ObjectStoreBase *object_store)
+                : m_store(object_store),
+                  m_it(object_store->base_store()) {
+                m_it.seek_to_first();
+            }
+
+            osmium::memory::Buffer read() {
+                if (!m_it.valid()) {
+                    return osmium::memory::Buffer{};
+                }
+
+                constexpr std::size_t WRITE_BUFFER_SIZE = 10UL << 20UL;
+                osmium::memory::Buffer buffer{WRITE_BUFFER_SIZE};
+
+                for (; m_it.valid(); m_it.next()) {
+                    const auto id = static_cast<osmium::unsigned_object_id_type>(m_it.key());
+                    decode_object<TObject>(&buffer, m_store->tag_dict(), m_it.value(), id);
+                    buffer.commit();
+
+                    if (buffer.committed() > static_cast<std::size_t>(0.9 * WRITE_BUFFER_SIZE)) {
+                        return buffer;
+                    }
+                }
+
+                return buffer;
+            }
+
+        }; // class ObjectStoreReader
+
     } // namespace detail
 
     class NodeStore : public detail::ObjectStore<osmium::Node> {
@@ -374,6 +420,10 @@ namespace osmium::coda {
         }
 
     }; // class RelationStore
+
+    using NodeStoreReader = detail::ObjectStoreReader<osmium::Node>;
+    using WayStoreReader = detail::ObjectStoreReader<osmium::Way>;
+    using RelationStoreReader = detail::ObjectStoreReader<osmium::Relation>;
 
 } // namespace osmium::coda
 
