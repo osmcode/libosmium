@@ -329,7 +329,7 @@ namespace osmium::coda {
         }
 
         /**
-         * Does this database have a location store?
+         * Does this database store nodes?
          *
          * Access is thread-safe.
          */
